@@ -123,10 +123,10 @@ jobs:
             if [ -z "$__all" ]; then
               repo sync "$@"; return $?
             fi
-            __g1=$(echo "$__all" | grep -v '^prebuilts/')
-            __g2=$(echo "$__all" | grep '^prebuilts/' | grep -vE '^prebuilts/(rust|clang)/')
-            __g3=$(echo "$__all" | grep -E '^prebuilts/rust/')
-            __g4=$(echo "$__all" | grep -E '^prebuilts/clang/')
+            __g1=$(echo "$__all" | grep -v '^prebuilts/' || true)
+            __g2=$(echo "$__all" | grep '^prebuilts/' | grep -vE '^prebuilts/(rust|clang)(/|$)' || true)
+            __g3=$(echo "$__all" | grep -E '^prebuilts/rust(/|$)' || true)
+            __g4=$(echo "$__all" | grep -E '^prebuilts/clang(/|$)' || true)
             for __g in "$__g1" "$__g2" "$__g3" "$__g4"; do
               [ -z "$__g" ] && continue
               echo "[phase_sync] syncing $(echo $__g | wc -w) projects"
