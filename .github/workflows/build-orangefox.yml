@@ -66,8 +66,8 @@ jobs:
 
       - name: Setup swap (2G)
         run: |
-          # 7G 内存编 AOSP 容易 OOM，加 2G swap 兜底
-          sudo fallocate -l 2G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=2048
+          # 7G 内存编 AOSP 容易 OOM，加 4G swap 兜底
+          sudo fallocate -l 4G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=4096
           sudo chmod 600 /swapfile_build
           sudo mkswap /swapfile_build
           sudo swapon /swapfile_build
@@ -303,6 +303,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
           export GOGC=50
+          export GOMAXPROCS=4
           export _JAVA_OPTIONS="-Xmx4g"
           if [ "$PERM" = "true" ]; then
             export PD2445_RECOVERY_PERMISSIVE=true
@@ -321,7 +322,7 @@ jobs:
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
           git -C "$WT" config user.email ci@ci
-          mka adbd vendorbootimage -j8 > "$HOME/build.log" 2>&1 &
+          mka adbd vendorbootimage -j4 > "$HOME/build.log" 2>&1 &
           BPID=$!
           while kill -0 "$BPID" 2>/dev/null; do
             sleep 120
