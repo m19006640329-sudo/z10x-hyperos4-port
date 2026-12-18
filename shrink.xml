@@ -4,17 +4,6 @@
   <remove-project path="device/common" />
   <remove-project path="external/android_onboarding" />
   <remove-project path="external/anonymous-counting-tokens" />
-  <remove-project path="external/bazelbuild-kotlin-rules" />
-  <remove-project path="external/bazelbuild-platforms" />
-  <remove-project path="external/bazelbuild-rules_android" />
-  <remove-project path="external/bazelbuild-rules_cc" />
-  <remove-project path="external/bazelbuild-rules_go" />
-  <remove-project path="external/bazelbuild-rules_java" />
-  <remove-project path="external/bazelbuild-rules_license" />
-  <remove-project path="external/bazelbuild-rules_python" />
-  <remove-project path="external/bazelbuild-rules_rust" />
-  <remove-project path="external/bazelbuild-rules_testing" />
-  <remove-project path="external/bazel-skylib" />
   <remove-project path="external/cronet" />
   <remove-project path="external/dng_sdk" />
   <remove-project path="external/error_prone" />
@@ -316,8 +305,6 @@
   <remove-project path="external/rust/pica" />
   <remove-project path="external/sandboxed-api" />
   <remove-project path="external/sdv/vsomeip" />
-  <remove-project path="external/stardoc" />
-  <remove-project path="external/starlark-go" />
   <remove-project path="external/tflite-support" />
   <remove-project path="external/tink" />
   <remove-project path="external/trace-cmd" />
