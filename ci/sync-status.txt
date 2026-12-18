@@ -1,18 +1,18 @@
-Fri Dec 18 22:48:24 UTC 2026
+Fri Dec 18 22:49:56 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   68G  5.0G  94% /
+/dev/root        73G   57G   16G  79% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-95132  1.3 provjobd3098002
+98028  1.3 provjobd3098002
+60016 55.2 git
+46100  0.1 Runner.Listener
 44016  0.0 multipathd
-43756  0.1 Runner.Listener
-38708  0.2 python3
-35712  0.2 python3
-35568  0.2 python3
-33988  0.0 python3
+38400  0.5 python3
+36728  0.3 Runner.Worker
+33672  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -23,7 +23,7 @@ Swap:              4           0           4
 2.1G	/mnt/fox_14.1/external
 28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-15G	/mnt/fox_14.1/.repo
+3.9G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,27 +36,42 @@ Swap:              4           0           4
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+160:error: The following untracked working tree files would be overwritten by checkout:
+245:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+246:error: The following untracked working tree files would be overwritten by checkout:
+379:error: prebuilts/go/linux-x86/: platform/prebuilts/go/linux-x86 checkout 278e43da00640f7005cfff1519f51be476ebc388
+380:error: The following untracked working tree files would be overwritten by checkout:
+436:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
-
-repo has been initialized in /mnt/fox_14.1
--- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-[phase_sync] syncing 483 projects
+	common/androidx-media3/androidx/media3/media3-database/1.1.1/media3-database-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-database/1.1.1/media3-database-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-database/1.1.1/media3-database-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-datasource/1.1.1/media3-datasource-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-datasource/1.1.1/media3-datasource-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-datasource/1.1.1/media3-datasource-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-decoder/1.1.1/media3-decoder-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-decoder/1.1.1/media3-decoder-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-decoder/1.1.1/media3-decoder-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-effect/1.1.1/media3-effect-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-effect/1.1.1/media3-effect-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-effect/1.1.1/media3-effect-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-exoplayer-dash/1.1.1/media3-exoplayer-dash-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-exoplayer-dash/1.1.1/media3-exoplayer-dash-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-exoplayer-dash/1.1.1/media3-exoplayer-dash-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-exoplayer/1.1.1/media3-exoplayer-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-exoplayer/1.1.1/media3-exoplayer-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-exoplayer/1.1.1/media3-exoplayer-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-extractor/1.1.1/media3-extractor-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-extractor/1.1.1/media3-extractor-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-extractor/1.1.1/media3-extractor-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-muxer/1.1.1/media3-muxer-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-muxer/1.1.1/media3-muxer-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-muxer/1.1.1/media3-muxer-1.1.1.pom
+	common/androidx-media3/androidx/media3/media3-session/1.1.1/media3-session-1.1.1-sources.jar
+	common/androidx-media3/androidx/media3/media3-session/1.1.1/media3-session-1.1.1.aar
+	common/androidx-media3/androidx/media3/media3-session/1.1.1/media
+Aborting
+prebuilts/misc/: leaving master; does not track upstream
+error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
