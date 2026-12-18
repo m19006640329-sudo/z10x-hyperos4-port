@@ -28,7 +28,6 @@
   <remove-project path="external/libpalmrejection" />
   <remove-project path="external/libtraceevent" />
   <remove-project path="external/libtracefs" />
-  <remove-project path="external/libultrahdr" />
   <remove-project path="external/libyuv" />
   <remove-project path="external/llvm" />
   <remove-project path="external/llvm-libc" />
