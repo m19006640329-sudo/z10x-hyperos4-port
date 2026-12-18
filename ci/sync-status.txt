@@ -1,18 +1,18 @@
-Fri Dec 18 12:34:30 UTC 2026
+Fri Dec 18 12:36:05 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   27G   46G  38% /
+/dev/root        73G   36G   38G  49% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-137464 1.1 Runner.Worker
-115668 1.0 provjobd3899837
-101236 0.4 Runner.Listener
+137472 0.9 Runner.Worker
+135472 28.9 git
+115932 1.0 provjobd3899837
+103748 0.4 Runner.Listener
 71384  0.0 dockerd
-60896 40.0 git
-48624  0.0 php-fpm8.1
-44052  0.0 multipathd
+57656 58.3 git
+49972 66.4 git
 --- kernel tail ---
 [   10.901744] mlx5_core 7e64:00:02.0 enP32356s1: Disabling LRO, not supported in legacy RQ
 [   11.032661] audit: type=1400 audit(1797596884.612:45): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=951 comm="apparmor_parser"
@@ -34,10 +34,10 @@ Swap:              4           0           4
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
 119M	/mnt/fox_14.1/hardware
-171M	/mnt/fox_14.1/prebuilts
-260M	/mnt/fox_14.1/frameworks
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/external
+2.0G	/mnt/fox_14.1/frameworks
+2.7G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
