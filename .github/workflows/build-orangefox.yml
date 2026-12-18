@@ -159,8 +159,9 @@ jobs:
         run: |
           set -eo pipefail
           cd "$WORKDIR"
-          # 再挤 3G 给 out/：cts、test、tradefed 与 recovery 编译无关
-          rm -rf cts test tools/tradefederation || true
+          # 再挤 4G 给 out/：cts 与 external/clang 与 recovery 编译无关
+          # （external/clang 用到 llvm_tblgen，而 external/llvm 已被精简掉）
+          rm -rf cts external/clang || true
           mkdir -p device/vivo
           rm -rf device/vivo/pd2445
           cp -a "$GITHUB_WORKSPACE/device_tree/device/vivo/pd2445" device/vivo/pd2445
