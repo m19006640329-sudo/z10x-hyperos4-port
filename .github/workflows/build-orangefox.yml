@@ -115,6 +115,7 @@ jobs:
           cd "$HOME/orangefox_sync"
           # 73G 磁盘装不下“整棵树 + .repo”：改成两阶段同步，中间删掉 git 数据（构建不需要 .repo）
           python3 - <<'EOP'
+          import re
           src = open('orangefox_sync.sh', encoding='utf-8', errors='replace').read()
           fn = '''
           phase_sync() {
@@ -137,17 +138,23 @@ jobs:
           }
           '''
           first, rest = src.split('\n', 1)
-          src = first + '\n' + fn + '\n' + rest
-          old = 'repo sync --force-sync -c -j3 --no-clone-bundle --no-tags'
-          new = 'phase_sync --force-sync -c -j3 --no-clone-bundle --no-tags'
-          if old in src:
-              src = src.replace(old, new)
-              print('[phase_sync] hook installed')
-          else:
-              print('[phase_sync] WARN: sync line not matched')
+          lines = (first + '\n' + fn + '\n' + rest).split('\n')
+          n = 0
+          for i, ln in enumerate(lines):
+              st = ln.lstrip()
+              if st.startswith('repo sync') and '--force-sync' in st:
+                  ind = ln[:len(ln) - len(st)]
+                  tail = st[len('repo sync'):]
+                  tail = re.sub(r'-j\d+', '-j3', tail)
+                  lines[i] = ind + 'phase_sync' + tail
+                  n += 1
+          src = '\n'.join(lines)
+          if n == 0:
+              raise SystemExit('[phase_sync] FATAL: could not hook repo sync')
           open('orangefox_sync.sh', 'w', encoding='utf-8').write(src)
+          print('[phase_sync] hook installed on %d sync line(s)' % n)
           EOP
-          grep -n 'phase_sync\|repo init\|repo sync' orangefox_sync.sh | head -20
+          grep -n 'phase_sync' orangefox_sync.sh | head -12
           ls -l "$REPO_SHRINK_XML"
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
