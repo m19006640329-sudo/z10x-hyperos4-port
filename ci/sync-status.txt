@@ -1,44 +1,36 @@
-Fri Dec 18 14:00:54 UTC 2026
+sync finished rc=0
+Fri Dec 18 14:01:03 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   62G   12G  85% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           6
-Swap:              4           0           4
---- top mem ---
-  RSS %CPU COMMAND
-96352  2.0 provjobd3705481
-44052  0.0 multipathd
-40212  0.3 Runner.Listener
-32460  0.9 Runner.Worker
-24452  0.0 snapd
-17360  0.1 python3
-16564  0.0 php-fpm8.1
---- kernel tail ---
-[   30.684945] mlx5_core 94ef:00:02.0: firmware version: 14.30.5034
-[   30.904116] hv_netvsc 00224823-a421-0022-4823-a42100224823 eth0: VF registering: eth1
-[   30.904172] mlx5_core 94ef:00:02.0 eth1: joined to eth0
-[   30.904683] mlx5_core 94ef:00:02.0: MLX5E: StrdRq(0) RqSz(1024) StrdSz(256) RxCqeCmprss(0 basic)
-[   30.904754] mlx5_core 94ef:00:02.0: is_dpll_supported:213:(pid 10): Missing SyncE capability
-[   30.961077] mlx5_core 94ef:00:02.0 enP38127s1: renamed from eth1
-[   31.002057] MACsec IEEE 802.1AE
-[   31.056965] mlx5_core 94ef:00:02.0 enP38127s1: Link up
-[   31.088145] hv_netvsc 00224823-a421-0022-4823-a42100224823 eth0: Data path switched to VF: enP38127s1
-[   49.234509] hv_balloon: Max. dynamic memory size: 8192 MB
-[  230.866536] Adding 2097148k swap on /swapfile_build.  Priority:-3 extents:52 across:23846912k 
-[  251.460371] systemd-fstab-generator[2618]: Checking was requested for "ephemeral0", but it is not a device.
-[  251.460385] systemd-fstab-generator[2618]: x-systemd.device-timeout ignored for ephemeral0
-[  251.937743] systemd-fstab-generator[2665]: Checking was requested for "ephemeral0", but it is not a device.
-[  251.937757] systemd-fstab-generator[2665]: x-systemd.device-timeout ignored for ephemeral0
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/cts
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-24G	/mnt/fox_14.1/prebuilts
---- tail sync.log ---
+42G	/mnt/fox_14.1
+./orangefox_sync.sh, v20261210_v2
+**************
+*** Syncing will take a *VERY* long time
+**************
+-- Starting the script ...
+-- The new build system will be located in "/mnt/fox_14.1"
+-- Initialising the twrp-14 minimal manifest repo ...
+
+repo has been initialized in /mnt/fox_14.1
+-- Done.
+-- Syncing the twrp-14 minimal manifest repo ...
+[repo-shim] installed shrink local manifest (426 removals)
+Finalizing sync state...
+repo sync has finished successfully.
+-- Done.
+-- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
+patching file core/Makefile
+patching file core/config.mk
+patching file make/envsetup.sh
+-- The twrp-14 minimal manifest has been patched successfully
+-- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
+patching file remove-minimal.xml
+-- The twrp-14 .repo/manifests has been patched successfully
+Finalizing sync state...
+repo sync has finished successfully.
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
