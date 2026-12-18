@@ -99,7 +99,6 @@
   <remove-project path="packages/screensavers/Basic" />
   <remove-project path="packages/screensavers/PhotoTable" />
   <remove-project path="packages/services/DeviceAsWebcam" />
-  <remove-project path="packages/services/Telecomm" />
   <remove-project path="prebuilts/abi-dumps/ndk" />
   <remove-project path="prebuilts/abi-dumps/platform" />
   <remove-project path="prebuilts/abi-dumps/vndk" />
