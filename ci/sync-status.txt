@@ -1,18 +1,18 @@
-Fri Dec 18 15:01:05 UTC 2026
+Fri Dec 18 15:03:16 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   42G   32G  57% /
+/dev/root        73G   47G   26G  65% /
                total        used        free      shared  buff/cache   available
-Mem:               7           1           0           0           6           6
+Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-1021596 11.0 git
-166784 0.7 Runner.Worker
-119832 0.9 provjobd1303355
-106556 0.3 Runner.Listener
-70572  0.0 dockerd
-53380 54.0 git
-52312 96.1 git
+305408 22.9 git
+94044  1.0 provjobd1303355
+66336 40.2 git
+51780 79.8 git
+44048  0.0 multipathd
+34764  0.2 Runner.Listener
+23360  0.0 dockerd
 --- kernel tail ---
 [    9.952230] audit: type=1400 audit(1797605400.308:44): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1071 comm="apparmor_parser"
 [   10.217648] Initializing XFRM netlink socket
@@ -37,7 +37,7 @@ Swap:              4           0           4
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-6.0G	/mnt/fox_14.1/prebuilts
+28G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
