@@ -159,6 +159,8 @@ jobs:
         run: |
           set -eo pipefail
           cd "$WORKDIR"
+          # 再挤 3G 给 out/：cts、test、tradefed 与 recovery 编译无关
+          rm -rf cts test tools/tradefederation || true
           mkdir -p device/vivo
           rm -rf device/vivo/pd2445
           cp -a "$GITHUB_WORKSPACE/device_tree/device/vivo/pd2445" device/vivo/pd2445
