@@ -384,9 +384,7 @@
   <remove-project path="prebuilts/abi-dumps/vndk" />
   <remove-project path="prebuilts/bazel/darwin-x86_64" />
   <remove-project path="prebuilts/clang-tools" />
-  <remove-project path="prebuilts/go/linux-x86" />
   <remove-project path="prebuilts/gradle-plugin" />
-  <remove-project path="prebuilts/jdk/jdk11" />
   <remove-project path="prebuilts/jdk/jdk21" />
   <remove-project path="prebuilts/jdk/jdk8" />
   <remove-project path="prebuilts/module_sdk/AdServices" />
