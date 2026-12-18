@@ -1,29 +1,29 @@
-Fri Dec 18 22:07:13 UTC 2026
+Fri Dec 18 22:09:10 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   70G  3.3G  96% /
+/dev/root        73G   57G   16G  79% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-4921344 64.5 git
-88068  2.2 provjobd2985872
+94608  2.2 provjobd2985872
 44052  0.0 multipathd
-42152  0.2 Runner.Listener
-28176  0.5 Runner.Worker
-17328  0.0 snapd
-15876  0.1 python3
+42884  0.2 Runner.Listener
+38132  0.5 python3
+33400  0.0 python3
+33524  0.0 python3
+33528  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
 28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-15G	/mnt/fox_14.1/.repo
+4.1G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,27 +36,42 @@ Swap:              4           0           4
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+160:error: The following untracked working tree files would be overwritten by checkout:
+245:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+246:error: The following untracked working tree files would be overwritten by checkout:
+302:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
+303:error: The following untracked working tree files would be overwritten by checkout:
+390:error: prebuilts/jdk/jdk11/: platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
-
-repo has been initialized in /mnt/fox_14.1
--- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-[phase_sync] syncing 483 projects
+	darwin-arm64/conf/management/jmxremote.password.template
+	darwin-arm64/conf/management/management.properties
+	darwin-arm64/conf/net.properties
+	darwin-arm64/conf/security/java.policy
+	darwin-arm64/conf/security/java.security
+	darwin-arm64/conf/security/policy/README.txt
+	darwin-arm64/conf/security/policy/limited/default_US_export.policy
+	darwin-arm64/conf/security/policy/limited/default_local.policy
+	darwin-arm64/conf/security/policy/limited/exempt_local.policy
+	darwin-arm64/conf/security/policy/unlimited/default_US_export.policy
+	darwin-arm64/conf/security/policy/unlimited/default_local.policy
+	darwin-arm64/conf/sound.properties
+	darwin-arm64/include/classfile_constants.h
+	darwin-arm64/include/darwin/jawt_md.h
+	darwin-arm64/include/darwin/jni_md.h
+	darwin-arm64/include/jawt.h
+	darwin-arm64/include/jdwpTransport.h
+	darwin-arm64/include/jni.h
+	darwin-arm64/include/jvmti.h
+	darwin-arm64/include/jvmticmlr.h
+	darwin-arm64/jmods/java.base.jmod
+	darwin-arm64/jmods/java.compiler.jmod
+	darwin-arm64/jmods/java.datatransfer.jmod
+	darwin-arm64/jmods/java.desktop.jmod
+	darwin-arm64/jmods/java.instrument.jmod
+	darwin-arm64/jmods/java.logging.jmod
+	darwin-arm64/jmods/java.manage
+Aborting
+prebuilts/jdk/jdk11/: leaving master; does not track upstream
+error: prebuilts/jdk/jdk11/: platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1
