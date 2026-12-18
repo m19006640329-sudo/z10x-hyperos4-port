@@ -140,20 +140,20 @@ jobs:
           ABORT=0
           # 同步期间实时清空间（构建不需要）：prebuilts/sdk 的 jar、external/clang、多余的 clang 版本
           cat > "$HOME/janitor.sh" <<'EOJ'
-#!/bin/bash
-while [ ! -f "$HOME/JANITOR_STOP" ]; do
-  sleep 60
-  if [ -d "$WORKDIR/prebuilts/sdk" ]; then
-    find "$WORKDIR/prebuilts/sdk" -type f ! -name '*.txt' -delete 2>/dev/null
-  fi
-  rm -rf "$WORKDIR/external/clang" 2>/dev/null
-  D="$WORKDIR/prebuilts/clang/host/linux-x86"
-  if [ -d "$D" ] && ! pgrep -f 'prebuilts/clang' > /dev/null; then
-    ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
-  fi
-  df -h "$WORKDIR" > "$HOME/janitor-status.txt" 2>&1
-done
-EOJ
+          #!/bin/bash
+          while [ ! -f "$HOME/JANITOR_STOP" ]; do
+            sleep 60
+            if [ -d "$WORKDIR/prebuilts/sdk" ]; then
+              find "$WORKDIR/prebuilts/sdk" -type f ! -name '*.txt' -delete 2>/dev/null
+            fi
+            rm -rf "$WORKDIR/external/clang" 2>/dev/null
+            D="$WORKDIR/prebuilts/clang/host/linux-x86"
+            if [ -d "$D" ] && ! pgrep -f 'prebuilts/clang' > /dev/null; then
+              ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
+            fi
+            df -h "$WORKDIR" > "$HOME/janitor-status.txt" 2>&1
+          done
+          EOJ
           chmod +x "$HOME/janitor.sh"
           rm -f "$HOME/JANITOR_STOP"
           nohup "$HOME/janitor.sh" > /dev/null 2>&1 &
