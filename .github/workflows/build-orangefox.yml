@@ -78,12 +78,14 @@ jobs:
 
       - name: Sync OrangeFox fox_14.1
         run: |
-          set -euxo pipefail
+          set -o pipefail
+          git config --global --add safe.directory '*'
           git clone --depth=1 https://gitlab.com/OrangeFox/sync.git "$HOME/orangefox_sync"
           cd "$HOME/orangefox_sync"
-          ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR"
-          echo "--- Disk after sync ---"
+          ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" 2>&1 | tee "$HOME/sync.log"
+          echo "sync rc=$?"
           df -h "$WORKDIR"
+          du -sh "$WORKDIR" 2>/dev/null || true
           rm -rf "$WORKDIR/.repo"
           df -h "$WORKDIR"
 
@@ -135,10 +137,13 @@ jobs:
           path: release_out/*
           retention-days: 30
 
-      - name: Upload build log on failure
+      - name: Upload logs on failure
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: build-log
-          path: /home/runner/build.log
+          name: failure-logs
+          path: |
+            /home/runner/sync.log
+            /home/runner/build.log
+          if-no-files-found: warn
           retention-days: 7
