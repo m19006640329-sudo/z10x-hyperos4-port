@@ -1,41 +1,13 @@
-Fri Dec 18 22:51:29 UTC 2026
+Fri Dec 18 22:51:31 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   58G   15G  80% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           6
-Swap:              4           0           4
---- top mem ---
-  RSS %CPU COMMAND
-97140  1.2 provjobd3098002
-47368  0.1 Runner.Listener
-44016  0.0 multipathd
-37372  0.3 Runner.Worker
-20036  0.0 snapd
-17724  0.0 python3
-15688  0.0 php-fpm8.1
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-355M	/mnt/fox_14.1/packages
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-28G	/mnt/fox_14.1/prebuilts
---- .repo size ---
-4.5G	/mnt/fox_14.1/.repo
---- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-14G	/mnt/fox_14.1/prebuilts/rust
+39G	/mnt/fox_14.1
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+160:error: The following untracked working tree files would be overwritten by checkout:
+245:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+246:error: The following untracked working tree files would be overwritten by checkout:
 379:error: prebuilts/go/linux-x86/: platform/prebuilts/go/linux-x86 checkout 278e43da00640f7005cfff1519f51be476ebc388
 380:error: The following untracked working tree files would be overwritten by checkout:
 436:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
@@ -66,7 +38,97 @@ Swap:              4           0           4
 1392:Try re-running with "-j1 --fail-fast" to exit at the first error.
 1394:Repo command failed due to the following `SyncError` errors:
 1400:+10 additional errors...
---- tail sync.log ---
+--- log tail 120 ---
+	Android.bp
+	BUILD
+	CMakeLists.txt
+	COPYING.txt
+	ChangeLog.txt
+	INSTALL.md
+	LICENSE
+	METADATA
+	MODULE_LICENSE_BSD
+	OWNERS
+	README.md
+	WORKSPACE
+	android/defines.h
+	android/gflags/gflags.h
+	android/gflags/gflags_completions.h
+	android/gflags/gflags_declare.h
+	android/gflags/gflags_google.h
+	appveyor.yml
+	bazel/gflags.bzl
+	cmake/README_runtime.txt
+	cmake/cmake_uninstall.cmake.in
+	cmake/config.cmake.in
+	cmake/execute_test.cmake
+	cmake/package.cmake.in
+	cmake/package.pc.in
+	cmake/utils.cmake
+	cmake/version.cmake.in
+	src/config.h
+	src/defines.h.in
+	src/gflags.cc
+	src/gflags.h.in
+	src/gflags_completions.cc
+	src/gflags_completions.h.in
+	src/gflags_completions.sh
+	src/gflags_declare.h.in
+	src/gflags_ns.h.in
+	src/gflags_reporting.cc
+	src/mutex.h
+	src/util.h
+	src/windows_port.cc
+	src/windows_port.h
+	test/CMakeLists.txt
+	test/config/CMakeLists.txt
+	test/config/main.cc
+	test/flagfile.1
+	test/flagfile.2
+	test/flagfile.3
+	test/gflags_build.py.in
+	test/gflags_declare_flags.cc
+	test/gflags_declare_test.cc
+	test/gflags_strip_flags_test.cc
+	test/gflags_strip_flags_test.cmake
+	test/gflags_unittest.cc
+	test/gflags_unittest_flagfile
+	test/nc/CMakeLists.txt
+	test/nc/gflags_nc.cc
+Please move or remove them before you switch branches.
+Aborting
+external/gflags/: leaving master; does not track upstream
+error: external/gflags/: platform/external/gflags checkout 08ab5237c114d5c0eac1090c56f941d3f639d7d3
+error: Unable to fully sync the tree
+error: Checking out local projects failed.
+Failing repos (checkout):
+external/gflags
+external/guava
+hardware/google/interfaces
+hardware/google/pixel
+prebuilts/bazel/common
+prebuilts/bazel/linux-x86_64
+prebuilts/build-tools
+prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8
+prebuilts/go/linux-x86
+prebuilts/jdk/jdk11
+prebuilts/jdk/jdk17
+prebuilts/misc
+prebuilts/sdk
+prebuilts/tools
+prebuilts/tools-lineage
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455 
+platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214 
+platform/prebuilts/go/linux-x86 checkout 278e43da00640f7005cfff1519f51be476ebc388 
+platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa 
+platform/prebuilts/build-tools checkout 84d04c76b72691cf1f4639c12bda519930229e09 
++10 additional errors...
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
