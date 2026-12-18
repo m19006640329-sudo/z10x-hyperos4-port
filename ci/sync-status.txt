@@ -1,26 +1,26 @@
-Fri Dec 18 16:59:35 UTC 2026
+Fri Dec 18 17:03:26 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   58G   16G  80% /
+/dev/root        73G   70G  3.4G  96% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           0           0           7           7
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-2110796 36.0 git
-92844  0.5 provjobd1107884
-46504  0.1 Runner.Listener
+89704  1.0 provjobd1107884
+44436  0.1 Runner.Listener
 44016  0.0 multipathd
-33320  0.3 Runner.Worker
-19976  0.0 snapd
-18320  0.1 python3
+27692  0.3 Runner.Worker
+18312  0.1 python3
+15148  0.0 dockerd
+14524  0.0 mono
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 344M	/mnt/fox_14.1/packages
-693M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/external
+389M	/mnt/fox_14.1/vendor
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
+2.1G	/mnt/fox_14.1/external
 31G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 15G	/mnt/fox_14.1/.repo
@@ -37,25 +37,6 @@ Swap:              2           0           2
 17G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
 --- tail sync.log ---
--- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-[repo-shim] installed shrink local manifest (162 removals)
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-Finalizing sync state...
-repo sync has finished successfully.
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
@@ -67,3 +48,22 @@ Cloning into '/mnt/fox_14.1/system/update_engine'...
 -- fox_14.1 system/update_engine successfully cloned.
 -- Cloning the fox_14.1 system/vold ...
 Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
+-- fox_14.1 external/zstd successfully cloned.
+-- Cloning se_omapi ...
+Cloning into 'external/se_omapi'...
+-- se_omapi has been cloned successfully
+-- Moving the TWRP recovery sources to /tmp
+-- Pulling the OrangeFox recovery sources ...
+Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Fri Dec 18 17:02:16 UTC 2026
+-- Start time=Fri Dec 18 16:47:00 UTC 2026
+-- Now, clone your device trees to the correct locations!
