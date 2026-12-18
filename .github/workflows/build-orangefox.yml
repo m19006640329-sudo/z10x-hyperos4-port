@@ -66,8 +66,11 @@ jobs:
 
       - name: Setup swap (2G)
         run: |
-          # 不再新建 swapfile：runner 自带 3G swap，磁盘只剩 73G，省下 2G 给源码树
-          swapon --show || true
+          # 7G 内存编 AOSP 容易 OOM，加 2G swap 兜底
+          sudo fallocate -l 2G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=2048
+          sudo chmod 600 /swapfile_build
+          sudo mkswap /swapfile_build
+          sudo swapon /swapfile_build
           free -h; df -h "$WORKDIR"
 
       - name: Install deps
@@ -300,19 +303,39 @@ jobs:
           source device/vivo/pd2445/fox_pd2445.sh
           source build/envsetup.sh
           lunch fox_pd2445-ap2a-eng || lunch fox_pd2445-eng
+          # out/ 空间不足时先腾地方（jdk 预编译只与 java 模块有关，本目标全是 native）
+          AVAIL=$(df -BM --output=avail "$WORKDIR" | tail -1 | tr -dc '0-9')
+          echo "free before build: ${AVAIL} MB"
+          if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 9000 ] && [ -d prebuilts/jdk ]; then
+            echo "freeing prebuilts/jdk to make room for out/"
+            rm -rf prebuilts/jdk || true
+          fi
+          df -h "$WORKDIR"
+          WT="$GITHUB_WORKSPACE/device_tree"
+          git -C "$WT" config user.name ci
+          git -C "$WT" config user.email ci@ci
+          nohup mka adbd vendorbootimage -j8 > "$HOME/build.log" 2>&1 &
+          BPID=$!
+          while kill -0 "$BPID" 2>/dev/null; do
+            sleep 120
+            {
+              date
+              df -h "$WORKDIR" | tail -2
+              free -g | head -2
+              echo '--- build log tail ---'
+              tail -5 "$HOME/build.log"
+            } > "$WT/ci/build-status.txt" 2>/dev/null
+            git -C "$WT" add ci/build-status.txt 2>/dev/null
+            git -C "$WT" commit -q -m "ci: build status $(date -u +%H:%M:%S)" 2>/dev/null || true
+            git -C "$WT" push -q origin HEAD:main 2>/dev/null || true
+          done
           set +e
-          mka adbd vendorbootimage -j"$(nproc --all)" 2>&1 | tee "$HOME/build.log"
-          MKA_RC=${PIPESTATUS[0]}
+          wait "$BPID"; MKA_RC=$?
           set -e
           if [ "$MKA_RC" != "0" ]; then
-            echo "===== mka failed (rc=$MKA_RC), soong diagnostics ====="
-            for M in $(grep -ohE 'module "[^"]+" variant' "$HOME/build.log" | sed 's/module "//; s/" variant//' | sort -u | head -5); do
-              echo "--- module: $M"
-              grep -rl "$M" --include=Android.bp . 2>/dev/null | head -3 || true
-            done
-            echo "===== telecom aconfig diagnostics ====="
-            ls -d packages/services/Telecomm 2>/dev/null || echo 'packages/services/Telecomm MISSING'
-            grep -rl 'telecom_flags' --include=Android.bp --include=*.aconfig . 2>/dev/null | head -10 || true
+            echo "===== mka failed (rc=$MKA_RC) ====="
+            tail -40 "$HOME/build.log"
+            df -h "$WORKDIR" || true
             echo "===== end diagnostics ====="
             exit "$MKA_RC"
           fi
