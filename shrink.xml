@@ -392,7 +392,6 @@
   <remove-project path="prebuilts/vndk/v33" />
   <remove-project path="prebuilts/vndk/v34" />
   <remove-project path="sdk" />
-  <remove-project path="test/app_compat/csuite" />
   <remove-project path="test/dittosuite" />
   <remove-project path="test/framework" />
   <remove-project path="test/robolectric-extensions" />
