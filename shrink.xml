@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remove-project path="cts" />
   <remove-project path="development" />
   <remove-project path="device/common" />
   <remove-project path="external/android_onboarding" />
