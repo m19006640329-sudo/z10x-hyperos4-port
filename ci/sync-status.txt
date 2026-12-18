@@ -1,18 +1,18 @@
-Fri Dec 18 14:56:22 UTC 2026
+Fri Dec 18 14:57:55 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   25G   48G  35% /
+/dev/root        73G   31G   43G  43% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-164488 1.2 Runner.Worker
-117724 0.8 provjobd1303355
-100176 0.4 Runner.Listener
+349284 37.6 git
+165212 0.9 Runner.Worker
+117156 0.9 provjobd1303355
+106132 0.4 Runner.Listener
 70640  0.0 dockerd
+60768 53.4 git
 48752  0.0 php-fpm8.1
-44048  0.0 multipathd
-42752  0.0 containerd
 --- kernel tail ---
 [    9.952230] audit: type=1400 audit(1797605400.308:44): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1071 comm="apparmor_parser"
 [   10.217648] Initializing XFRM netlink socket
@@ -30,14 +30,14 @@ Swap:              4           0           4
 [  298.449912] systemd-fstab-generator[2704]: Checking was requested for "ephemeral0", but it is not a device.
 [  298.449925] systemd-fstab-generator[2704]: x-systemd.device-timeout ignored for ephemeral0
 --- du top ---
-204K	/mnt/fox_14.1/device
-26M	/mnt/fox_14.1/dalvik
-33M	/mnt/fox_14.1/bootable
-39M	/mnt/fox_14.1/build
-65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
-1.7G	/mnt/fox_14.1/external
+110M	/mnt/fox_14.1/libcore
+119M	/mnt/fox_14.1/hardware
+344M	/mnt/fox_14.1/packages
+877M	/mnt/fox_14.1/prebuilts
 2.0G	/mnt/fox_14.1/cts
+2.0G	/mnt/fox_14.1/frameworks
+2.1G	/mnt/fox_14.1/external
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
