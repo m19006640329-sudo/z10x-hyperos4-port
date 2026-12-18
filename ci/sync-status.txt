@@ -1,41 +1,13 @@
-Fri Dec 18 23:44:47 UTC 2026
+Fri Dec 18 23:44:49 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           6
-Swap:              6           0           6
---- top mem ---
-  RSS %CPU COMMAND
-87556  0.5 provjobd3913774
-48648  0.1 Runner.Listener
-44048  0.0 multipathd
-36600  0.3 Runner.Worker
-23052  0.0 php-fpm8.1
-17580  0.0 dockerd
-17416  0.1 python3
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-355M	/mnt/fox_14.1/packages
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-28G	/mnt/fox_14.1/prebuilts
---- .repo size ---
-4.5G	/mnt/fox_14.1/.repo
---- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-14G	/mnt/fox_14.1/prebuilts/rust
+39G	/mnt/fox_14.1
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+160:error: The following untracked working tree files would be overwritten by checkout:
+245:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+246:error: The following untracked working tree files would be overwritten by checkout:
 309:error: prebuilts/tools/: platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82
 310:error: The following untracked working tree files would be overwritten by checkout:
 366:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
@@ -66,7 +38,97 @@ Swap:              6           0           6
 1392:Try re-running with "-j1 --fail-fast" to exit at the first error.
 1394:Repo command failed due to the following `SyncError` errors:
 1400:+10 additional errors...
---- tail sync.log ---
+--- log tail 120 ---
+	android/guava-testlib/src/com/google/common/collect/testing/CollectionTestSuiteBuilder.java
+	android/guava-testlib/src/com/google/common/collect/testing/ConcurrentMapTestSuiteBuilder.java
+	android/guava-testlib/src/com/google/common/collect/testing/ConcurrentNavigableMapTestSuiteBuilder.java
+	android/guava-testlib/src/com/google/common/collect/testing/DerivedCollectionGenerators.java
+	android/guava-testlib/src/com/google/common/collect/testing/DerivedComparable.java
+	android/guava-testlib/src/com/google/common/collect/testing/DerivedGenerator.java
+	android/guava-testlib/src/com/google/common/collect/testing/DerivedTestIteratorGenerator.java
+	android/guava-testlib/src/com/google/common/collect/testing/ElementTypesAreNonnullByDefault.java
+	android/guava-testlib/src/com/google/common/collect/testing/FeatureSpecificTestSuiteBuilder.java
+	android/guava-testlib/src/com/google/common/collect/testing/Helpers.java
+	android/guava-testlib/src/com/google/common/collect/testing/IteratorFeature.java
+	android/guava-testlib/src/com/google/common/collect/testing/IteratorTester.java
+	android/guava-testlib/src/com/google/common/collect/testing/ListIteratorTester.java
+	android/guava-testlib/src/com/google/common/collect/testing/ListTestSuiteBuilder.java
+	android/guava-testlib/src/com/google/common/collect/testing/MapInterfaceTest.java
+	android/guava-testlib/src/com/google/common/collect/testing/MapTestSuiteBuilder.java
+	android/guava-testlib/src/com/google/common/collect/testing/MinimalCollection.java
+	android/guava-testlib/src/com/google/common/collect/testing/MinimalIterable.java
+	android/guava-testlib/src/com/googl
+Aborting
+external/guava/: leaving master; does not track upstream
+error: external/guava/: platform/external/guava checkout 95a504e10064d1cfa0ee5f621485b0f103187a64
+error: The following untracked working tree files would be overwritten by checkout:
+	LICENSE
+	README.md
+	android_tools/BUILD
+	android_tools/WORKSPACE
+	android_tools/android_tools/BUILD
+	android_tools/android_tools/ImportDepsChecker_deploy.jar
+	android_tools/android_tools/WORKSPACE
+	android_tools/android_tools/all_android_tools_deploy.jar
+	android_tools/android_tools/desugar_jdk_libs.jar
+	android_tools/android_tools/version.txt
+	bazel-complete.bash
+	proto/README.md
+	proto/analysis_v2/Android.bp
+	proto/analysis_v2/analysis_v2.pb.go
+	proto/analysis_v2/analysis_v2.proto
+	proto/analysis_v2/go.mod
+	proto/build/Android.bp
+	proto/build/build.pb.go
+	proto/build/build.proto
+	proto/build/go.mod
+	proto/regen.sh
+	release_bazel.py
+	remote_java_tools/BUILD
+	remote_java_tools/WORKSPACE
+	remote_java_tools/java_tools/GenClass_deploy.jar
+	remote_java_tools/java_tools/JacocoCoverage_jarjar_deploy.jar
+	remote_java_tools/java_tools/JavaBuilder_deploy.jar
+	remote_java_tools/java_tools/Runner_deploy.jar
+	remote_java_tools/java_tools/VanillaJavaBuilder_deploy.jar
+	remote_java_tools/java_tools/proguard.jar
+	remote_java_tools/java_tools/turbine_direct_binary_deploy.jar
+	update.sh
+	update_tools.sh
+Please move or remove them before you switch branches.
+Aborting
+prebuilts/bazel/common/: leaving master; does not track upstream
+error: prebuilts/bazel/common/: platform/prebuilts/bazel/common checkout 412a875da5a1632c7fadcc1eb91abba4cf650356
+error: Unable to fully sync the tree
+error: Checking out local projects failed.
+Failing repos (checkout):
+external/gflags
+external/guava
+hardware/google/interfaces
+hardware/google/pixel
+prebuilts/bazel/common
+prebuilts/bazel/linux-x86_64
+prebuilts/build-tools
+prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8
+prebuilts/go/linux-x86
+prebuilts/jdk/jdk11
+prebuilts/jdk/jdk17
+prebuilts/misc
+prebuilts/sdk
+prebuilts/tools
+prebuilts/tools-lineage
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455 
+platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214 
+platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82 
+platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa 
+platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1 
++10 additional errors...
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
