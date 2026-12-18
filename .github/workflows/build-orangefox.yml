@@ -115,19 +115,21 @@ jobs:
           src = open('orangefox_sync.sh', encoding='utf-8', errors='replace').read()
           fn = '''
           phase_sync() {
-            __p1=$(repo list -p 2>/dev/null | grep -v '^prebuilts/' | tr '\\n' ' ')
-            __p2=$(repo list -p 2>/dev/null | grep '^prebuilts/' | tr '\\n' ' ')
-            if [ -z "$__p1" ] || [ -z "$__p2" ]; then
+            __all=$(repo list -p 2>/dev/null)
+            if [ -z "$__all" ]; then
               repo sync "$@"; return $?
             fi
-            echo "[phase_sync] phase1 non-prebuilts: $(echo $__p1 | wc -w) projects"
-            repo sync "$@" $__p1 || return 1
-            rm -rf .repo/projects .repo/project-objects
-            df -h . || true
-            echo "[phase_sync] phase2 prebuilts: $(echo $__p2 | wc -w) projects"
-            repo sync "$@" $__p2 || return 1
-            rm -rf .repo/projects .repo/project-objects
-            df -h . || true
+            __g1=$(echo "$__all" | grep -v '^prebuilts/')
+            __g2=$(echo "$__all" | grep '^prebuilts/' | grep -vE '^prebuilts/(rust|clang)/')
+            __g3=$(echo "$__all" | grep -E '^prebuilts/rust/')
+            __g4=$(echo "$__all" | grep -E '^prebuilts/clang/')
+            for __g in "$__g1" "$__g2" "$__g3" "$__g4"; do
+              [ -z "$__g" ] && continue
+              echo "[phase_sync] syncing $(echo $__g | wc -w) projects"
+              repo sync "$@" $(echo "$__g") || return 1
+              rm -rf .repo/projects .repo/project-objects
+              df -h . || true
+            done
             return 0
           }
           '''
@@ -181,6 +183,15 @@ jobs:
                 ls -d "$D"/clang-r* 2>/dev/null | grep -vx "$D/$DEF" | xargs -r rm -rf
               else
                 ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
+              fi
+            fi
+            R="$WORKDIR/prebuilts/rust/linux-x86"
+            RG="$WORKDIR/build/soong/rust/config/global.go"
+            if [ -d "$R" ] && ! pgrep -f 'prebuilts/rust' > /dev/null; then
+              RV=""
+              if [ -f "$RG" ]; then RV=$(grep -oE 'RustDefaultVersion[^"]*"[0-9.]+"' "$RG" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1); fi
+              if [ -n "$RV" ] && [ -d "$R/$RV" ]; then
+                ls -d "$R"/*/ 2>/dev/null | grep -vx "$R/$RV/" | xargs -r rm -rf
               fi
             fi
             df -h "$WORKDIR" > "$HOME/janitor-status.txt" 2>&1
@@ -256,6 +267,14 @@ jobs:
             ( cd "$CLANG_DIR" 2>/dev/null && ls -d clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf ) || true
           fi
           ls -d "$CLANG_DIR"/clang-r* 2>/dev/null || true
+          # rust 预编译同样只留 soong 默认版本（prebuilts/rust 有 11G）
+          RUST_DIR="$WORKDIR/prebuilts/rust/linux-x86"
+          RVER=$(grep -oE 'RustDefaultVersion[^"]*"[0-9.]+"' "$WORKDIR/build/soong/rust/config/global.go" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1 || true)
+          echo "soong default rust: ${RVER:-<unknown>}"
+          if [ -n "$RVER" ] && [ -d "$RUST_DIR/$RVER" ]; then
+            ( cd "$RUST_DIR" && ls -d */ 2>/dev/null | grep -vx "$RVER/" | xargs -r rm -rf )
+          fi
+          ls -d "$RUST_DIR"/*/ 2>/dev/null || true
           # prebuilts/sdk 不能删：soong 的 prebuilt_apis/nodeps 会校验每个 jar 与 *.api.*.latest 是否存在
           df -h "$WORKDIR"
           mkdir -p device/vivo
