@@ -66,10 +66,8 @@ jobs:
 
       - name: Setup swap (2G)
         run: |
-          sudo fallocate -l 2G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=2048
-          sudo chmod 600 /swapfile_build
-          sudo mkswap /swapfile_build
-          sudo swapon /swapfile_build
+          # 不再新建 swapfile：runner 自带 3G swap，磁盘只剩 73G，省下 2G 给源码树
+          swapon --show || true
           free -h; df -h "$WORKDIR"
 
       - name: Install deps
@@ -139,6 +137,26 @@ jobs:
             done
           }
           RC=1
+          ABORT=0
+          # 同步期间实时清空间（构建不需要）：prebuilts/sdk 的 jar、external/clang、多余的 clang 版本
+          cat > "$HOME/janitor.sh" <<'EOJ'
+#!/bin/bash
+while [ ! -f "$HOME/JANITOR_STOP" ]; do
+  sleep 60
+  if [ -d "$WORKDIR/prebuilts/sdk" ]; then
+    find "$WORKDIR/prebuilts/sdk" -type f ! -name '*.txt' -delete 2>/dev/null
+  fi
+  rm -rf "$WORKDIR/external/clang" 2>/dev/null
+  D="$WORKDIR/prebuilts/clang/host/linux-x86"
+  if [ -d "$D" ] && ! pgrep -f 'prebuilts/clang' > /dev/null; then
+    ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
+  fi
+  df -h "$WORKDIR" > "$HOME/janitor-status.txt" 2>&1
+done
+EOJ
+          chmod +x "$HOME/janitor.sh"
+          rm -f "$HOME/JANITOR_STOP"
+          nohup "$HOME/janitor.sh" > /dev/null 2>&1 &
           for TRY in 1 2; do
             echo "=== sync attempt $TRY ==="
             if [ "$TRY" = "1" ]; then
@@ -157,6 +175,10 @@ jobs:
                 ps -eo rss,pcpu,comm --sort=-rss | head -8
                 echo '--- du top ---'
                 du -xsh "$WORKDIR"/* 2>/dev/null | sort -h | tail -8 || true
+                echo '--- .repo size ---'
+                du -xsh "$WORKDIR/.repo" 2>/dev/null || true
+                echo '--- prebuilts detail ---'
+                du -xsh "$WORKDIR"/prebuilts/* 2>/dev/null | sort -h | tail -10 || true
                 echo '--- log errors ---'
                 grep -inE 'error|fatal|failed|no space|cannot|denied' "$HOME/sync.log" 2>/dev/null | tail -30 || true
                 echo '--- tail sync.log ---'
@@ -168,16 +190,18 @@ jobs:
               AVAIL=$(df -BM --output=avail "$WORKDIR" 2>/dev/null | tail -1 | tr -dc '0-9')
               if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 3000 ]; then
                 echo "disk nearly full (${AVAIL}MB), aborting sync to keep runner alive"
+                ABORT=1
                 pkill -f 'orangefox_sync.sh' 2>/dev/null || true
                 pkill -f 'repo sync' 2>/dev/null || true
                 break
               fi
             done
             wait "$SPID"; RC=$?
-            echo "sync attempt $TRY rc=$RC"
-            if [ "$RC" = "0" ]; then break; fi
+            echo "sync attempt $TRY rc=$RC abort=$ABORT"
+            if [ "$RC" = "0" ] || [ "$ABORT" = "1" ]; then break; fi
             sleep 20
           done
+          touch "$HOME/JANITOR_STOP"
           publish_status || true
           test "$RC" = "0"
           rm -rf "$WORKDIR/.repo"
