@@ -27,20 +27,22 @@ jobs:
 
       - name: Clean disk and select largest workspace
         run: |
+          set -o pipefail
           echo "CPU: $(nproc --all) | RAM: $(free -g | awk '/Mem:/ {print $2}') GB"
-          df -h / /mnt
+          df -h / /mnt || true
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache \
             /usr/local/share/boost /usr/share/swift /usr/local/.ghcup /opt/microsoft /opt/google \
             /usr/local/share/powershell /usr/lib/google-cloud-sdk /usr/lib/jvm /usr/share/miniconda \
             /usr/local/julia* /usr/lib/firefox /opt/az /usr/local/share/chromium || true
           sudo docker image prune --all --force || true
           sudo apt-get clean
-          df -h / /mnt
+          df -h / /mnt || true
           ROOT_MB=$(df -BM --output=avail / | tail -1 | tr -dc '0-9')
           MNT_MB=$(df -BM --output=avail /mnt 2>/dev/null | tail -1 | tr -dc '0-9')
           MNT_MB=${MNT_MB:-0}
-          echo "Free: / = ${ROOT_MB} MB, /mnt = ${MNT_MB} MB"
-          if [ "$MNT_MB" -gt "$ROOT_MB" ] && [ "$MNT_MB" -gt 20000 ]; then
+          DIAG="free / = ${ROOT_MB} MB, /mnt = ${MNT_MB} MB"
+          echo "$DIAG"
+          if [ -d /mnt ] && [ "$MNT_MB" -gt 30000 ]; then
             WORKDIR=/mnt/fox_14.1
             sudo mkdir -p "$WORKDIR" && sudo chown -R "$(id -u):$(id -g)" "$WORKDIR"
           else
@@ -48,11 +50,18 @@ jobs:
             mkdir -p "$WORKDIR"
           fi
           echo "WORKDIR=$WORKDIR" >> "$GITHUB_ENV"
+          echo "DIAG=$DIAG" >> "$GITHUB_ENV"
           echo "Selected WORKDIR=$WORKDIR"
+          mkdir -p "$GITHUB_WORKSPACE/device_tree/ci"
+          { echo "$DIAG"; echo "WORKDIR=$WORKDIR"; echo; df -h; } > "$GITHUB_WORKSPACE/device_tree/ci/disk.txt"
+          cd "$GITHUB_WORKSPACE/device_tree"
+          git -c user.name=ci -c user.email=ci@ci add ci/disk.txt
+          git -c user.name=ci -c user.email=ci@ci commit -q -m "ci: disk diag" || true
+          git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main || true
 
-      - name: Setup swap (16G)
+      - name: Setup swap (12G)
         run: |
-          sudo fallocate -l 16G /swapfile_build
+          sudo fallocate -l 12G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=12288
           sudo chmod 600 /swapfile_build
           sudo mkswap /swapfile_build
           sudo swapon /swapfile_build
@@ -71,31 +80,31 @@ jobs:
           curl -fsSL https://storage.googleapis.com/git-repo-downloads/repo -o "$HOME/bin/repo"
           chmod a+x "$HOME/bin/repo"
           echo "$HOME/bin" >> "$GITHUB_PATH"
-          git config --global user.name "builder"
-          git config --global user.email "builder@users.noreply.github.com"
+          git config --global user.name "ci"
+          git config --global user.email "ci@ci"
           git config --global color.ui false
+          git config --global --add safe.directory '*'
           sudo apt-get clean
 
       - name: Sync OrangeFox fox_14.1
         run: |
           set -o pipefail
-          git config --global --add safe.directory '*'
           git clone --depth=1 https://gitlab.com/OrangeFox/sync.git "$HOME/orangefox_sync"
           cd "$HOME/orangefox_sync"
           nohup ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" > "$HOME/sync.log" 2>&1 &
           SPID=$!
           while kill -0 "$SPID" 2>/dev/null; do
-            sleep 60
+            sleep 90
             {
               date
-              df -h / /mnt "$WORKDIR" 2>/dev/null
+              df -h "$WORKDIR" || true
               free -g
               echo '--- tail sync.log ---'
               tail -40 "$HOME/sync.log"
-            } > "$GITHUB_WORKSPACE/ci_status.txt" 2>/dev/null
-            cd "$GITHUB_WORKSPACE"
-            git -c user.name=ci -c user.email=ci@ci add ci_status.txt 2>/dev/null
-            git -c user.name=ci -c user.email=ci@ci commit -q -m "ci-status $(date -u +%H:%M:%S)" 2>/dev/null || true
+            } > "$GITHUB_WORKSPACE/device_tree/ci/sync-status.txt" 2>/dev/null
+            cd "$GITHUB_WORKSPACE/device_tree"
+            git -c user.name=ci -c user.email=ci@ci add ci/sync-status.txt 2>/dev/null
+            git -c user.name=ci -c user.email=ci@ci commit -q -m "ci: sync status $(date -u +%H:%M:%S)" 2>/dev/null || true
             git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main 2>/dev/null || true
             cd "$HOME/orangefox_sync"
           done
@@ -104,13 +113,13 @@ jobs:
           {
             echo "sync finished rc=$RC"
             date
-            df -h "$WORKDIR"
+            df -h "$WORKDIR" || true
             du -sh "$WORKDIR" 2>/dev/null || true
-            tail -60 "$HOME/sync.log"
-          } > "$GITHUB_WORKSPACE/ci_status.txt"
-          cd "$GITHUB_WORKSPACE"
-          git -c user.name=ci -c user.email=ci@ci add ci_status.txt
-          git -c user.name=ci -c user.email=ci@ci commit -q -m "ci-status done rc=$RC" || true
+            tail -80 "$HOME/sync.log"
+          } > "$GITHUB_WORKSPACE/device_tree/ci/sync-status.txt"
+          cd "$GITHUB_WORKSPACE/device_tree"
+          git -c user.name=ci -c user.email=ci@ci add ci/sync-status.txt
+          git -c user.name=ci -c user.email=ci@ci commit -q -m "ci: sync done rc=$RC" || true
           git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main || true
           test "$RC" = "0"
           rm -rf "$WORKDIR/.repo"
@@ -118,7 +127,7 @@ jobs:
 
       - name: Install device tree
         run: |
-          set -euxo pipefail
+          set -eo pipefail
           cd "$WORKDIR"
           mkdir -p device/vivo
           rm -rf device/vivo/pd2445
@@ -149,7 +158,7 @@ jobs:
 
       - name: Stage artifacts
         run: |
-          set -euxo pipefail
+          set -eo pipefail
           OUT="$WORKDIR/out/target/product/pd2445"
           STAGE="$GITHUB_WORKSPACE/release_out"
           mkdir -p "$STAGE"
