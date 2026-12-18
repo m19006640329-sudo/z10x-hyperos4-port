@@ -7,7 +7,6 @@
   <remove-project path="external/anonymous-counting-tokens" />
   <remove-project path="external/cronet" />
   <remove-project path="external/dng_sdk" />
-  <remove-project path="external/error_prone" />
   <remove-project path="external/federated-compute" />
   <remove-project path="external/grpc-grpc" />
   <remove-project path="external/grpc-grpc-java" />
