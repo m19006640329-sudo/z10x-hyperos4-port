@@ -1,0 +1,10 @@
+DEVICE_PATH := device/vivo/pd2445
+
+$(call inherit-product, $(DEVICE_PATH)/device.mk)
+
+PRODUCT_DEVICE := pd2445
+PRODUCT_NAME := fox_pd2445
+PRODUCT_BRAND := vivo
+PRODUCT_MODEL := iQOO Z10x
+PRODUCT_MANUFACTURER := vivo
+PRODUCT_RELEASE_NAME := PD2445

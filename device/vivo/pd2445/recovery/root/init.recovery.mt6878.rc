@@ -1,0 +1,18 @@
+on fs
+    start boot-hal-1-2
+    symlink /dev/block /dev/block/bootdevice
+    chmod 0666 /dev/kmsg
+    start mitee-helper
+    setprop vendor.teefs_state ready
+    setprop ro.hardware.gatekeeper mitee
+    mkdir /mnt/vendor/persist 0755 system system
+    mount_all /system/etc/persist.fstab --early
+    mkdir /mnt/vendor/persist/data 0755 system system
+    mount none /mnt/vendor/persist /persist bind
+
+on post-fs
+    start health-hal-2-1
+
+on boot
+    start mtk.plpath.utils.link
+    setprop sys.usb.config adb

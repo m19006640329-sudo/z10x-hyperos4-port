@@ -1,0 +1,15 @@
+cc_library_shared {
+    name: "libinit_pd2445",
+    vendor: true,
+    srcs: ["init_pd2445.cpp"],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+    header_libs: [
+        "libbase_headers",
+    ],
+    shared_libs: [
+        "libbase",
+    ],
+}

@@ -1,0 +1,40 @@
+# mount point       fstype      device                                  device2         flags
+/boot               emmc        /dev/block/by-name/boot
+/vendor_boot        emmc        /dev/block/by-name/vendor_boot
+/init_boot          emmc        /dev/block/by-name/init_boot
+/dtbo               emmc        /dev/block/by-name/dtbo
+/misc               emmc        /dev/block/by-name/misc
+/logo               emmc        /dev/block/by-name/logo
+/expdb              emmc        /dev/block/by-name/expdb
+
+/system_root        erofs       /dev/block/mapper/system                flags=display="System"
+/system_ext         erofs       /dev/block/mapper/system_ext            flags=display="System_ext"
+/product            erofs       /dev/block/mapper/product               flags=display="Product"
+/vendor             erofs       /dev/block/mapper/vendor                flags=display="Vendor"
+/odm                erofs       /dev/block/mapper/odm                   flags=display="Odm"
+/vendor_dlkm        erofs       /dev/block/mapper/vendor_dlkm           flags=display="Vendor_dlkm"
+/odm_dlkm           erofs       /dev/block/mapper/odm_dlkm              flags=display="Odm_dlkm"
+/system_dlkm        erofs       /dev/block/mapper/system_dlkm           flags=display="System_dlkm"
+/oem                erofs       /dev/block/mapper/cust                  flags=display="Cust"
+/vgc                erofs       /dev/block/mapper/vgc                   flags=display="Vgc"
+
+/metadata           f2fs        /dev/block/by-name/metadata             flags=display="Metadata";settings=fs_options.metadata.f2fs=inline_xattr,inline_data
+/data               f2fs        /dev/block/by-name/userdata             flags=display="Data";settings=fs_options.data.f2fs=inline_xattr;length=-16384
+/persist            ext4        /dev/block/by-name/persist              flags=display="Persist"
+/nvdata             ext4        /dev/block/by-name/nvdata               flags=display="Nvdata"
+/nvcfg              ext4        /dev/block/by-name/nvcfg                flags=display="Nvcfg"
+/protect_f          ext4        /dev/block/by-name/protect1             flags=display="Protect_f"
+/protect_s          ext4        /dev/block/by-name/protect2             flags=display="Protect_s"
+/factory            ext4        /dev/block/by-name/factory              flags=display="Factory"
+/logdata            ext4        /dev/block/by-name/logdata              flags=display="Logdata"
+/nvram              emmc        /dev/block/by-name/nvram
+/proinfo            emmc        /dev/block/by-name/proinfo
+/persistent         emmc        /dev/block/by-name/frp
+/modem              emmc        /dev/block/by-name/modem
+/efuse              emmc        /dev/block/by-name/efuse
+/vbmeta             emmc        /dev/block/by-name/vbmeta
+/vbmeta_system      emmc        /dev/block/by-name/vbmeta_system
+/vbmeta_vendor      emmc        /dev/block/by-name/vbmeta_vendor
+
+/external_sd        auto        /dev/block/mmcblk1p1                    /dev/block/mmcblk1
+/usb_otg            auto        /dev/block/sda1                         /dev/block/sda
