@@ -1,18 +1,18 @@
-Fri Dec 18 13:14:01 UTC 2026
+Fri Dec 18 13:15:35 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   48G  35% /
+/dev/root        73G   32G   41G  44% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-137576 1.1 Runner.Worker
-116764 0.6 provjobd3943444
-100548 0.3 Runner.Listener
-72272  0.0 dockerd
-49676  0.0 php-fpm8.1
-44016  0.0 multipathd
-43964  0.0 containerd
+137540 0.9 Runner.Worker
+117264 0.6 provjobd3943444
+105344 0.3 Runner.Listener
+77144 60.4 git
+72200  0.0 dockerd
+57064 46.9 git
+49044  0.0 php-fpm8.1
 --- kernel tail ---
 [   11.627579] overlayfs: fs on '/home/runner/.local/share/containers/storage/overlay/metacopy-check2214827189/l1' does not support file handles, falling back to xino=off.
 [   11.636089] Initializing XFRM netlink socket
@@ -30,14 +30,14 @@ Swap:              4           0           4
 [  374.270461] systemd-fstab-generator[2736]: Checking was requested for "ephemeral0", but it is not a device.
 [  374.270473] systemd-fstab-generator[2736]: x-systemd.device-timeout ignored for ephemeral0
 --- du top ---
-204K	/mnt/fox_14.1/device
-26M	/mnt/fox_14.1/dalvik
-33M	/mnt/fox_14.1/bootable
-39M	/mnt/fox_14.1/build
 65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
+110M	/mnt/fox_14.1/libcore
+119M	/mnt/fox_14.1/hardware
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/external
+2.0G	/mnt/fox_14.1/frameworks
+7.1G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
