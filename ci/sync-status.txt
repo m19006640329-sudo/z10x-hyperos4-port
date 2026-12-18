@@ -1,18 +1,18 @@
-Fri Dec 18 15:35:37 UTC 2026
+Fri Dec 18 15:37:23 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   44G   29G  61% /
+/dev/root        73G   52G   21G  72% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           6
+Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-84776  0.4 provjobd2378583
-44160 28.5 git
+959892 16.2 git
+88644  0.4 provjobd2378583
+44324  0.1 Runner.Listener
 44016  0.0 multipathd
-37828  0.2 Runner.Listener
-37056 16.1 git
-32220  0.5 Runner.Worker
-32056 23.8 git
+37788  0.4 Runner.Worker
+37320 20.4 git
+26476  0.1 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,7 +21,7 @@ Swap:              4           0           4
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-6.7G	/mnt/fox_14.1/prebuilts
+24G	/mnt/fox_14.1/prebuilts
 --- log errors ---
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
