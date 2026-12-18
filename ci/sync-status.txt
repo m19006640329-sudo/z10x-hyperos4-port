@@ -1,18 +1,18 @@
-Fri Dec 18 20:58:58 UTC 2026
+Fri Dec 18 21:01:47 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   64G  8.6G  89% /
+/dev/root        73G   65G  8.1G  89% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           0           0           6           7
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-4272632 22.1 git
-88596  1.5 provjobd1718919
-47352  0.1 Runner.Listener
+85048  1.8 provjobd1718919
 44016  0.0 multipathd
-35208  0.5 Runner.Worker
-19812  0.0 snapd
-19324  0.1 python3
+41688  0.1 Runner.Listener
+33116  0.4 Runner.Worker
+19888  0.0 snapd
+19156  0.1 python3
+14376  0.0 php-fpm8.1
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,7 +21,7 @@ Swap:              4           0           4
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-23G	/mnt/fox_14.1/prebuilts
+25G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 15G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
@@ -34,7 +34,7 @@ Swap:              4           0           4
 2.5G	/mnt/fox_14.1/prebuilts/jdk
 2.6G	/mnt/fox_14.1/prebuilts/misc
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-13G	/mnt/fox_14.1/prebuilts/rust
+14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
 13:error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
 14:error: 38302 bytes of body are still expected
@@ -48,17 +48,14 @@ Swap:              4           0           4
 27:error: 56878 bytes of body are still expected
 29:fatal: early EOF
 30:fatal: fetch-pack: invalid index-pack output
+31:error: Unable to fully sync the tree
+32:error: Downloading network changes failed.
+35:Try re-running with "-j1 --fail-fast" to exit at the first error.
+37:Repo command failed due to the following `SyncError` errors:
+38:GitCommandError: 'fetch --depth=1 --no-auto-gc --quiet --no-progress aosp --force --prune --recurse-submodules=no --no-tags tag android-14.0.0_r67 +refs/tags/android-14.0.0_r67:refs/tags/android-14.0.0_r67' on platform/prebuilts/clang/host/linux-x86 failed
+39:stdout: error: RPC failed; curl 92 HTTP/2 stream 0 was not closed cleanly: INTERNAL_ERROR (err 2)
+40:-- Failed to Sync the minimal manifest repo. Quitting.
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
-
-repo has been initialized in /mnt/fox_14.1
--- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
 [repo-shim] installed shrink local manifest (160 removals)
 error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
@@ -79,3 +76,13 @@ error: 56878 bytes of body are still expected
 fetch-pack: unexpected disconnect while reading sideband packet
 fatal: early EOF
 fatal: fetch-pack: invalid index-pack output
+error: Unable to fully sync the tree
+error: Downloading network changes failed.
+Failing repos (network):
+prebuilts/clang/host/linux-x86
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+GitCommandError: 'fetch --depth=1 --no-auto-gc --quiet --no-progress aosp --force --prune --recurse-submodules=no --no-tags tag android-14.0.0_r67 +refs/tags/android-14.0.0_r67:refs/tags/android-14.0.0_r67' on platform/prebuilts/clang/host/linux-x86 failed
+stdout: error: RPC failed; curl 92 HTTP/2 stream 0 was not closed cleanly: INTERNAL_ERROR (err 2)
+-- Failed to Sync the minimal manifest repo. Quitting.
