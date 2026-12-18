@@ -1,18 +1,18 @@
-Fri Dec 18 13:19:19 UTC 2026
+Fri Dec 18 13:21:29 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   44G   30G  60% /
+/dev/root        73G   55G   19G  75% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-163856 31.9 git
-86964  0.8 provjobd3943444
+2958136 43.6 git
+87372  1.2 provjobd3943444
+44948  0.2 Runner.Listener
 44016  0.0 multipathd
-43660  0.2 Runner.Listener
-40140  0.7 Runner.Worker
-28056  0.0 snapd
-24160  0.1 python3
+40852  0.6 Runner.Worker
+21704  0.1 python3
+18936  0.0 snapd
 --- kernel tail ---
 [   11.627579] overlayfs: fs on '/home/runner/.local/share/containers/storage/overlay/metacopy-check2214827189/l1' does not support file handles, falling back to xino=off.
 [   11.636089] Initializing XFRM netlink socket
@@ -32,22 +32,40 @@ Swap:              4           0           4
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
-693M	/mnt/fox_14.1/system
+124M	/mnt/fox_14.1/hardware
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/external
 2.0G	/mnt/fox_14.1/frameworks
-7.8G	/mnt/fox_14.1/prebuilts
+20G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
-
-repo has been initialized in /mnt/fox_14.1
+Finalizing sync state...
+repo sync has finished successfully.
 -- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-[repo-shim] installed shrink local manifest (428 removals)
+-- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
+patching file core/Makefile
+patching file core/config.mk
+patching file make/envsetup.sh
+-- The twrp-14 minimal manifest has been patched successfully
+-- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
+patching file remove-minimal.xml
+-- The twrp-14 .repo/manifests has been patched successfully
+Finalizing sync state...
+repo sync has finished successfully.
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
+patching file core/fs_mgr/liblp/include/liblp/builder.h
+-- The twrp-14 system/ has been patched successfully
+-- Patching the twrp-14 vendor/twrp ...
+patching file build/soong/Android.bp
+patching file config/BoardConfigSoong.mk
+-- The twrp-14 vendor/twrp has been patched successfully
+-- Cloning the fox_14.1 system/update_engine ...
+Cloning into '/mnt/fox_14.1/system/update_engine'...
+-- fox_14.1 system/update_engine successfully cloned.
+-- Cloning the fox_14.1 system/vold ...
+Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
