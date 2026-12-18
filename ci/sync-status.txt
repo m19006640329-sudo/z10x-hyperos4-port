@@ -1,18 +1,18 @@
-Fri Dec 18 20:53:48 UTC 2026
+Fri Dec 18 20:56:54 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   23G  69% /
+/dev/root        73G   59G   15G  81% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-842336 12.1 git
-87240  0.6 provjobd1718919
-53120  0.2 Runner.Listener
+2515500 22.6 git
+89024  0.9 provjobd1718919
+51840  0.1 Runner.Listener
 44016  0.0 multipathd
-40672  0.6 Runner.Worker
-37500 47.6 git
-22612  0.0 snapd
+35968  0.5 Runner.Worker
+20120  0.0 snapd
+19408  0.1 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,7 +21,7 @@ Swap:              4           0           4
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-13G	/mnt/fox_14.1/prebuilts
+19G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 15G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
@@ -33,8 +33,8 @@ Swap:              4           0           4
 770M	/mnt/fox_14.1/prebuilts/build-tools
 2.5G	/mnt/fox_14.1/prebuilts/jdk
 2.6G	/mnt/fox_14.1/prebuilts/misc
-2.6G	/mnt/fox_14.1/prebuilts/rust
 4.1G	/mnt/fox_14.1/prebuilts/sdk
+8.3G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
 13:error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
 14:error: 38302 bytes of body are still expected
