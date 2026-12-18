@@ -1,18 +1,18 @@
-Fri Dec 18 11:40:20 UTC 2026
+Fri Dec 18 11:41:57 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   41G   32G  57% /
+/dev/root        73G   47G   27G  64% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-323864 42.5 git
-172308 0.6 Runner.Worker
-118400 0.5 provjobd1467380
-106968 0.2 Runner.Listener
-71472  0.0 dockerd
-48388  0.0 php-fpm8.1
+1685652 45.0 git
+92148  0.6 provjobd1467380
 44048  0.0 multipathd
+40316  0.0 php-fpm8.1
+34512  0.2 Runner.Listener
+24276  0.0 snapd
+23692  0.5 Runner.Worker
 --- kernel tail ---
 [    9.711005] audit: type=1400 audit(1797593182.545:44): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1096 comm="apparmor_parser"
 [    9.909621] audit: type=1400 audit(1797593182.748:45): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=927 comm="apparmor_parser"
@@ -37,7 +37,7 @@ Swap:              4           0           4
 1.9G	/mnt/fox_14.1/external
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/frameworks
-5.5G	/mnt/fox_14.1/prebuilts
+14G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
