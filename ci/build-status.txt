@@ -1,7 +1,11 @@
-Fri Dec 18 22:13:19 UTC 2026
+Fri Dec 18 22:53:53 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   54G   20G  74% /
+/dev/root        73G   54G   19G  75% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           4           0           2           6
+Mem:               7           6           0           0           0           0
 --- build log tail ---
-nohup: failed to run command 'mka': No such file or directory
+[ 99% 1154/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
+[ 99% 1155/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1156/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1157/1159] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1158/1159] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
