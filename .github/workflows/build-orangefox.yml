@@ -59,9 +59,9 @@ jobs:
           git -c user.name=ci -c user.email=ci@ci commit -q -m "ci: disk diag" || true
           git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main || true
 
-      - name: Setup swap (12G)
+      - name: Setup swap (6G)
         run: |
-          sudo fallocate -l 12G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=12288
+          sudo fallocate -l 6G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=6144
           sudo chmod 600 /swapfile_build
           sudo mkswap /swapfile_build
           sudo swapon /swapfile_build
@@ -91,6 +91,9 @@ jobs:
           set -o pipefail
           git clone --depth=1 https://gitlab.com/OrangeFox/sync.git "$HOME/orangefox_sync"
           cd "$HOME/orangefox_sync"
+          # 空间只有 ~52G：改用 blobless partial clone，.repo 体积从 ~15G 降到 ~2G
+          sed -i 's|repo init --depth=1 -u|repo init --partial-clone --no-clone-bundle --depth=1 -u|' orangefox_sync.sh
+          grep -n 'repo init' orangefox_sync.sh
           nohup ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" > "$HOME/sync.log" 2>&1 &
           SPID=$!
           while kill -0 "$SPID" 2>/dev/null; do
