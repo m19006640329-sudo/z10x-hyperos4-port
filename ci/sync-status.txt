@@ -1,25 +1,31 @@
-Fri Dec 18 21:39:15 UTC 2026
+Fri Dec 18 21:54:51 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   20G   53G  28% /
+/dev/root        73G   23G   51G  31% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           2           0           4           6
+Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-136860 0.7 Runner.Worker
-118768 0.4 provjobd2107976
-103048 0.2 Runner.Listener
-71752  0.0 dockerd
-49712  0.0 php-fpm8.1
-44016  0.0 multipathd
-43492  0.0 snapd
+131516 1.0 Runner.Worker
+117012 0.8 provjobd2985872
+105248 0.4 Runner.Listener
+70740  0.0 dockerd
+48440  0.0 php-fpm8.1
+44052  0.0 multipathd
+43156  0.0 snapd
 --- du top ---
+4.0K	/mnt/fox_14.1/Makefile
+204K	/mnt/fox_14.1/device
+26M	/mnt/fox_14.1/dalvik
+33M	/mnt/fox_14.1/bootable
+39M	/mnt/fox_14.1/build
+65M	/mnt/fox_14.1/bionic
+106M	/mnt/fox_14.1/art
+1.7G	/mnt/fox_14.1/external
 --- .repo size ---
-21M	/mnt/fox_14.1/.repo
+712M	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 --- log errors ---
-13:error: project [repo-shim] not found
-14:-- Failed to Sync the minimal manifest repo. Quitting.
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
@@ -32,6 +38,3 @@ Swap:              4           0           4
 repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
-[phase_sync] syncing 7 projects
-error: project [repo-shim] not found
--- Failed to Sync the minimal manifest repo. Quitting.
