@@ -256,7 +256,6 @@ jobs:
             ( cd "$CLANG_DIR" 2>/dev/null && ls -d clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf ) || true
           fi
           ls -d "$CLANG_DIR"/clang-r* 2>/dev/null || true
-          df -h "$WORKDIR"
           # prebuilts/sdk 不能删：soong 的 prebuilt_apis/nodeps 会校验每个 jar 与 *.api.*.latest 是否存在
           df -h "$WORKDIR"
           mkdir -p device/vivo
@@ -284,7 +283,22 @@ jobs:
           source device/vivo/pd2445/fox_pd2445.sh
           source build/envsetup.sh
           lunch fox_pd2445-ap2a-eng || lunch fox_pd2445-eng
+          set +e
           mka adbd vendorbootimage -j"$(nproc --all)" 2>&1 | tee "$HOME/build.log"
+          MKA_RC=${PIPESTATUS[0]}
+          set -e
+          if [ "$MKA_RC" != "0" ]; then
+            echo "===== mka failed (rc=$MKA_RC), soong diagnostics ====="
+            for M in $(grep -ohE 'module "[^"]+" variant' "$HOME/build.log" | sed 's/module "//; s/" variant//' | sort -u | head -5); do
+              echo "--- module: $M"
+              grep -rl "$M" --include=Android.bp . 2>/dev/null | head -3 || true
+            done
+            echo "===== telecom aconfig diagnostics ====="
+            ls -d packages/services/Telecomm 2>/dev/null || echo 'packages/services/Telecomm MISSING'
+            grep -rl 'telecom_flags' --include=Android.bp --include=*.aconfig . 2>/dev/null | head -10 || true
+            echo "===== end diagnostics ====="
+            exit "$MKA_RC"
+          fi
           ls -lh out/target/product/pd2445/vendor_boot.img
 
       - name: Stage artifacts
