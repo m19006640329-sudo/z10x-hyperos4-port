@@ -1,18 +1,18 @@
-Fri Dec 18 23:41:39 UTC 2026
+Fri Dec 18 23:43:11 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   70G  3.1G  96% /
+/dev/root        73G   58G   15G  80% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           6
+Mem:               7           0           1           0           5           6
 Swap:              6           0           6
 --- top mem ---
   RSS %CPU COMMAND
-95420  0.5 provjobd3913774
+92536  0.5 provjobd3913774
+86652 26.5 git
+61796 52.1 git
 44048  0.0 multipathd
-38848  0.1 Runner.Listener
-38424  0.2 python3
-35800  0.4 python3
-35440  0.4 Runner.Worker
-35052  0.2 python3
+39720  0.1 Runner.Listener
+38184  0.7 python3
+36020  0.3 Runner.Worker
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -23,7 +23,7 @@ Swap:              6           0           6
 2.1G	/mnt/fox_14.1/external
 28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-15G	/mnt/fox_14.1/.repo
+3.2G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,27 +36,36 @@ Swap:              6           0           6
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
-
-repo has been initialized in /mnt/fox_14.1
--- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-[phase_sync] syncing 483 projects
+	28/public/api/com.android.media.tv.remoteprovider-removed.txt
+	28/public/api/com.android.media.tv.remoteprovider.txt
+	28/public/api/com.android.mediadrm.signer-removed.txt
+	28/public/api/com.android.mediadrm.signer.txt
+	28/public/api/com.android.nfc_extras-removed.txt
+	28/public/api/com.android.nfc_extras.txt
+	28/public/api/javax.obex-removed.txt
+	28/public/api/javax.obex.txt
+	28/public/api/org.apache.http.legacy-removed.txt
+	28/public/api/org.apache.http.legacy.txt
+	28/public/framework.aidl
+	28/public/org.apache.http.legacy.jar
+	28/public/uiautomator.jar
+	28/system/android.jar
+	28/system/api/android.test.base-removed.txt
+	28/system/api/android.test.base.txt
+	28/system/api/android.test.mock-removed.txt
+	28/system/api/android.test.mock.txt
+	28/system/api/android.test.runner-removed.txt
+	28/system/api/android.test.runner.txt
+	28/system/api/android.txt
+	28/system/api/com.android.future.usb.accessory-removed.txt
+	28/system/api/com.android.future.usb.accessory.txt
+	28/system/api/com.android.location.provider-removed.txt
+	28/system/api/com.android.location.provider.txt
+	28/system/api/com.android.media.remotedisplay-removed.txt
+	28/system/api
+Aborting
+prebuilts/sdk/: leaving master; does not track upstream
+error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
