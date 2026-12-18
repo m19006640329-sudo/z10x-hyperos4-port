@@ -93,7 +93,8 @@ jobs:
           cd "$HOME/orangefox_sync"
           # 空间只有 ~52G：改用 blobless partial clone，.repo 体积从 ~15G 降到 ~2G
           sed -i 's|repo init --depth=1 -u|repo init --partial-clone --no-clone-bundle --depth=1 -u|' orangefox_sync.sh
-          grep -n 'repo init' orangefox_sync.sh
+          sed -i 's|repo sync --force-sync -c -j4|repo sync --force-sync -c -j2|' orangefox_sync.sh
+          grep -n 'repo init\|repo sync' orangefox_sync.sh
           nohup ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" > "$HOME/sync.log" 2>&1 &
           SPID=$!
           while kill -0 "$SPID" 2>/dev/null; do
@@ -102,6 +103,10 @@ jobs:
               date
               df -h "$WORKDIR" || true
               free -g
+              echo '--- top mem ---'
+              ps -eo rss,pcpu,comm --sort=-rss | head -8
+              echo '--- kernel tail ---'
+              sudo dmesg 2>/dev/null | tail -25 || true
               echo '--- tail sync.log ---'
               tail -40 "$HOME/sync.log"
             } > "$GITHUB_WORKSPACE/device_tree/ci/sync-status.txt" 2>/dev/null
