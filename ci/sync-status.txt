@@ -1,44 +1,36 @@
-Fri Dec 18 13:41:18 UTC 2026
+sync finished rc=0
+Fri Dec 18 13:41:26 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   62G   12G  85% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           7
-Swap:              4           0           4
---- top mem ---
-  RSS %CPU COMMAND
-87348  1.0 provjobd3364641
-44180  0.0 multipathd
-40768  0.2 Runner.Listener
-33008  0.5 Runner.Worker
-20596  0.0 php-fpm8.1
-18100  0.1 python3
-17460  0.0 containerd
---- kernel tail ---
-[   11.471394] audit: type=1400 audit(1797600427.158:44): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1097 comm="apparmor_parser"
-[   11.580279] Initializing XFRM netlink socket
-[   12.096241] systemd-fstab-generator[1245]: Checking was requested for "ephemeral0", but it is not a device.
-[   12.096254] systemd-fstab-generator[1245]: x-systemd.device-timeout ignored for ephemeral0
-[   12.098616] audit: type=1400 audit(1797600427.785:45): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=937 comm="apparmor_parser"
-[   12.191026] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
-[   13.480214] systemd-fstab-generator[1523]: Checking was requested for "ephemeral0", but it is not a device.
-[   13.480225] systemd-fstab-generator[1523]: x-systemd.device-timeout ignored for ephemeral0
-[   13.762101] Adding 3145724k swap on /swapfile.  Priority:-2 extents:114 across:66699264k 
-[   49.180014] hv_balloon: Max. dynamic memory size: 8192 MB
-[  353.874288] Adding 2097148k swap on /swapfile_build.  Priority:-3 extents:48 across:4030464k 
-[  371.537822] systemd-fstab-generator[2695]: Checking was requested for "ephemeral0", but it is not a device.
-[  371.537835] systemd-fstab-generator[2695]: x-systemd.device-timeout ignored for ephemeral0
-[  371.892061] systemd-fstab-generator[2737]: Checking was requested for "ephemeral0", but it is not a device.
-[  371.892072] systemd-fstab-generator[2737]: x-systemd.device-timeout ignored for ephemeral0
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/cts
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-24G	/mnt/fox_14.1/prebuilts
---- tail sync.log ---
+42G	/mnt/fox_14.1
+./orangefox_sync.sh, v20261210_v2
+**************
+*** Syncing will take a *VERY* long time
+**************
+-- Starting the script ...
+-- The new build system will be located in "/mnt/fox_14.1"
+-- Initialising the twrp-14 minimal manifest repo ...
+
+repo has been initialized in /mnt/fox_14.1
+-- Done.
+-- Syncing the twrp-14 minimal manifest repo ...
+[repo-shim] installed shrink local manifest (427 removals)
+Finalizing sync state...
+repo sync has finished successfully.
+-- Done.
+-- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
+patching file core/Makefile
+patching file core/config.mk
+patching file make/envsetup.sh
+-- The twrp-14 minimal manifest has been patched successfully
+-- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
+patching file remove-minimal.xml
+-- The twrp-14 .repo/manifests has been patched successfully
+Finalizing sync state...
+repo sync has finished successfully.
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
