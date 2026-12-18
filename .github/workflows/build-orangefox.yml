@@ -110,11 +110,39 @@ jobs:
           set -o pipefail
           git clone --depth=1 https://gitlab.com/OrangeFox/sync.git "$HOME/orangefox_sync"
           cd "$HOME/orangefox_sync"
-          # 73G 磁盘：.repo 的 git 历史构建用不到，用 --depth=1 浅克隆省十几 G
-          sed -i 's|\(repo init -u\)|\1 --depth=1 --no-tags|' orangefox_sync.sh
-          # 73G 磁盘：用 local_manifests 精简掉与 recovery 无关的 project
-          sed -i 's|repo sync --force-sync -c -j4|repo sync --force-sync -c -j3|' orangefox_sync.sh
-          grep -n 'repo init\|repo sync' orangefox_sync.sh
+          # 73G 磁盘装不下“整棵树 + .repo”：改成两阶段同步，中间删掉 git 数据（构建不需要 .repo）
+          python3 - <<'EOP'
+          src = open('orangefox_sync.sh', encoding='utf-8', errors='replace').read()
+          fn = '''
+          phase_sync() {
+            __p1=$(repo list -p 2>/dev/null | grep -v '^prebuilts/' | tr '\\n' ' ')
+            __p2=$(repo list -p 2>/dev/null | grep '^prebuilts/' | tr '\\n' ' ')
+            if [ -z "$__p1" ] || [ -z "$__p2" ]; then
+              repo sync "$@"; return $?
+            fi
+            echo "[phase_sync] phase1 non-prebuilts: $(echo $__p1 | wc -w) projects"
+            repo sync "$@" $__p1 || return 1
+            rm -rf .repo/projects .repo/project-objects
+            df -h . || true
+            echo "[phase_sync] phase2 prebuilts: $(echo $__p2 | wc -w) projects"
+            repo sync "$@" $__p2 || return 1
+            rm -rf .repo/projects .repo/project-objects
+            df -h . || true
+            return 0
+          }
+          '''
+          first, rest = src.split('\n', 1)
+          src = first + '\n' + fn + '\n' + rest
+          old = 'repo sync --force-sync -c -j3 --no-clone-bundle --no-tags'
+          new = 'phase_sync --force-sync -c -j3 --no-clone-bundle --no-tags'
+          if old in src:
+              src = src.replace(old, new)
+              print('[phase_sync] hook installed')
+          else:
+              print('[phase_sync] WARN: sync line not matched')
+          open('orangefox_sync.sh', 'w', encoding='utf-8').write(src)
+          EOP
+          grep -n 'phase_sync\|repo init\|repo sync' orangefox_sync.sh | head -20
           ls -l "$REPO_SHRINK_XML"
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
