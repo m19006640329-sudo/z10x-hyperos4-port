@@ -1,8 +1,44 @@
-sync finished rc=0
-Fri Dec 18 14:01:03 UTC 2026
+Fri Dec 18 14:15:09 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   62G   12G  85% /
-42G	/mnt/fox_14.1
+/dev/root        73G   26G   47G  36% /
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           0           0           6           6
+Swap:              4           0           4
+--- top mem ---
+  RSS %CPU COMMAND
+134744 0.8 Runner.Worker
+115692 0.3 provjobd3406070
+100648 0.3 Runner.Listener
+71916  0.0 dockerd
+49764  0.0 php-fpm8.1
+43904  0.0 snapd
+44016  0.0 multipathd
+--- kernel tail ---
+[    8.564390] overlayfs: fs on '/home/runner/.local/share/containers/storage/overlay/compat25581442/lower1' does not support file handles, falling back to xino=off.
+[    8.683264] overlayfs: fs on '/home/runner/.local/share/containers/storage/overlay/metacopy-check1791367492/l1' does not support file handles, falling back to xino=off.
+[    8.687112] overlayfs: fs on '/home/runner/.local/share/containers/storage/overlay/opaque-bug-check43022467/l2' does not support file handles, falling back to xino=off.
+[    9.374889] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[    9.602074] systemd-fstab-generator[1259]: Checking was requested for "ephemeral0", but it is not a device.
+[    9.602088] systemd-fstab-generator[1259]: x-systemd.device-timeout ignored for ephemeral0
+[   10.431292] systemd-fstab-generator[1428]: Checking was requested for "ephemeral0", but it is not a device.
+[   10.431304] systemd-fstab-generator[1428]: x-systemd.device-timeout ignored for ephemeral0
+[   10.699996] Adding 3145724k swap on /swapfile.  Priority:-2 extents:117 across:76808192k SS
+[   49.249180] hv_balloon: Max. dynamic memory size: 8192 MB
+[  303.882982] Adding 2097148k swap on /swapfile_build.  Priority:-3 extents:81 across:68624384k SS
+[  319.644294] systemd-fstab-generator[2615]: Checking was requested for "ephemeral0", but it is not a device.
+[  319.644305] systemd-fstab-generator[2615]: x-systemd.device-timeout ignored for ephemeral0
+[  319.924467] systemd-fstab-generator[2662]: Checking was requested for "ephemeral0", but it is not a device.
+[  319.924479] systemd-fstab-generator[2662]: x-systemd.device-timeout ignored for ephemeral0
+--- du top ---
+33M	/mnt/fox_14.1/bootable
+39M	/mnt/fox_14.1/build
+65M	/mnt/fox_14.1/bionic
+106M	/mnt/fox_14.1/art
+119M	/mnt/fox_14.1/hardware
+260M	/mnt/fox_14.1/frameworks
+2.0G	/mnt/fox_14.1/cts
+2.0G	/mnt/fox_14.1/external
+--- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
 *** Syncing will take a *VERY* long time
@@ -14,50 +50,4 @@ Filesystem      Size  Used Avail Use% Mounted on
 repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
-[repo-shim] installed shrink local manifest (426 removals)
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-Finalizing sync state...
-repo sync has finished successfully.
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
-patching file core/fs_mgr/liblp/include/liblp/builder.h
--- The twrp-14 system/ has been patched successfully
--- Patching the twrp-14 vendor/twrp ...
-patching file build/soong/Android.bp
-patching file config/BoardConfigSoong.mk
--- The twrp-14 vendor/twrp has been patched successfully
--- Cloning the fox_14.1 system/update_engine ...
-Cloning into '/mnt/fox_14.1/system/update_engine'...
--- fox_14.1 system/update_engine successfully cloned.
--- Cloning the fox_14.1 system/vold ...
-Cloning into '/mnt/fox_14.1/system/vold'...
--- fox_14.1 system/vold successfully cloned.
--- Cloning the fox_14.1 external/zstd ...
-Cloning into '/mnt/fox_14.1/external/zstd'...
--- fox_14.1 external/zstd successfully cloned.
--- Cloning se_omapi ...
-Cloning into 'external/se_omapi'...
--- se_omapi has been cloned successfully
--- Moving the TWRP recovery sources to /tmp
--- Pulling the OrangeFox recovery sources ...
-Cloning into 'recovery'...
--- The OrangeFox sources have been cloned successfully
--- Cleaning up the TWRP recovery sources from /tmp
--- Preparing for cloning the OrangeFox vendor tree ...
--- Pulling the OrangeFox vendor tree ...
-Cloning into 'recovery'...
--- The OrangeFox vendor tree has been cloned successfully
--- Stop time =Fri Dec 18 14:00:31 UTC 2026
--- Start time=Fri Dec 18 13:52:30 UTC 2026
--- Now, clone your device trees to the correct locations!
+[repo-shim] installed shrink local manifest (400 removals)
