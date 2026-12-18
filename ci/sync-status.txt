@@ -1,27 +1,27 @@
-Fri Dec 18 22:40:27 UTC 2026
+Fri Dec 18 22:43:30 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   55G   19G  75% /
+/dev/root        73G   68G  5.0G  94% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           0           0           7           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-121920 37.8 git
-88308  1.1 provjobd3098002
-50736  0.1 Runner.Listener
+93104  1.6 provjobd3098002
 44016  0.0 multipathd
-32816  0.4 Runner.Worker
-19768  0.0 snapd
-17588  0.1 python3
+39952  0.1 Runner.Listener
+34040  0.1 python3
+31036  0.3 Runner.Worker
+19760  0.0 snapd
+17648  0.1 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-20G	/mnt/fox_14.1/prebuilts
+28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 15G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
@@ -34,7 +34,7 @@ Swap:              4           0           4
 2.6G	/mnt/fox_14.1/prebuilts/misc
 3.4G	/mnt/fox_14.1/prebuilts/clang
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-8.3G	/mnt/fox_14.1/prebuilts/rust
+14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
@@ -48,3 +48,15 @@ Swap:              4           0           4
 repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
+Finalizing sync state...
+repo sync has finished successfully.
+-- Done.
+-- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
+patching file core/Makefile
+patching file core/config.mk
+patching file make/envsetup.sh
+-- The twrp-14 minimal manifest has been patched successfully
+-- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
+patching file remove-minimal.xml
+-- The twrp-14 .repo/manifests has been patched successfully
+[phase_sync] syncing 483 projects
