@@ -92,7 +92,7 @@ jobs:
             mkdir -p .repo/local_manifests
             if [ ! -f .repo/local_manifests/97-shrink.xml ]; then
               cp "$REPO_SHRINK_XML" .repo/local_manifests/97-shrink.xml
-              echo "[repo-shim] installed shrink local manifest ($(grep -c remove-project .repo/local_manifests/97-shrink.xml) removals)"
+              echo "[repo-shim] installed shrink local manifest ($(grep -c remove-project .repo/local_manifests/97-shrink.xml) removals)" >&2
             fi
           fi
           exec "$(dirname "$0")/repo-real" "$@"
@@ -119,7 +119,7 @@ jobs:
           src = open('orangefox_sync.sh', encoding='utf-8', errors='replace').read()
           fn = '''
           phase_sync() {
-            __all=$(repo list -p 2>/dev/null)
+            __all=$(repo list -p 2>/dev/null | grep -E '^[A-Za-z0-9._/@+-]+$' || true)
             if [ -z "$__all" ]; then
               repo sync "$@"; return $?
             fi
