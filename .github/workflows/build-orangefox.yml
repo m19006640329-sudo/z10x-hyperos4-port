@@ -321,7 +321,7 @@ jobs:
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
           git -C "$WT" config user.email ci@ci
-          nohup mka adbd vendorbootimage -j8 > "$HOME/build.log" 2>&1 &
+          mka adbd vendorbootimage -j8 > "$HOME/build.log" 2>&1 &
           BPID=$!
           while kill -0 "$BPID" 2>/dev/null; do
             sleep 120
