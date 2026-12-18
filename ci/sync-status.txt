@@ -1,8 +1,44 @@
-sync finished rc=0
-Fri Dec 18 11:44:33 UTC 2026
+Fri Dec 18 11:59:11 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   54G   19G  75% /
-35G	/mnt/fox_14.1
+/dev/root        73G   26G   47G  36% /
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           0           0           6           6
+Swap:              4           0           4
+--- top mem ---
+  RSS %CPU COMMAND
+132508 1.0 Runner.Worker
+122692 0.9 provjobd9185311
+102552 0.4 Runner.Listener
+71528  0.0 dockerd
+48708  0.0 php-fpm8.1
+46184 90.0 git
+44052  0.0 multipathd
+--- kernel tail ---
+[   61.380641] mlx5_core cb20:00:02.0: enabling device (0000 -> 0002)
+[   61.384599] mlx5_core cb20:00:02.0: firmware version: 14.30.5026
+[   61.595591] hv_netvsc 000d3a3b-0009-000d-3a3b-0009000d3a3b eth0: VF registering: eth1
+[   61.595643] mlx5_core cb20:00:02.0 eth1: joined to eth0
+[   61.596248] mlx5_core cb20:00:02.0: MLX5E: StrdRq(0) RqSz(1024) StrdSz(256) RxCqeCmprss(0 basic)
+[   61.596311] mlx5_core cb20:00:02.0: is_dpll_supported:213:(pid 8): Missing SyncE capability
+[   61.631387] mlx5_core cb20:00:02.0 enP52000s1: renamed from eth1
+[   61.653603] MACsec IEEE 802.1AE
+[   61.746285] mlx5_core cb20:00:02.0 enP52000s1: Link up
+[   61.774566] hv_netvsc 000d3a3b-0009-000d-3a3b-0009000d3a3b eth0: Data path switched to VF: enP52000s1
+[  334.821048] Adding 2097148k swap on /swapfile_build.  Priority:-3 extents:38 across:3989500k 
+[  354.328252] systemd-fstab-generator[2664]: Checking was requested for "ephemeral0", but it is not a device.
+[  354.328265] systemd-fstab-generator[2664]: x-systemd.device-timeout ignored for ephemeral0
+[  354.853355] systemd-fstab-generator[2766]: Checking was requested for "ephemeral0", but it is not a device.
+[  354.853368] systemd-fstab-generator[2766]: x-systemd.device-timeout ignored for ephemeral0
+--- du top ---
+33M	/mnt/fox_14.1/bootable
+39M	/mnt/fox_14.1/build
+65M	/mnt/fox_14.1/bionic
+106M	/mnt/fox_14.1/art
+119M	/mnt/fox_14.1/hardware
+260M	/mnt/fox_14.1/frameworks
+1.9G	/mnt/fox_14.1/external
+2.0G	/mnt/fox_14.1/cts
+--- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
 *** Syncing will take a *VERY* long time
@@ -14,50 +50,4 @@ Filesystem      Size  Used Avail Use% Mounted on
 repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
-[repo-shim] installed shrink local manifest (446 removals)
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-Finalizing sync state...
-repo sync has finished successfully.
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
-patching file core/fs_mgr/liblp/include/liblp/builder.h
--- The twrp-14 system/ has been patched successfully
--- Patching the twrp-14 vendor/twrp ...
-patching file build/soong/Android.bp
-patching file config/BoardConfigSoong.mk
--- The twrp-14 vendor/twrp has been patched successfully
--- Cloning the fox_14.1 system/update_engine ...
-Cloning into '/mnt/fox_14.1/system/update_engine'...
--- fox_14.1 system/update_engine successfully cloned.
--- Cloning the fox_14.1 system/vold ...
-Cloning into '/mnt/fox_14.1/system/vold'...
--- fox_14.1 system/vold successfully cloned.
--- Cloning the fox_14.1 external/zstd ...
-Cloning into '/mnt/fox_14.1/external/zstd'...
--- fox_14.1 external/zstd successfully cloned.
--- Cloning se_omapi ...
-Cloning into 'external/se_omapi'...
--- se_omapi has been cloned successfully
--- Moving the TWRP recovery sources to /tmp
--- Pulling the OrangeFox recovery sources ...
-Cloning into 'recovery'...
--- The OrangeFox sources have been cloned successfully
--- Cleaning up the TWRP recovery sources from /tmp
--- Preparing for cloning the OrangeFox vendor tree ...
--- Pulling the OrangeFox vendor tree ...
-Cloning into 'recovery'...
--- The OrangeFox vendor tree has been cloned successfully
--- Stop time =Fri Dec 18 11:44:12 UTC 2026
--- Start time=Fri Dec 18 11:34:05 UTC 2026
--- Now, clone your device trees to the correct locations!
+[repo-shim] installed shrink local manifest (444 removals)
