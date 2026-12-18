@@ -105,52 +105,71 @@ jobs:
           sudo apt-get clean
 
       - name: Sync OrangeFox fox_14.1
+        timeout-minutes: 240
         env:
           REPO_SHRINK_XML: ${{ github.workspace }}/device_tree/shrink.xml
         run: |
           set -o pipefail
           git clone --depth=1 https://gitlab.com/OrangeFox/sync.git "$HOME/orangefox_sync"
           cd "$HOME/orangefox_sync"
-          # 73G 磁盘：用 local_manifests 精简掉 447 个与 recovery 无关的 project
+          # 73G 磁盘：用 local_manifests 精简掉与 recovery 无关的 project
           sed -i 's|repo sync --force-sync -c -j4|repo sync --force-sync -c -j3|' orangefox_sync.sh
           grep -n 'repo init\|repo sync' orangefox_sync.sh
           ls -l "$REPO_SHRINK_XML"
-          nohup ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" > "$HOME/sync.log" 2>&1 &
-          SPID=$!
-          while kill -0 "$SPID" 2>/dev/null; do
-            sleep 90
+          WT="$GITHUB_WORKSPACE/device_tree"
+          git -C "$WT" config user.name ci
+          git -C "$WT" config user.email ci@ci
+          publish_status() {
             {
               date
               df -h "$WORKDIR" || true
-              free -g
-              echo '--- top mem ---'
-              ps -eo rss,pcpu,comm --sort=-rss | head -8
-              echo '--- kernel tail ---'
-              sudo dmesg 2>/dev/null | tail -15 || true
-              echo '--- du top ---'
-              du -xsh "$WORKDIR"/* 2>/dev/null | sort -h | tail -8 || true
-              echo '--- tail sync.log ---'
-              tail -30 "$HOME/sync.log"
-            } > "$GITHUB_WORKSPACE/device_tree/ci/sync-status.txt" 2>/dev/null
-            cd "$GITHUB_WORKSPACE/device_tree"
-            git -c user.name=ci -c user.email=ci@ci add ci/sync-status.txt 2>/dev/null
-            git -c user.name=ci -c user.email=ci@ci commit -q -m "ci: sync status $(date -u +%H:%M:%S)" 2>/dev/null || true
-            git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main 2>/dev/null || true
-            cd "$HOME/orangefox_sync"
+              du -sh "$WORKDIR" 2>/dev/null || true
+              echo '--- log errors ---'
+              grep -inE 'error|fatal|failed|no space|cannot|denied|not found' "$HOME/sync.log" 2>/dev/null | tail -60 || true
+              echo '--- log tail 120 ---'
+              tail -120 "$HOME/sync.log" 2>/dev/null || true
+            } > "$WT/ci/sync-status.txt" 2>/dev/null
+            git -C "$WT" add ci/sync-status.txt 2>/dev/null
+            git -C "$WT" commit -q -m "ci: sync status $(date -u +%H:%M:%S)" 2>/dev/null || true
+            for i in 1 2 3 4; do
+              git -C "$WT" push -q origin HEAD:main 2>/dev/null && return 0
+              sleep 5
+            done
+          }
+          RC=1
+          for TRY in 1 2; do
+            echo "=== sync attempt $TRY ==="
+            if [ "$TRY" = "1" ]; then
+              nohup ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" > "$HOME/sync.log" 2>&1 &
+            else
+              nohup bash -c "cd '$WORKDIR' && exec repo sync --force-sync -c -j3 --no-clone-bundle" > "$HOME/sync.log" 2>&1 &
+            fi
+            SPID=$!
+            while kill -0 "$SPID" 2>/dev/null; do
+              sleep 90
+              {
+                date
+                df -h "$WORKDIR" || true
+                free -g
+                echo '--- top mem ---'
+                ps -eo rss,pcpu,comm --sort=-rss | head -8
+                echo '--- du top ---'
+                du -xsh "$WORKDIR"/* 2>/dev/null | sort -h | tail -8 || true
+                echo '--- log errors ---'
+                grep -inE 'error|fatal|failed|no space|cannot|denied' "$HOME/sync.log" 2>/dev/null | tail -30 || true
+                echo '--- tail sync.log ---'
+                tail -30 "$HOME/sync.log" 2>/dev/null || true
+              } > "$WT/ci/sync-status.txt" 2>/dev/null
+              git -C "$WT" add ci/sync-status.txt 2>/dev/null
+              git -C "$WT" commit -q -m "ci: sync status $(date -u +%H:%M:%S)" 2>/dev/null || true
+              git -C "$WT" push -q origin HEAD:main 2>/dev/null || true
+            done
+            wait "$SPID"; RC=$?
+            echo "sync attempt $TRY rc=$RC"
+            if [ "$RC" = "0" ]; then break; fi
+            sleep 20
           done
-          wait "$SPID"; RC=$?
-          echo "sync rc=$RC"
-          {
-            echo "sync finished rc=$RC"
-            date
-            df -h "$WORKDIR" || true
-            du -sh "$WORKDIR" 2>/dev/null || true
-            tail -80 "$HOME/sync.log"
-          } > "$GITHUB_WORKSPACE/device_tree/ci/sync-status.txt"
-          cd "$GITHUB_WORKSPACE/device_tree"
-          git -c user.name=ci -c user.email=ci@ci add ci/sync-status.txt
-          git -c user.name=ci -c user.email=ci@ci commit -q -m "ci: sync done rc=$RC" || true
-          git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main || true
+          publish_status || true
           test "$RC" = "0"
           rm -rf "$WORKDIR/.repo"
           df -h "$WORKDIR"
@@ -176,6 +195,7 @@ jobs:
             "$WORKDIR/device/vivo/pd2445/patches/0001-minuitwrp-skip-unavailable-aidl-haptics.patch" || true
 
       - name: Build vendorbootimage
+        timeout-minutes: 120
         env:
           PERM: ${{ inputs.selinux_permissive }}
         run: |
