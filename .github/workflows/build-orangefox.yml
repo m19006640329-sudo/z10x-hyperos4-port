@@ -138,18 +138,22 @@ jobs:
           }
           RC=1
           ABORT=0
-          # 同步期间实时清空间（构建不需要）：prebuilts/sdk 的 jar、external/clang、多余的 clang 版本
+          # 同步期间实时清空间（构建不需要）：external/clang、多余 clang 版本（prebuilts/sdk 必须完整保留）
           cat > "$HOME/janitor.sh" <<'EOJ'
           #!/bin/bash
           while [ ! -f "$HOME/JANITOR_STOP" ]; do
             sleep 60
-            if [ -d "$WORKDIR/prebuilts/sdk" ]; then
-              find "$WORKDIR/prebuilts/sdk" -type f -name '*.jar' -delete 2>/dev/null
-            fi
             rm -rf "$WORKDIR/external/clang" 2>/dev/null
             D="$WORKDIR/prebuilts/clang/host/linux-x86"
+            G="$WORKDIR/build/soong/cc/config/global.go"
             if [ -d "$D" ] && ! pgrep -f 'prebuilts/clang' > /dev/null; then
-              ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
+              DEF=""
+              if [ -f "$G" ]; then DEF=$(grep -rhoE 'clang-r[0-9]+[a-z]?' "$G" 2>/dev/null | head -1); fi
+              if [ -n "$DEF" ] && [ -d "$D/$DEF" ]; then
+                ls -d "$D"/clang-r* 2>/dev/null | grep -vx "$D/$DEF" | xargs -r rm -rf
+              else
+                ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
+              fi
             fi
             df -h "$WORKDIR" > "$HOME/janitor-status.txt" 2>&1
           done
@@ -188,7 +192,7 @@ jobs:
               git -C "$WT" commit -q -m "ci: sync status $(date -u +%H:%M:%S)" 2>/dev/null || true
               git -C "$WT" push -q origin HEAD:main 2>/dev/null || true
               AVAIL=$(df -BM --output=avail "$WORKDIR" 2>/dev/null | tail -1 | tr -dc '0-9')
-              if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 3000 ]; then
+              if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 1200 ]; then
                 echo "disk nearly full (${AVAIL}MB), aborting sync to keep runner alive"
                 ABORT=1
                 pkill -f 'orangefox_sync.sh' 2>/dev/null || true
@@ -214,17 +218,18 @@ jobs:
           # 再挤空间给 out/：cts / external/clang / external/conscrypt 与 recovery 编译无关
           # （clang 用到 llvm_tblgen；conscrypt 需要 prebuilts/sdk 的 API 追踪文件）
           rm -rf cts external/clang external/conscrypt || true
-          # 只保留 soong 默认 clang 版本 + 最新一个（A14 默认版本写在 build/soong/cc/config/global.go）
+          # 只保留 soong 默认 clang 版本（A14 默认版本写在 build/soong/cc/config/global.go），省约 2G
           CLANG_DIR="$WORKDIR/prebuilts/clang/host/linux-x86"
           DEF=$(grep -rhoE 'clang-r[0-9]+[a-z]?' "$WORKDIR/build/soong/cc/config/global.go" 2>/dev/null | head -1 || true)
           echo "soong default clang: ${DEF:-<unknown>}"
           if [ -n "$DEF" ] && [ -d "$CLANG_DIR/$DEF" ]; then
-            ( cd "$CLANG_DIR" && ls -d clang-r* 2>/dev/null | grep -vx "$DEF" | sort | head -n -1 | xargs -r rm -rf )
+            ( cd "$CLANG_DIR" && ls -d clang-r* 2>/dev/null | grep -vx "$DEF" | xargs -r rm -rf )
           else
             ( cd "$CLANG_DIR" 2>/dev/null && ls -d clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf ) || true
           fi
-          # prebuilts/sdk 只删 jar（soong 的 prebuilt_apis 校验需要 *.api.*.latest 等追踪文件）
-          find "$WORKDIR/prebuilts/sdk" -type f -name '*.jar' -delete 2>/dev/null || true
+          ls -d "$CLANG_DIR"/clang-r* 2>/dev/null || true
+          df -h "$WORKDIR"
+          # prebuilts/sdk 不能删：soong 的 prebuilt_apis/nodeps 会校验每个 jar 与 *.api.*.latest 是否存在
           df -h "$WORKDIR"
           mkdir -p device/vivo
           rm -rf device/vivo/pd2445
