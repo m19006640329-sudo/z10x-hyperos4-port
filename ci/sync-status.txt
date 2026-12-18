@@ -1,18 +1,18 @@
-Fri Dec 18 20:48:27 UTC 2026
+Fri Dec 18 20:50:53 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   30G   43G  42% /
+/dev/root        73G   40G   33G  55% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-954444 10.2 git
-146928 0.7 Runner.Worker
-119280 0.5 provjobd1718919
-104904 0.2 Runner.Listener
-72420  0.0 dockerd
-58460 43.7 git
-48324  0.0 php-fpm8.1
+971008 22.5 git
+92672 29.8 git
+86000  0.6 provjobd1718919
+53804 41.9 git
+44016  0.0 multipathd
+39672  0.2 Runner.Listener
+37088 41.1 git
 --- du top ---
 65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
@@ -21,16 +21,32 @@ Swap:              4           0           4
 355M	/mnt/fox_14.1/packages
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-2.6G	/mnt/fox_14.1/prebuilts
+6.5G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-6.5G	/mnt/fox_14.1/.repo
+13G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
+24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
+273M	/mnt/fox_14.1/prebuilts/sdk
+383M	/mnt/fox_14.1/prebuilts/tools
 602M	/mnt/fox_14.1/prebuilts/go
 770M	/mnt/fox_14.1/prebuilts/build-tools
-1.1G	/mnt/fox_14.1/prebuilts/jdk
+2.2G	/mnt/fox_14.1/prebuilts/misc
+2.5G	/mnt/fox_14.1/prebuilts/jdk
 --- log errors ---
+13:error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+14:error: 38302 bytes of body are still expected
+16:fatal: early EOF
+17:fatal: fetch-pack: invalid index-pack output
+20:error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+21:error: 38302 bytes of body are still expected
+23:fatal: early EOF
+24:fatal: fetch-pack: invalid index-pack output
+26:error: RPC failed; curl 92 HTTP/2 stream 0 was not closed cleanly: INTERNAL_ERROR (err 2)
+27:error: 56878 bytes of body are still expected
+29:fatal: early EOF
+30:fatal: fetch-pack: invalid index-pack output
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
@@ -44,3 +60,21 @@ repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
 [repo-shim] installed shrink local manifest (160 removals)
+error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+error: 38302 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+
+platform/prebuilts/clang/host/linux-x86:
+error: RPC failed; curl 56 GnuTLS recv error (-110): The TLS connection was non-properly terminated.
+error: 38302 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
+platform/prebuilts/clang/host/linux-x86: sleeping 4.0 seconds before retrying
+error: RPC failed; curl 92 HTTP/2 stream 0 was not closed cleanly: INTERNAL_ERROR (err 2)
+error: 56878 bytes of body are still expected
+fetch-pack: unexpected disconnect while reading sideband packet
+fatal: early EOF
+fatal: fetch-pack: invalid index-pack output
