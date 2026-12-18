@@ -82,10 +82,37 @@ jobs:
           git config --global --add safe.directory '*'
           git clone --depth=1 https://gitlab.com/OrangeFox/sync.git "$HOME/orangefox_sync"
           cd "$HOME/orangefox_sync"
-          ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" 2>&1 | tee "$HOME/sync.log"
-          echo "sync rc=$?"
-          df -h "$WORKDIR"
-          du -sh "$WORKDIR" 2>/dev/null || true
+          nohup ./orangefox_sync.sh --branch 14.1 --path "$WORKDIR" > "$HOME/sync.log" 2>&1 &
+          SPID=$!
+          while kill -0 "$SPID" 2>/dev/null; do
+            sleep 60
+            {
+              date
+              df -h / /mnt "$WORKDIR" 2>/dev/null
+              free -g
+              echo '--- tail sync.log ---'
+              tail -40 "$HOME/sync.log"
+            } > "$GITHUB_WORKSPACE/ci_status.txt" 2>/dev/null
+            cd "$GITHUB_WORKSPACE"
+            git -c user.name=ci -c user.email=ci@ci add ci_status.txt 2>/dev/null
+            git -c user.name=ci -c user.email=ci@ci commit -q -m "ci-status $(date -u +%H:%M:%S)" 2>/dev/null || true
+            git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main 2>/dev/null || true
+            cd "$HOME/orangefox_sync"
+          done
+          wait "$SPID"; RC=$?
+          echo "sync rc=$RC"
+          {
+            echo "sync finished rc=$RC"
+            date
+            df -h "$WORKDIR"
+            du -sh "$WORKDIR" 2>/dev/null || true
+            tail -60 "$HOME/sync.log"
+          } > "$GITHUB_WORKSPACE/ci_status.txt"
+          cd "$GITHUB_WORKSPACE"
+          git -c user.name=ci -c user.email=ci@ci add ci_status.txt
+          git -c user.name=ci -c user.email=ci@ci commit -q -m "ci-status done rc=$RC" || true
+          git -c user.name=ci -c user.email=ci@ci push -q origin HEAD:main || true
+          test "$RC" = "0"
           rm -rf "$WORKDIR/.repo"
           df -h "$WORKDIR"
 
