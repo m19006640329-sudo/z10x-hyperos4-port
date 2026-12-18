@@ -1,18 +1,18 @@
-Fri Dec 18 13:54:01 UTC 2026
+Fri Dec 18 13:55:36 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   27G   46G  37% /
+/dev/root        73G   35G   38G  48% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-141104 1.7 Runner.Worker
-118416 1.4 provjobd3705481
-101196 0.5 Runner.Listener
-71888  0.0 dockerd
+141100 1.4 Runner.Worker
+119136 53.4 git
+118160 1.5 provjobd3705481
+102684 0.4 Runner.Listener
+101336 22.0 git
+71920  0.0 dockerd
 48840  0.0 php-fpm8.1
-44052  0.0 multipathd
-42616  0.0 snapd
 --- kernel tail ---
 [   30.684945] mlx5_core 94ef:00:02.0: firmware version: 14.30.5034
 [   30.904116] hv_netvsc 00224823-a421-0022-4823-a42100224823 eth0: VF registering: eth1
@@ -34,10 +34,10 @@ Swap:              4           0           4
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
 119M	/mnt/fox_14.1/hardware
-171M	/mnt/fox_14.1/prebuilts
-260M	/mnt/fox_14.1/frameworks
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/external
+2.0G	/mnt/fox_14.1/frameworks
+2.7G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
