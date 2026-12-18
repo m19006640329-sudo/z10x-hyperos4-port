@@ -1,18 +1,18 @@
-Fri Dec 18 11:35:35 UTC 2026
+Fri Dec 18 11:37:08 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   47G  36% /
+/dev/root        73G   32G   41G  45% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-169340 0.9 Runner.Worker
-115600 0.5 provjobd1467380
-104544 0.3 Runner.Listener
+170528 0.7 Runner.Worker
+122952 57.3 git
+115724 0.5 provjobd1467380
+104760 0.3 Runner.Listener
+75464 62.6 git
 71588  0.0 dockerd
 48628  0.0 php-fpm8.1
-44048  0.0 multipathd
-42864  0.0 snapd
 --- kernel tail ---
 [    9.711005] audit: type=1400 audit(1797593182.545:44): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1096 comm="apparmor_parser"
 [    9.909621] audit: type=1400 audit(1797593182.748:45): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=927 comm="apparmor_parser"
@@ -30,14 +30,14 @@ Swap:              4           0           4
 [  467.532573] systemd-fstab-generator[2747]: Checking was requested for "ephemeral0", but it is not a device.
 [  467.532584] systemd-fstab-generator[2747]: x-systemd.device-timeout ignored for ephemeral0
 --- du top ---
-26M	/mnt/fox_14.1/dalvik
-33M	/mnt/fox_14.1/bootable
-39M	/mnt/fox_14.1/build
 65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
-260M	/mnt/fox_14.1/frameworks
+110M	/mnt/fox_14.1/libcore
+119M	/mnt/fox_14.1/hardware
+1.2G	/mnt/fox_14.1/prebuilts
 1.9G	/mnt/fox_14.1/external
 2.0G	/mnt/fox_14.1/cts
+2.0G	/mnt/fox_14.1/frameworks
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
