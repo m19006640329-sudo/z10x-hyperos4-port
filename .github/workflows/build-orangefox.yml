@@ -144,7 +144,7 @@ jobs:
           while [ ! -f "$HOME/JANITOR_STOP" ]; do
             sleep 60
             if [ -d "$WORKDIR/prebuilts/sdk" ]; then
-              find "$WORKDIR/prebuilts/sdk" -type f ! -name '*.txt' -delete 2>/dev/null
+              find "$WORKDIR/prebuilts/sdk" -type f -name '*.jar' -delete 2>/dev/null
             fi
             rm -rf "$WORKDIR/external/clang" 2>/dev/null
             D="$WORKDIR/prebuilts/clang/host/linux-x86"
@@ -223,8 +223,8 @@ jobs:
           else
             ( cd "$CLANG_DIR" 2>/dev/null && ls -d clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf ) || true
           fi
-          # prebuilts/sdk 只保留 API 文本（soong 的 java_sdk_library 校验需要），jar/stub 全删，省约 3G
-          find "$WORKDIR/prebuilts/sdk" -type f ! -name '*.txt' -delete 2>/dev/null || true
+          # prebuilts/sdk 只删 jar（soong 的 prebuilt_apis 校验需要 *.api.*.latest 等追踪文件）
+          find "$WORKDIR/prebuilts/sdk" -type f -name '*.jar' -delete 2>/dev/null || true
           df -h "$WORKDIR"
           mkdir -p device/vivo
           rm -rf device/vivo/pd2445
