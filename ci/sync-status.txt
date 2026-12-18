@@ -1,29 +1,29 @@
-Fri Dec 18 23:43:11 UTC 2026
+Fri Dec 18 23:44:47 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   58G   15G  80% /
+/dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           1           0           5           6
+Mem:               7           0           0           0           7           6
 Swap:              6           0           6
 --- top mem ---
   RSS %CPU COMMAND
-92536  0.5 provjobd3913774
-86652 26.5 git
-61796 52.1 git
+87556  0.5 provjobd3913774
+48648  0.1 Runner.Listener
 44048  0.0 multipathd
-39720  0.1 Runner.Listener
-38184  0.7 python3
-36020  0.3 Runner.Worker
+36600  0.3 Runner.Worker
+23052  0.0 php-fpm8.1
+17580  0.0 dockerd
+17416  0.1 python3
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
 124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 355M	/mnt/fox_14.1/packages
-693M	/mnt/fox_14.1/system
+389M	/mnt/fox_14.1/vendor
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
 28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-3.2G	/mnt/fox_14.1/.repo
+4.5G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,36 +36,64 @@ Swap:              6           0           6
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
-29:error: The following untracked working tree files would be overwritten by checkout:
-159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+309:error: prebuilts/tools/: platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82
+310:error: The following untracked working tree files would be overwritten by checkout:
+366:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
+367:error: The following untracked working tree files would be overwritten by checkout:
+454:error: prebuilts/jdk/jdk11/: platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1
+455:error: The following untracked working tree files would be overwritten by checkout:
+588:error: prebuilts/go/linux-x86/: platform/prebuilts/go/linux-x86 checkout 278e43da00640f7005cfff1519f51be476ebc388
+589:error: The following untracked working tree files would be overwritten by checkout:
+715:error: prebuilts/build-tools/: platform/prebuilts/build-tools checkout 84d04c76b72691cf1f4639c12bda519930229e09
+716:error: The following untracked working tree files would be overwritten by checkout:
+731:error: prebuilts/bazel/linux-x86_64/: platform/prebuilts/bazel/linux-x86_64 checkout 5c92123af5646d469fc53ef61994f5bca0306f66
+732:error: The following untracked working tree files would be overwritten by checkout:
+868:error: prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/: platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8 checkout dffeb4ad9064b1fab4e7a32360cc29abf4118072
+869:error: The following untracked working tree files would be overwritten by checkout:
+991:error: prebuilts/tools-lineage/: android_prebuilts_tools-lineage checkout 10b65c9a4181390c2258a8c4f947e31f649b6756
+992:error: The following untracked working tree files would be overwritten by checkout:
+1124:error: hardware/google/pixel/: platform/hardware/google/pixel checkout f2e22cee311d343d9d7289361ab369e545ec22bf
+1125:error: The following untracked working tree files would be overwritten by checkout:
+1202:error: hardware/google/interfaces/: platform/hardware/google/interfaces checkout 4f5492b37b6091730b213e52a1632f2658468925
+1203:error: The following untracked working tree files would be overwritten by checkout:
+1267:error: external/gflags/: platform/external/gflags checkout 08ab5237c114d5c0eac1090c56f941d3f639d7d3
+1268:error: The following untracked working tree files would be overwritten by checkout:
+1335:error: external/guava/: platform/external/guava checkout 95a504e10064d1cfa0ee5f621485b0f103187a64
+1336:error: The following untracked working tree files would be overwritten by checkout:
+1373:error: prebuilts/bazel/common/: platform/prebuilts/bazel/common checkout 412a875da5a1632c7fadcc1eb91abba4cf650356
+1374:error: Unable to fully sync the tree
+1375:error: Checking out local projects failed.
+1392:Try re-running with "-j1 --fail-fast" to exit at the first error.
+1394:Repo command failed due to the following `SyncError` errors:
+1400:+10 additional errors...
 --- tail sync.log ---
-	28/public/api/com.android.media.tv.remoteprovider-removed.txt
-	28/public/api/com.android.media.tv.remoteprovider.txt
-	28/public/api/com.android.mediadrm.signer-removed.txt
-	28/public/api/com.android.mediadrm.signer.txt
-	28/public/api/com.android.nfc_extras-removed.txt
-	28/public/api/com.android.nfc_extras.txt
-	28/public/api/javax.obex-removed.txt
-	28/public/api/javax.obex.txt
-	28/public/api/org.apache.http.legacy-removed.txt
-	28/public/api/org.apache.http.legacy.txt
-	28/public/framework.aidl
-	28/public/org.apache.http.legacy.jar
-	28/public/uiautomator.jar
-	28/system/android.jar
-	28/system/api/android.test.base-removed.txt
-	28/system/api/android.test.base.txt
-	28/system/api/android.test.mock-removed.txt
-	28/system/api/android.test.mock.txt
-	28/system/api/android.test.runner-removed.txt
-	28/system/api/android.test.runner.txt
-	28/system/api/android.txt
-	28/system/api/com.android.future.usb.accessory-removed.txt
-	28/system/api/com.android.future.usb.accessory.txt
-	28/system/api/com.android.location.provider-removed.txt
-	28/system/api/com.android.location.provider.txt
-	28/system/api/com.android.media.remotedisplay-removed.txt
-	28/system/api
-Aborting
-prebuilts/sdk/: leaving master; does not track upstream
-error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+patching file core/fs_mgr/liblp/include/liblp/builder.h
+-- The twrp-14 system/ has been patched successfully
+-- Patching the twrp-14 vendor/twrp ...
+patching file build/soong/Android.bp
+patching file config/BoardConfigSoong.mk
+-- The twrp-14 vendor/twrp has been patched successfully
+-- Cloning the fox_14.1 system/update_engine ...
+Cloning into '/mnt/fox_14.1/system/update_engine'...
+-- fox_14.1 system/update_engine successfully cloned.
+-- Cloning the fox_14.1 system/vold ...
+Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
+-- fox_14.1 external/zstd successfully cloned.
+-- Cloning se_omapi ...
+Cloning into 'external/se_omapi'...
+-- se_omapi has been cloned successfully
+-- Moving the TWRP recovery sources to /tmp
+-- Pulling the OrangeFox recovery sources ...
+Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Fri Dec 18 23:44:19 UTC 2026
+-- Start time=Fri Dec 18 23:18:45 UTC 2026
+-- Now, clone your device trees to the correct locations!
