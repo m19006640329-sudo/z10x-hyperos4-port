@@ -1,18 +1,18 @@
-Fri Dec 18 12:53:57 UTC 2026
+Fri Dec 18 12:55:30 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   47G  36% /
+/dev/root        73G   34G   39G  47% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              4           0           4
 --- top mem ---
   RSS %CPU COMMAND
-132020 1.2 Runner.Worker
-116524 1.0 provjobd5475728
-99348  0.4 Runner.Listener
+132436 1.0 Runner.Worker
+117028 1.0 provjobd5475728
+102468 0.4 Runner.Listener
 71652  0.0 dockerd
 48668  0.0 php-fpm8.1
+48216 61.1 git
 44184  0.0 multipathd
-42992  0.1 snapd
 --- kernel tail ---
 [   30.407348] mlx5_core 16e0:00:02.0: firmware version: 14.30.5034
 [   30.628042] hv_netvsc 7ced8d80-aebe-7ced-8d80-aebe7ced8d80 eth0: VF registering: eth1
@@ -30,14 +30,14 @@ Swap:              4           0           4
 [  274.280263] systemd-fstab-generator[2729]: Checking was requested for "ephemeral0", but it is not a device.
 [  274.280277] systemd-fstab-generator[2729]: x-systemd.device-timeout ignored for ephemeral0
 --- du top ---
-26M	/mnt/fox_14.1/dalvik
-33M	/mnt/fox_14.1/bootable
-39M	/mnt/fox_14.1/build
 65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
-260M	/mnt/fox_14.1/frameworks
+110M	/mnt/fox_14.1/libcore
+119M	/mnt/fox_14.1/hardware
 2.0G	/mnt/fox_14.1/cts
 2.0G	/mnt/fox_14.1/external
+2.0G	/mnt/fox_14.1/frameworks
+2.7G	/mnt/fox_14.1/prebuilts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
