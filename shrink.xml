@@ -19,8 +19,6 @@
   <remove-project path="external/dng_sdk" />
   <remove-project path="external/error_prone" />
   <remove-project path="external/federated-compute" />
-  <remove-project path="external/go-cmp" />
-  <remove-project path="external/golang-protobuf" />
   <remove-project path="external/grpc-grpc" />
   <remove-project path="external/grpc-grpc-java" />
   <remove-project path="external/gwp_asan" />
