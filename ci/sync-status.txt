@@ -1,9 +1,43 @@
-Fri Dec 18 11:17:01 UTC 2026
+Fri Dec 18 11:35:35 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   70G  3.2G  96% /
+/dev/root        73G   26G   47G  36% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
-Swap:              8           0           8
+Swap:              4           0           4
+--- top mem ---
+  RSS %CPU COMMAND
+169340 0.9 Runner.Worker
+115600 0.5 provjobd1467380
+104544 0.3 Runner.Listener
+71588  0.0 dockerd
+48628  0.0 php-fpm8.1
+44048  0.0 multipathd
+42864  0.0 snapd
+--- kernel tail ---
+[    9.711005] audit: type=1400 audit(1797593182.545:44): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1096 comm="apparmor_parser"
+[    9.909621] audit: type=1400 audit(1797593182.748:45): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=927 comm="apparmor_parser"
+[   10.500584] Initializing XFRM netlink socket
+[   10.683792] systemd-fstab-generator[1191]: Checking was requested for "ephemeral0", but it is not a device.
+[   10.683804] systemd-fstab-generator[1191]: x-systemd.device-timeout ignored for ephemeral0
+[   10.954776] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[   11.825865] systemd-fstab-generator[1523]: Checking was requested for "ephemeral0", but it is not a device.
+[   11.825875] systemd-fstab-generator[1523]: x-systemd.device-timeout ignored for ephemeral0
+[   12.070255] Adding 3145724k swap on /swapfile.  Priority:-2 extents:114 across:66699264k 
+[   49.473586] hv_balloon: Max. dynamic memory size: 8192 MB
+[  444.824584] Adding 2097148k swap on /swapfile_build.  Priority:-3 extents:37 across:3039228k 
+[  467.126055] systemd-fstab-generator[2706]: Checking was requested for "ephemeral0", but it is not a device.
+[  467.126066] systemd-fstab-generator[2706]: x-systemd.device-timeout ignored for ephemeral0
+[  467.532573] systemd-fstab-generator[2747]: Checking was requested for "ephemeral0", but it is not a device.
+[  467.532584] systemd-fstab-generator[2747]: x-systemd.device-timeout ignored for ephemeral0
+--- du top ---
+26M	/mnt/fox_14.1/dalvik
+33M	/mnt/fox_14.1/bootable
+39M	/mnt/fox_14.1/build
+65M	/mnt/fox_14.1/bionic
+106M	/mnt/fox_14.1/art
+260M	/mnt/fox_14.1/frameworks
+1.9G	/mnt/fox_14.1/external
+2.0G	/mnt/fox_14.1/cts
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
@@ -16,3 +50,4 @@ Swap:              8           0           8
 repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
+[repo-shim] installed shrink local manifest (446 removals)
