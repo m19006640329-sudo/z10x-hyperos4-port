@@ -178,18 +178,16 @@ jobs:
             G="$WORKDIR/build/soong/cc/config/global.go"
             if [ -d "$D" ] && ! pgrep -f 'prebuilts/clang' > /dev/null; then
               DEF=""
-              if [ -f "$G" ]; then DEF=$(grep -rhoE 'clang-r[0-9]+[a-z]?' "$G" 2>/dev/null | head -1); fi
+              if [ -f "$G" ]; then DEF=$(grep -E 'DefaultVersion' "$G" 2>/dev/null | grep -oE 'clang-r[0-9]+[a-z]?' | head -1); fi
               if [ -n "$DEF" ] && [ -d "$D/$DEF" ]; then
                 ls -d "$D"/clang-r* 2>/dev/null | grep -vx "$D/$DEF" | xargs -r rm -rf
-              else
-                ls -d "$D"/clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf
               fi
             fi
             R="$WORKDIR/prebuilts/rust/linux-x86"
             RG="$WORKDIR/build/soong/rust/config/global.go"
             if [ -d "$R" ] && ! pgrep -f 'prebuilts/rust' > /dev/null; then
               RV=""
-              if [ -f "$RG" ]; then RV=$(grep -oE 'RustDefaultVersion[^"]*"[0-9.]+"' "$RG" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1); fi
+              if [ -f "$RG" ]; then RV=$(grep -E 'DefaultVersion' "$RG" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1); fi
               if [ -n "$RV" ] && [ -d "$R/$RV" ]; then
                 ls -d "$R"/*/ 2>/dev/null | grep -vx "$R/$RV/" | xargs -r rm -rf
               fi
@@ -257,22 +255,22 @@ jobs:
           # 再挤空间给 out/：cts / external/clang / external/conscrypt 与 recovery 编译无关
           # （clang 用到 llvm_tblgen；conscrypt 需要 prebuilts/sdk 的 API 追踪文件）
           rm -rf cts external/clang external/conscrypt || true
-          # 只保留 soong 默认 clang 版本（A14 默认版本写在 build/soong/cc/config/global.go），省约 2G
+          # 只保留 soong 默认 clang 版本；若识别不到默认版本则全部保留（宁多勿缺）
           CLANG_DIR="$WORKDIR/prebuilts/clang/host/linux-x86"
-          DEF=$(grep -rhoE 'clang-r[0-9]+[a-z]?' "$WORKDIR/build/soong/cc/config/global.go" 2>/dev/null | head -1 || true)
+          DEF=$(grep -E 'DefaultVersion' "$WORKDIR/build/soong/cc/config/global.go" 2>/dev/null | grep -oE 'clang-r[0-9]+[a-z]?' | head -1 || true)
           echo "soong default clang: ${DEF:-<unknown>}"
           if [ -n "$DEF" ] && [ -d "$CLANG_DIR/$DEF" ]; then
-            ( cd "$CLANG_DIR" && ls -d clang-r* 2>/dev/null | grep -vx "$DEF" | xargs -r rm -rf )
+            ( cd "$CLANG_DIR" && ls -d clang-r* 2>/dev/null | grep -vx "$DEF" | xargs -r rm -rf ) || true
           else
-            ( cd "$CLANG_DIR" 2>/dev/null && ls -d clang-r* 2>/dev/null | sort | head -n -2 | xargs -r rm -rf ) || true
+            echo "default clang dir not found; keeping all clang versions"
           fi
           ls -d "$CLANG_DIR"/clang-r* 2>/dev/null || true
-          # rust 预编译同样只留 soong 默认版本（prebuilts/rust 有 11G）
+          # rust 预编译只留 soong 默认版本（prebuilts/rust 原始 11G）
           RUST_DIR="$WORKDIR/prebuilts/rust/linux-x86"
-          RVER=$(grep -oE 'RustDefaultVersion[^"]*"[0-9.]+"' "$WORKDIR/build/soong/rust/config/global.go" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1 || true)
+          RVER=$(grep -E 'DefaultVersion' "$WORKDIR/build/soong/rust/config/global.go" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1 || true)
           echo "soong default rust: ${RVER:-<unknown>}"
           if [ -n "$RVER" ] && [ -d "$RUST_DIR/$RVER" ]; then
-            ( cd "$RUST_DIR" && ls -d */ 2>/dev/null | grep -vx "$RVER/" | xargs -r rm -rf )
+            ( cd "$RUST_DIR" && ls -d */ 2>/dev/null | grep -vx "$RVER/" | xargs -r rm -rf ) || true
           fi
           ls -d "$RUST_DIR"/*/ 2>/dev/null || true
           # prebuilts/sdk 不能删：soong 的 prebuilt_apis/nodeps 会校验每个 jar 与 *.api.*.latest 是否存在
