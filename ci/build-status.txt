@@ -1,14 +1,14 @@
-Sat Dec 19 18:15:51 UTC 2026
+Sat Dec 19 18:17:52 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   63G   11G  86% /
+/dev/root        73G   63G   11G  87% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3940        1254          12        2743        3669
-Swap:          15359         257       15102
+Mem:            7937        3861        1782          12        2293        3487
+Swap:          15359         256       15103
 --- kernel ---
 --- build log tail ---
-[ 18% 5564/30660] //bionic/libc:libc_bionic clang++ bionic/error.cpp [arm] (priority: 28)
-[ 18% 5565/30660] //bionic/libc:libc_bionic clang++ bionic/eventfd.cpp [arm] (priority: 28)
-[ 18% 5566/30660] //bionic/libc:libc_bionic clang++ bionic/exec.cpp [arm] (priority: 28)
-[ 18% 5567/30660] //bionic/libc:libc_bionic clang++ bionic/execinfo.cpp [arm] (priority: 28)
-[ 18% 5568/30660] //bionic/libc:libc_bionic clang++ bionic/exit.cpp [arm] (priority: 28)
+[ 20% 6323/30660] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster3.cpp (priority: 27)
+[ 20% 6324/30660] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_engine.cpp (priority: 27)
+[ 20% 6325/30660] //system/keymaster:libkeymint clang++ android_keymaster/keymaster_configuration.cpp (priority: 27)
+[ 20% 6326/30660] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_key.cpp (priority: 27)
+[ 20% 6327/30660] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_operation.cpp (priority: 27)
