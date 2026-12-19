@@ -1,14 +1,14 @@
-Sat Dec 19 18:42:07 UTC 2026
+Sat Dec 19 18:44:08 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   64G  8.8G  88% /
+/dev/root        73G   64G  8.7G  89% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2233        1310          20        4393        5368
+Mem:            7937        2373        1099          20        4464        5228
 Swap:          15359        1982       13377
 --- kernel ---
 --- build log tail ---
-[ 43% 13262/30660] //external/libcxx:libc++_static clang++ src/variant.cpp [apex31] (priority: 15)
-[ 43% 13263/30660] //external/libcxxabi:libc++abi clang++ src/abort_message.cpp [apex31] (priority: 15)
-[ 43% 13264/30660] //external/libcxxabi:libc++abi clang++ src/cxa_aux_runtime.cpp [apex31] (priority: 15)
-[ 43% 13265/30660] //external/libcxx:libc++_static clang++ src/vector.cpp [apex31] (priority: 15)
-[ 43% 13266/30660] //external/libcxxabi:libc++abi clang++ src/cxa_default_handlers.cpp [apex31] (priority: 15)
+      |                ^
+external/boringssl/src/include/openssl/base.h:153:43: note: expanded from macro 'OPENSSL_DEPRECATED'
+  153 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
+      |                                           ^
+2 warnings generated.
