@@ -1,14 +1,14 @@
-Sat Dec 19 20:23:13 UTC 2026
+Sat Dec 19 20:25:14 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   14G  83% /
+/dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4354         760          16        2823        3251
-Swap:          11263         245       11018
+Mem:            7937        5121         236          16        2578        2483
+Swap:          11263         244       11019
 --- kernel ---
 --- build log tail ---
-[ 14% 4583/30669] //external/rust/crates/clap:libclap rustc src/lib.rs [linux_glibc] (priority: 30)
-[ 14% 4584/30669] //system/libhwbinder:libhwbinder-impl-internal clang++ BpHwBinder.cpp [arm] (priority: 30)
-[ 14% 4585/30669] //system/libhwbinder:libhwbinder-impl-internal clang++ BufferedTextOutput.cpp [arm] (priority: 30)
-[ 14% 4586/30669] //system/libhwbinder:libhwbinder-impl-internal clang++ Debug.cpp [arm] (priority: 30)
-[ 14% 4587/30669] //system/libhwbinder:libhwbinder-impl-internal clang++ IInterface.cpp [arm] (priority: 30)
+[ 18% 5738/30669] //bionic/libc:libc_bionic clang stdio/parsefloat.c [arm] (priority: 28)
+[ 18% 5739/30669] //bionic/libc:libc_bionic clang stdio/refill.c [arm] (priority: 28)
+[ 18% 5740/30669] //bionic/libc:libc_bionic clang++ stdio/stdio.cpp [arm] (priority: 28)
+[ 18% 5741/30669] //bionic/libc:libc_bionic clang++ stdio/stdio_ext.cpp [arm] (priority: 28)
+[ 18% 5742/30669] //bionic/libc:libc_bionic clang++ stdio/vfscanf.cpp [arm] (priority: 28)
