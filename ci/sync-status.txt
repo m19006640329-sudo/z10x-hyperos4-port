@@ -1,29 +1,29 @@
-Sat Dec 19 02:29:13 UTC 2026
+Sat Dec 19 02:30:47 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   13G  83% /
+/dev/root        73G   62G   11G  86% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           1           0           5           6
+Mem:               7           0           0           0           7           7
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-96404  0.5 provjobd9539764
-80320 24.8 git
+93496  0.5 provjobd9539764
 44016  0.0 multipathd
-38484  0.5 python3
-33888  0.1 Runner.Listener
-33408  0.0 python3
-33600  0.0 python3
+35264  0.1 Runner.Listener
+22732  0.3 Runner.Worker
+16340  0.1 python3
+15040  0.0 snapd
+14936  0.0 dockerd
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
 124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 355M	/mnt/fox_14.1/packages
-693M	/mnt/fox_14.1/system
+389M	/mnt/fox_14.1/vendor
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
 28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-3.4G	/mnt/fox_14.1/.repo
+4.5G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,40 +36,64 @@ Swap:              8           0           8
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
-29:error: The following untracked working tree files would be overwritten by checkout:
-159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
-160:error: The following untracked working tree files would be overwritten by checkout:
-216:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
-217:error: The following untracked working tree files would be overwritten by checkout:
 302:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+303:error: The following untracked working tree files would be overwritten by checkout:
+366:error: prebuilts/tools/: platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82
+367:error: The following untracked working tree files would be overwritten by checkout:
+454:error: prebuilts/jdk/jdk11/: platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1
+455:error: The following untracked working tree files would be overwritten by checkout:
+492:error: prebuilts/bazel/common/: platform/prebuilts/bazel/common checkout 412a875da5a1632c7fadcc1eb91abba4cf650356
+493:error: The following untracked working tree files would be overwritten by checkout:
+508:error: prebuilts/bazel/linux-x86_64/: platform/prebuilts/bazel/linux-x86_64 checkout 5c92123af5646d469fc53ef61994f5bca0306f66
+509:error: The following untracked working tree files would be overwritten by checkout:
+642:error: prebuilts/go/linux-x86/: platform/prebuilts/go/linux-x86 checkout 278e43da00640f7005cfff1519f51be476ebc388
+643:error: The following untracked working tree files would be overwritten by checkout:
+710:error: external/guava/: platform/external/guava checkout 95a504e10064d1cfa0ee5f621485b0f103187a64
+711:error: The following untracked working tree files would be overwritten by checkout:
+837:error: prebuilts/build-tools/: platform/prebuilts/build-tools checkout 84d04c76b72691cf1f4639c12bda519930229e09
+838:error: The following untracked working tree files would be overwritten by checkout:
+960:error: prebuilts/tools-lineage/: android_prebuilts_tools-lineage checkout 10b65c9a4181390c2258a8c4f947e31f649b6756
+961:error: The following untracked working tree files would be overwritten by checkout:
+1038:error: hardware/google/interfaces/: platform/hardware/google/interfaces checkout 4f5492b37b6091730b213e52a1632f2658468925
+1039:error: The following untracked working tree files would be overwritten by checkout:
+1171:error: hardware/google/pixel/: platform/hardware/google/pixel checkout f2e22cee311d343d9d7289361ab369e545ec22bf
+1172:error: The following untracked working tree files would be overwritten by checkout:
+1236:error: external/gflags/: platform/external/gflags checkout 08ab5237c114d5c0eac1090c56f941d3f639d7d3
+1237:error: The following untracked working tree files would be overwritten by checkout:
+1373:error: prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/: platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8 checkout dffeb4ad9064b1fab4e7a32360cc29abf4118072
+1374:error: Unable to fully sync the tree
+1375:error: Checking out local projects failed.
+1392:Try re-running with "-j1 --fail-fast" to exit at the first error.
+1394:Repo command failed due to the following `SyncError` errors:
+1400:+10 additional errors...
 --- tail sync.log ---
-	darwin-arm64/Contents/Home/jmods/java.desktop.jmod
-	darwin-arm64/Contents/Home/jmods/java.instrument.jmod
-	darwin-arm64/Contents/Home/jmods/java.logging.jmod
-	darwin-arm64/Contents/Home/jmods/java.management.jmod
-	darwin-arm64/Contents/Home/jmods/java.management.rmi.jmod
-	darwin-arm64/Contents/Home/jmods/java.naming.jmod
-	darwin-arm64/Contents/Home/jmods/java.net.http.jmod
-	darwin-arm64/Contents/Home/jmods/java.prefs.jmod
-	darwin-arm64/Contents/Home/jmods/java.rmi.jmod
-	darwin-arm64/Contents/Home/jmods/java.scripting.jmod
-	darwin-arm64/Contents/Home/jmods/java.se.jmod
-	darwin-arm64/Contents/Home/jmods/java.security.jgss.jmod
-	darwin-arm64/Contents/Home/jmods/java.security.sasl.jmod
-	darwin-arm64/Contents/Home/jmods/java.smartcardio.jmod
-	darwin-arm64/Contents/Home/jmods/java.sql.jmod
-	darwin-arm64/Contents/Home/jmods/java.sql.rowset.jmod
-	darwin-arm64/Contents/Home/jmods/java.transaction.xa.jmod
-	darwin-arm64/Contents/Home/jmods/java.xml.crypto.jmod
-	darwin-arm64/Contents/Home/jmods/java.xml.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.accessibility.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.attach.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.charsets.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.compiler.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.crypto.cryptoki.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.crypto.ec.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.dynalink.jmod
-	darwin-arm64/Contents/Home/jmods/jdk.
-Aborting
-prebuilts/jdk/jdk17/: leaving master; does not track upstream
-error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+patching file core/fs_mgr/liblp/include/liblp/builder.h
+-- The twrp-14 system/ has been patched successfully
+-- Patching the twrp-14 vendor/twrp ...
+patching file build/soong/Android.bp
+patching file config/BoardConfigSoong.mk
+-- The twrp-14 vendor/twrp has been patched successfully
+-- Cloning the fox_14.1 system/update_engine ...
+Cloning into '/mnt/fox_14.1/system/update_engine'...
+-- fox_14.1 system/update_engine successfully cloned.
+-- Cloning the fox_14.1 system/vold ...
+Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
+-- fox_14.1 external/zstd successfully cloned.
+-- Cloning se_omapi ...
+Cloning into 'external/se_omapi'...
+-- se_omapi has been cloned successfully
+-- Moving the TWRP recovery sources to /tmp
+-- Pulling the OrangeFox recovery sources ...
+Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Sat Dec 19 02:30:14 UTC 2026
+-- Start time=Sat Dec 19 02:08:18 UTC 2026
+-- Now, clone your device trees to the correct locations!
