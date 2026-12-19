@@ -1,14 +1,14 @@
-Sat Dec 19 20:31:18 UTC 2026
+Sat Dec 19 20:33:19 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   13G  83% /
+/dev/root        73G   61G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3891        1561          16        2484        3714
-Swap:          11263         241       11022
+Mem:            7937        4598        1231          16        2107        2745
+Swap:          11263         719       10544
 --- kernel ---
 --- build log tail ---
-[ 27% 8556/30669] //external/selinux/libsepol:libsepol clang src/ebitmap.c [linux_glibc] (priority: 23)
-[ 27% 8557/30669] //external/selinux/libsepol:libsepol clang src/handle.c [linux_glibc] (priority: 23)
-[ 27% 8558/30669] //external/selinux/libsepol:libsepol clang src/hashtab.c [linux_glibc] (priority: 23)
-[ 27% 8559/30669] //external/selinux/libsepol:libsepol clang src/hierarchy.c [linux_glibc] (priority: 23)
-[ 27% 8560/30669] //external/selinux/libsepol:libsepol clang src/iface_record.c [linux_glibc] (priority: 23)
+[ 29% 8953/30669] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk clang++ android/hardware/boot/MergeStatus.cpp (priority: 21)
+[ 29% 8954/30669] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 generate toc android.hardware.boot@1.0.so [arm] (priority: 21)
+[ 29% 8955/30669] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 strip android.hardware.boot@1.0.so (priority: 21)
+[ 29% 8956/30669] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 generate toc android.hardware.boot@1.1.so (priority: 21)
+[ 29% 8957/30669] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/BootControlAll.cpp [arm] (priority: 21)
