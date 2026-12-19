@@ -1,14 +1,14 @@
-Sat Dec 19 17:59:38 UTC 2026
+Sat Dec 19 18:01:39 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   12G  84% /
+/dev/root        73G   62G   12G  85% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3991         228          13        3716        3616
-Swap:          15359         253       15106
+Mem:            7937        4227         897          11        2812        3383
+Swap:          15359         265       15094
 --- kernel ---
 --- build log tail ---
-[  4% 1308/30660] //external/libcxx:libc++_static clang++ src/future.cpp (priority: 58)
-[  4% 1309/30660] //external/libcxx:libc++_static clang++ src/hash.cpp (priority: 58)
-[  4% 1310/30660] //external/rust/crates/quote:libquote rustc src/lib.rs [linux_glibc] (priority: 60)
-[  4% 1311/30660] //external/libcxx:libc++_static clang++ src/ios.cpp (priority: 58)
-[  4% 1312/30660] //external/libcxx:libc++_static clang++ src/iostream.cpp (priority: 58)
+[  4% 1446/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 53)
+[  4% 1447/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 53)
+[  4% 1448/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 53)
+[  4% 1449/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 53)
+[  4% 1450/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 53)
