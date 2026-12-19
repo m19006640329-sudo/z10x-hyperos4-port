@@ -174,6 +174,12 @@ jobs:
             __n3=$(echo "$__n" | sed -n '3~3p' || true)
             for __g in "$__n1" "$__n2" "$__n3" "$__p" "$__c" "$__r"; do
               [ -z "$__g" ] && continue
+              # rust 预编译最大（10G 工作区 + 对象库），它同步前把前几阶段的对象库全删掉腾空间
+              if [ "$__g" = "$__r" ]; then
+                echo "[phase_sync] dropping .repo object stores before rust phase"
+                rm -rf .repo/projects .repo/project-objects
+                df -h . || true
+              fi
               echo "[phase_sync] syncing $(echo $__g | wc -w) projects"
               repo sync "$@" $(echo "$__g") || return 1
               rm -rf prebuilts/rust/windows-x86 prebuilts/rust/darwin-x86 prebuilts/rust/linux-musl 2>/dev/null
