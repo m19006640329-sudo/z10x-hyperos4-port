@@ -1,14 +1,14 @@
-Sat Dec 19 08:37:52 UTC 2026
+Sat Dec 19 08:39:56 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   52G   22G  71% /
                total        used        free      shared  buff/cache   available
-Mem:            7936        7123         256          11         556         393
-Swap:           9215        6790        2425
+Mem:            7936         385        6896          13         654        7221
+Swap:           9215         303        8912
 --- kernel ---
 --- build log tail ---
-[ 99% 1154/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
-[ 99% 1155/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 99% 1156/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 99% 1157/1159] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
-[ 99% 1158/1159] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
+
+
+fatal errors encountered
+08:39:04 soong bootstrap failed with: exit status 1
+ninja: build stopped: subcommand failed.
