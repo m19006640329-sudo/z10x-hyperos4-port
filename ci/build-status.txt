@@ -1,14 +1,14 @@
-Sat Dec 19 18:50:12 UTC 2026
+Sat Dec 19 18:52:13 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  8.4G  89% /
+/dev/root        73G   65G  8.2G  89% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2072        1154          20        4711        5529
+Mem:            7937        2004         934          20        4998        5597
 Swap:          15359        2288       13071
 --- kernel ---
 --- build log tail ---
-[ 49% 15228/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_objectwriter.cc [arm] (priority: 14)
-[ 49% 15229/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_stream_parser.cc [arm] (priority: 14)
-[ 49% 15230/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/object_writer.cc [arm] (priority: 14)
-[ 49% 15231/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/proto_writer.cc [arm] (priority: 14)
-[ 49% 15232/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/protostream_objectsource.cc [arm] (priority: 14)
+[ 51% 15795/30660] //system/core/init:host_init_verifier link host_init_verifier [linux_glibc] (priority: 13)
+[ 51% 15796/30660] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto (priority: 13)
+[ 51% 15797/30660] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc (priority: 13)
+[ 51% 15798/30660] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto [linux_glibc] (priority: 13)
+[ 51% 15799/30660] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto [linux_glibc] (priority: 13)
