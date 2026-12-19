@@ -322,33 +322,74 @@ jobs:
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
           git -C "$WT" config user.email ci@ci
-          mka adbd vendorbootimage -j2 > "$HOME/build.log" 2>&1 &
-          BPID=$!
-          while kill -0 "$BPID" 2>/dev/null; do
-            sleep 120
-            {
-              date
-              df -h "$WORKDIR" | tail -2
-              free -m | head -3
-              echo '--- kernel ---'
-              sudo dmesg 2>/dev/null | grep -iE 'killed process|out of memory|oom' | tail -5 || true
-              echo '--- build log tail ---'
-              tail -5 "$HOME/build.log"
-            } > "$WT/ci/build-status.txt" 2>/dev/null
-            git -C "$WT" add ci/build-status.txt 2>/dev/null
-            git -C "$WT" commit -q -m "ci: build status $(date -u +%H:%M:%S)" 2>/dev/null || true
-            git -C "$WT" push -q origin HEAD:main 2>/dev/null || true
-          done
-          set +e
-          wait "$BPID"; MKA_RC=$?
-          set -e
-          if [ "$MKA_RC" != "0" ]; then
-            echo "===== mka failed (rc=$MKA_RC) ====="
-            tail -40 "$HOME/build.log"
-            for M in $(grep -ohE 'panic in GenerateBuildActions for module "[^"]+"' "$HOME/build.log" | sed 's/.*module "//; s/"$//' | sort -u | head -3); do
-              echo "--- defining Android.bp for: $M"
-              grep -rl "$M" --include=Android.bp --include=Android.mk . 2>/dev/null | head -3 || true
+          # soong 会为整棵树所有模块生成 build action：任一无依赖的模块 panic 都会让 mka 全灭。
+          # 这里自动定位 panic 模块、在其 Android.bp 里注入 enabled:false 后重试，避免每轮 50 分钟只修一处。
+          MKA_RC=1
+          for ATTEMPT in 1 2 3 4 5; do
+            echo "===== build attempt $ATTEMPT ====="
+            mka adbd vendorbootimage -j2 > "$HOME/build.log" 2>&1 &
+            BPID=$!
+            while kill -0 "$BPID" 2>/dev/null; do
+              sleep 120
+              {
+                date
+                echo "attempt: $ATTEMPT"
+                df -h "$WORKDIR" | tail -2
+                free -m | head -3
+                echo '--- kernel ---'
+                sudo dmesg 2>/dev/null | grep -iE 'killed process|out of memory|oom' | tail -5 || true
+                echo '--- build log tail ---'
+                tail -5 "$HOME/build.log"
+              } > "$WT/ci/build-status.txt" 2>/dev/null
+              git -C "$WT" add ci/build-status.txt 2>/dev/null
+              git -C "$WT" commit -q -m "ci: build status $(date -u +%H:%M:%S)" 2>/dev/null || true
+              git -C "$WT" push -q origin HEAD:main 2>/dev/null || true
             done
+            set +e
+            wait "$BPID"; MKA_RC=$?
+            set -e
+            if [ "$MKA_RC" = "0" ]; then
+              echo "build attempt $ATTEMPT succeeded"
+              break
+            fi
+            echo "===== mka failed (rc=$MKA_RC) on attempt $ATTEMPT ====="
+            tail -40 "$HOME/build.log"
+            cp "$HOME/build.log" "$HOME/build-attempt${ATTEMPT}.log" 2>/dev/null || true
+            MOD=$(grep -ohE 'panic in GenerateBuildActions for module "[^"]+"' "$HOME/build.log" | sed 's/.*module "//; s/"$//' | head -1 || true)
+            if [ -z "$MOD" ]; then
+              echo "no soong analysis panic found; stopping"
+              df -h "$WORKDIR" || true
+              echo "===== end diagnostics ====="
+              break
+            fi
+            echo "panicking module: $MOD"
+            BP=$(grep -rl "name: \"$MOD\"" --include=Android.bp . 2>/dev/null | head -1 || true)
+            if [ -z "$BP" ]; then
+              echo "no Android.bp defines $MOD; stopping"
+              grep -rl "$MOD" --include=Android.bp --include=Android.mk . 2>/dev/null | head -5 || true
+              break
+            fi
+            echo "disabling $MOD in $BP"
+            python3 - "$BP" "$MOD" <<'EOP'
+          import re, sys
+          path, mod = sys.argv[1], sys.argv[2]
+          lines = open(path, encoding='utf-8', errors='replace').read().split('\n')
+          out, done = [], False
+          pat = re.compile(r'^(\s*)name:\s*"%s",?\s*$' % re.escape(mod))
+          for ln in lines:
+              out.append(ln)
+              m = pat.match(ln)
+              if m and not done:
+                  out.append(m.group(1) + '    enabled: false,')
+                  done = True
+          if not done:
+              sys.exit('name block for %s not found in %s' % (mod, path))
+          open(path, 'w', encoding='utf-8').write('\n'.join(out))
+          print('[patch] inserted enabled:false for %s into %s' % (mod, path))
+          EOP
+          done
+          if [ "$MKA_RC" != "0" ]; then
+            echo "===== build ultimately failed (rc=$MKA_RC) ====="
             df -h "$WORKDIR" || true
             echo "===== end diagnostics ====="
             exit "$MKA_RC"
