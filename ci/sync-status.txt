@@ -1,41 +1,13 @@
-Sat Dec 19 02:30:47 UTC 2026
+Sat Dec 19 02:30:50 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   62G   11G  86% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           7           7
-Swap:              8           0           8
---- top mem ---
-  RSS %CPU COMMAND
-93496  0.5 provjobd9539764
-44016  0.0 multipathd
-35264  0.1 Runner.Listener
-22732  0.3 Runner.Worker
-16340  0.1 python3
-15040  0.0 snapd
-14936  0.0 dockerd
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-355M	/mnt/fox_14.1/packages
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-28G	/mnt/fox_14.1/prebuilts
---- .repo size ---
-4.5G	/mnt/fox_14.1/.repo
---- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-14G	/mnt/fox_14.1/prebuilts/rust
+39G	/mnt/fox_14.1
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+159:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+160:error: The following untracked working tree files would be overwritten by checkout:
+216:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
+217:error: The following untracked working tree files would be overwritten by checkout:
 302:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
 303:error: The following untracked working tree files would be overwritten by checkout:
 366:error: prebuilts/tools/: platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82
@@ -66,7 +38,97 @@ Swap:              8           0           8
 1392:Try re-running with "-j1 --fail-fast" to exit at the first error.
 1394:Repo command failed due to the following `SyncError` errors:
 1400:+10 additional errors...
---- tail sync.log ---
+--- log tail 120 ---
+	include/isl/union_set_type.h
+	include/isl/vec.h
+	include/isl/version.h
+	include/isl/vertices.h
+	include/mpc.h
+	include/mpf2mpfr.h
+	include/mpfr.h
+	include/plugin-api.h
+	include/symcat.h
+	lib/gcc/x86_64-linux/4.8.3/32/crtbegin.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtbeginS.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtbeginT.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtend.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtendS.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtfastmath.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtprec32.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtprec64.o
+	lib/gcc/x86_64-linux/4.8.3/32/crtprec80.o
+	lib/gcc/x86_64-linux/4.8.3/32/libgcc.a
+	lib/gcc/x86_64-linux/4.8.3/32/libgcc_eh.a
+	lib/gcc/x86_64-linux/4.8.3/32/libgcov.a
+	lib/gcc/x86_64-linux/4.8.3/crtbegin.o
+	lib/gcc/x86_64-linux/4.8.3/crtbeginS.o
+	lib/gcc/x86_64-linux/4.8.3/crtbeginT.o
+	lib/gcc/x86_64-linux/4.8.3/crtend.o
+	lib/gcc/x86_64-linux/4.8.3/crtendS.o
+	lib/gcc/x86_64-linux/4.8.3/crtfastmath.o
+	lib/gcc/x86_64-linux/4.8.3/crtprec32.o
+	lib/gcc/x86_64-linux/4.8.3/crtprec64.o
+	lib/gcc/x86_64-linux/4.8.3/crtprec80.o
+	lib/gcc/x86_64-linux/4.8.3/include-fixed/README
+	lib/gcc/x86_64-linux/4.8.3/include-fixed/limits.h
+	lib/gcc/x86_64-linux/4.8.3/include-fixed/syslimits.h
+	lib/gcc/x86_64-linux/4.8.3/include/adxintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/ammintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/avx2intrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/avxintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/bmi2intrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/bmiintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/bmmintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/cpuid.h
+	lib/gcc/x86_64-linux/4.8.3/include/cross-stdarg.h
+	lib/gcc/x86_64-linux/4.8.3/include/emmintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/f16cintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/float.h
+	lib/gcc/x86_64-linux/4.8.3/include/fma4intrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/fmaintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/fxsrintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/ia32intrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/immintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/iso646.h
+	lib/gcc/x86_64-linux/4.8.3/include/lwpintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/lzcntintrin.h
+	lib/gcc/x86_64-linux/4.8.3/include/mm3dnow.h
+	lib/gcc/x86_64-linux/4.8.3/include/mm_malloc.h
+	lib/gcc/x86_64-linux/4.8.3/include/mmintrin.h
+	lib/gcc/x86_
+Aborting
+prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/: leaving master; does not track upstream
+error: prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8/: platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8 checkout dffeb4ad9064b1fab4e7a32360cc29abf4118072
+error: Unable to fully sync the tree
+error: Checking out local projects failed.
+Failing repos (checkout):
+external/gflags
+external/guava
+hardware/google/interfaces
+hardware/google/pixel
+prebuilts/bazel/common
+prebuilts/bazel/linux-x86_64
+prebuilts/build-tools
+prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8
+prebuilts/go/linux-x86
+prebuilts/jdk/jdk11
+prebuilts/jdk/jdk17
+prebuilts/misc
+prebuilts/sdk
+prebuilts/tools
+prebuilts/tools-lineage
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455 
+platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa 
+platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214 
+platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82 
+platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1 
++10 additional errors...
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
