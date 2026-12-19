@@ -1,14 +1,14 @@
-Sat Dec 19 22:23:20 UTC 2026
+Sat Dec 19 22:25:22 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   13G  83% /
+/dev/root        73G   61G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1362        1481          17        5093        6242
+Mem:            7937        2442         608          17        4886        5162
 Swap:          11263        2885        8378
 --- kernel ---
 --- build log tail ---
-[ 27% 8493/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format_lite.cc [linux_glibc] (priority: 23)
-[ 27% 8494/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 23)
-[ 27% 8495/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 23)
-[ 27% 8496/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 23)
-[ 27% 8497/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 23)
+[ 29% 8931/30669] //external/zlib:libz strip libz.so [arm] (priority: 22)
+[ 29% 8932/30669] //external/selinux/secilc:secilc clang secilc.c [linux_glibc] (priority: 22)
+[ 29% 8933/30669] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc (priority: 22)
+[ 29% 8934/30669] //prebuilts/rust:libcore.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/core/src/lib.rs (priority: 22)
+[ 29% 8935/30669] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc] (priority: 22)
