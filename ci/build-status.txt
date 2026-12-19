@@ -1,14 +1,14 @@
-Sat Dec 19 20:45:26 UTC 2026
+Sat Dec 19 20:47:28 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   12G  84% /
+/dev/root        73G   62G   12G  85% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3484        1114          22        3339        3853
+Mem:            7937        3525         920          22        3490        3812
 Swap:          11263         708       10555
 --- kernel ---
 --- build log tail ---
-[ 41% 12608/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_symbols.cpp (priority: 16)
-[ 41% 12609/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_validators.cpp (priority: 16)
-[ 41% 12610/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_capi.cpp (priority: 16)
-[ 41% 12611/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_fluent.cpp (priority: 16)
-[ 41% 12612/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_impl.cpp (priority: 16)
+[ 42% 13115/30669] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationUIAll.cpp [arm] (priority: 15)
+[ 42% 13116/30669] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/types.cpp [arm] (priority: 15)
+[ 42% 13117/30669] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 strip android.hardware.fastboot@1.0.so (priority: 15)
+[ 42% 13118/30669] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk strip android.hardware.gatekeeper-V1-ndk.so (priority: 15)
+[ 42% 13119/30669] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/GatekeeperEnrollResponse.cpp [arm] (priority: 15)
