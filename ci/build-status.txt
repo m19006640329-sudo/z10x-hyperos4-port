@@ -1,14 +1,14 @@
-Sat Dec 19 22:15:15 UTC 2026
+Sat Dec 19 22:17:17 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1749        1301          17        4886        5855
-Swap:          11263        2380        8883
+Mem:            7937        1329        1893          17        4713        6275
+Swap:          11263        2887        8376
 --- kernel ---
 --- build log tail ---
-[ 17% 5445/30669] //external/scudo:libscudo clang++ standalone/flags_parser.cpp (priority: 29)
-[ 17% 5446/30669] //external/scudo:libscudo clang++ standalone/linux.cpp (priority: 29)
-[ 17% 5447/30669] //external/scudo:libscudo clang++ standalone/mem_map.cpp (priority: 29)
-[ 17% 5448/30669] //external/scudo:libscudo clang++ standalone/mem_map_linux.cpp (priority: 29)
-[ 17% 5449/30669] //external/scudo:libscudo clang++ standalone/release.cpp (priority: 29)
+[ 20% 6191/30669] //external/boringssl:bcm_object clang linux-x86_64/crypto/fipsmodule/p256-x86_64-asm-linux.S (priority: 27)
+[ 20% 6192/30669] //external/boringssl:bcm_object clang linux-x86_64/crypto/fipsmodule/p256_beeu-x86_64-asm-linux.S (priority: 27)
+[ 20% 6193/30669] //external/boringssl:bcm_object clang linux-x86_64/crypto/fipsmodule/rdrand-x86_64-linux.S (priority: 27)
+[ 20% 6194/30669] //external/boringssl:bcm_object clang linux-x86_64/crypto/fipsmodule/rsaz-avx2-linux.S (priority: 27)
+[ 20% 6195/30669] //external/boringssl:bcm_object clang linux-x86_64/crypto/fipsmodule/sha1-x86_64-linux.S (priority: 27)
