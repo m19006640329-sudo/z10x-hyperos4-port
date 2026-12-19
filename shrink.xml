@@ -10,7 +10,6 @@
   <remove-project path="external/federated-compute" />
   <remove-project path="external/grpc-grpc" />
   <remove-project path="external/grpc-grpc-java" />
-  <remove-project path="external/gwp_asan" />
   <remove-project path="external/horologist" />
   <remove-project path="external/icing" />
   <remove-project path="external/jacoco" />
