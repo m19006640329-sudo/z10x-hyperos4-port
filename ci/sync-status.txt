@@ -1,41 +1,38 @@
-Sat Dec 19 07:13:32 UTC 2026
+Sat Dec 19 07:13:39 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   57G   17G  78% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           2           0           5           6
-Swap:              8           0           8
---- top mem ---
-  RSS %CPU COMMAND
-90296  1.8 provjobd3077364
-46924  0.1 Runner.Listener
-44052  0.0 multipathd
-33720  0.5 Runner.Worker
-19132  0.0 snapd
-18628  0.0 php-fpm8.1
-18224  0.1 python3
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-355M	/mnt/fox_14.1/packages
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-21G	/mnt/fox_14.1/prebuilts
---- .repo size ---
-5.7G	/mnt/fox_14.1/.repo
---- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-6.4G	/mnt/fox_14.1/prebuilts/rust
+33G	/mnt/fox_14.1
 --- log errors ---
+10417:	src/error.rs
+10433:error: external/rust/crates/serde-xml-rs/: platform/external/rust/crates/serde-xml-rs checkout 66860b37c4858593eed44ed1ae9bef061e771cc3
+10434:error: The following untracked working tree files would be overwritten by checkout:
+10455:error: external/rust/crates/zeroize_derive/: platform/external/rust/crates/zeroize_derive checkout d7caa0763c2f87c5bf29ff50bceae5a28c6c82c4
+10456:error: The following untracked working tree files would be overwritten by checkout:
+10470:error: packages/modules/RuntimeI18n/: platform/packages/modules/RuntimeI18n checkout 41d2bb4904b435d2a0cc3779def166b9e6d6b33c
+10471:error: The following untracked working tree files would be overwritten by checkout:
+10490:	src/error.rs
+10515:error: external/rust/crates/pkcs1/: platform/external/rust/crates/pkcs1 checkout e516297540b5335adbecc12594788676af41bfa2
+10516:error: The following untracked working tree files would be overwritten by checkout:
+10562:error: external/rust/crates/sharded-slab/: platform/external/rust/crates/sharded-slab checkout b25d9d68a6ce190a56151c149e749083c95e3dd1
+10563:error: The following untracked working tree files would be overwritten by checkout:
+10580:error: system/gatekeeper/: platform/system/gatekeeper checkout 5d209d767693d63158a0efe78371489353020bf5
+10581:error: The following untracked working tree files would be overwritten by checkout:
+10616:error: external/rust/crates/strum_macros/: platform/external/rust/crates/strum_macros checkout 51b181a6eb432c4f0ee0be03be06e42a8dee099f
+10617:error: The following untracked working tree files would be overwritten by checkout:
+10656:error: external/rust/crates/unicode-ident/: platform/external/rust/crates/unicode-ident checkout 3ad3497f3416df872b77e1606540cd8a938fb097
+10657:error: The following untracked working tree files would be overwritten by checkout:
+10678:error: external/rust/crates/rustc-demangle-capi/: platform/external/rust/crates/rustc-demangle-capi checkout 67079d7026d11763b042c1e03f99d34acb9e1542
+10679:error: The following untracked working tree files would be overwritten by checkout:
+10698:	src/error.rs
+10711:error: external/rust/crates/sec1/: platform/external/rust/crates/sec1 checkout c180452c9c1bd8d31efc4dc8748fbf8bd92fc73c
+10712:error: The following untracked working tree files would be overwritten by checkout:
+10746:error: external/rust/crates/tracing-attributes/: platform/external/rust/crates/tracing-attributes checkout c580f843942c4f1f9769cde8683729dad8007925
+10747:error: The following untracked working tree files would be overwritten by checkout:
+10766:	examples/callback-error.rs
+10772:	src/error.rs
+10792:error: external/rust/crates/tungstenite/: platform/external/rust/crates/tungstenite checkout c798f82cc44eb067a289b1bd6fec4467a4b1b627
+10793:error: The following untracked working tree files would be overwritten by checkout:
+10808:error: external/rust/crates/threadpool/: platform/external/rust/crates/threadpool checkout 25e2ab59d464f52afa3f5f9fb27d19fe723b8ac2
 10809:error: The following untracked working tree files would be overwritten by checkout:
 10908:error: external/bsdiff/: platform/external/bsdiff checkout 4e2b7296f3dd9ca44aeb1c9cc3feb03e9a5e4998
 10909:error: The following untracked working tree files would be overwritten by checkout:
@@ -66,7 +63,97 @@ Swap:              8           0           8
 11346:Try re-running with "-j1 --fail-fast" to exit at the first error.
 11348:Repo command failed due to the following `SyncError` errors:
 11354:+154 additional errors...
---- tail sync.log ---
+--- log tail 120 ---
+external/rust/crates/p9_wire_format_derive
+external/rust/crates/pdl-compiler
+external/rust/crates/pest
+external/rust/crates/pest_meta
+external/rust/crates/pkcs1
+external/rust/crates/predicates
+external/rust/crates/prettyplease
+external/rust/crates/protobuf-codegen
+external/rust/crates/protobuf-support
+external/rust/crates/rand
+external/rust/crates/regex
+external/rust/crates/rustc-demangle-capi
+external/rust/crates/sec1
+external/rust/crates/serde-xml-rs
+external/rust/crates/serde_json
+external/rust/crates/sharded-slab
+external/rust/crates/smallvec
+external/rust/crates/spki
+external/rust/crates/strum_macros
+external/rust/crates/tempfile
+external/rust/crates/textwrap
+external/rust/crates/threadpool
+external/rust/crates/tokio-macros
+external/rust/crates/toml_datetime
+external/rust/crates/tracing-attributes
+external/rust/crates/tungstenite
+external/rust/crates/unicode-ident
+external/rust/crates/unicode-xid
+external/rust/crates/userfaultfd-sys
+external/rust/crates/vhost-device-vsock
+external/rust/crates/virtio-drivers
+external/rust/crates/vm-memory
+external/rust/crates/webpki
+external/rust/crates/x509-cert
+external/rust/crates/zerocopy
+external/rust/crates/zeroize_derive
+external/scrypt
+external/setfilters
+external/spdx-tools
+external/starlark-go
+external/tinyxml2
+external/trusty/arm-trusted-firmware
+external/zlib
+external/zucchini
+frameworks/hardware/interfaces
+frameworks/libs/modules-utils
+frameworks/opt/net/voip
+hardware/libhardware_legacy
+hardware/qcom-caf/bootctrl
+packages/modules/AdServices
+packages/modules/ConfigInfrastructure
+packages/modules/DeviceLock
+packages/modules/HealthFitness
+packages/modules/IntentResolver
+packages/modules/Permission
+packages/modules/RuntimeI18n
+packages/modules/SdkExtensions
+packages/modules/UprobeStats
+packages/modules/adb
+sdk
+system/ca-certificates
+system/extras
+system/gatekeeper
+system/hwservicemanager
+system/keymint
+system/libcppbor
+system/libprocinfo
+system/libvintf
+system/logging
+system/memory/libmeminfo
+system/memory/lmkd
+system/secretkeeper
+system/timezone
+system/tools/mkbootimg
+system/unwinding
+system/update_engine
+toolchain/pgo-profiles
+vendor/qcom/opensource/interfaces
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+platform/art checkout 842b5cbd6e02232a3c407a98271a525f5e8aaf84 
+platform/packages/modules/Permission checkout 2a615261c94928da07f5c1b3f2fdf4572ba9a098 
+platform/packages/modules/AdServices checkout 50c6b795de14812a67eca6a83cb50ac7e74a0a2e 
+android_external_icu checkout ac1ccb521023c03a2dcc4b8be4dd4dc15d7224b4 
+platform/system/unwinding checkout 8e95104a4f5a56a023b460dc90cc702251bfa1f0 
++154 additional errors...
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
