@@ -1,14 +1,14 @@
-Sat Dec 19 16:38:14 UTC 2026
+Sat Dec 19 17:19:02 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   12G  84% /
+/dev/root        73G   58G   16G  80% /
                total        used        free      shared  buff/cache   available
-Mem:            7937         372        3555           8        4009        7209
-Swap:          15359         256       15103
+Mem:            7937        6548         146          32        1242        1041
+Swap:          15359         200       15159
 --- kernel ---
 --- build log tail ---
-echo "module libc missing dependencies: gwp_asan_headers, gwp_asan, gwp_asan_crash_handler" && false
-module libc missing dependencies: gwp_asan_headers, gwp_asan, gwp_asan_crash_handler
-[  4% 1297/28873] //external/rust/crates/proc-macro2:libproc_macro2 rustc src/lib.rs [linux_glibc] (priority: 61)
-ninja: build stopped: subcommand failed.
-16:37:20 ninja failed with: exit status 1
+[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
+[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
