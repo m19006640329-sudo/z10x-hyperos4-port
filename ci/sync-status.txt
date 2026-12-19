@@ -1,18 +1,18 @@
-Sat Dec 19 06:38:07 UTC 2026
+Sat Dec 19 06:39:54 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   51G   22G  70% /
+/dev/root        73G   54G   20G  74% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-370712 61.7 git
-120952 1.0 provjobd1955592
-72112  0.2 Runner.Listener
-67844  0.6 Runner.Worker
-56640  0.0 dockerd
-45744  0.0 php-fpm8.1
+88056  1.4 provjobd1955592
+47720  0.2 Runner.Listener
 44052  0.0 multipathd
+37736 12.7 python3
+32276  0.0 python3
+32224  0.0 python3
+30192  0.6 Runner.Worker
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,9 +21,9 @@ Swap:              8           0           8
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-14G	/mnt/fox_14.1/prebuilts
+15G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-9.7G	/mnt/fox_14.1/.repo
+10G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
@@ -32,19 +32,11 @@ Swap:              8           0           8
 602M	/mnt/fox_14.1/prebuilts/go
 770M	/mnt/fox_14.1/prebuilts/build-tools
 2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/clang
 2.6G	/mnt/fox_14.1/prebuilts/misc
+3.4G	/mnt/fox_14.1/prebuilts/clang
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 --- log errors ---
 --- tail sync.log ---
-
-repo has been initialized in /mnt/fox_14.1
--- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-[phase_sync] project count: 497
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   29G   44G  40% /
 1.6G	.repo
@@ -66,4 +58,12 @@ repo sync has finished successfully.
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   47G   26G  65% /
 6.8G	.repo
+[phase_sync] syncing 1 projects
+Finalizing sync state...
+repo sync has finished successfully.
+[phase_sync] default clang: clang-r510928
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   54G   20G  74% /
+3.4G	prebuilts/clang
+9.7G	.repo
 [phase_sync] syncing 1 projects
