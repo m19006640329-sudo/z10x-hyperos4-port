@@ -1,14 +1,14 @@
-Sat Dec 19 18:40:06 UTC 2026
+Sat Dec 19 18:42:07 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   64G  8.9G  88% /
+/dev/root        73G   64G  8.8G  88% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2233        1438          20        4265        5368
-Swap:          15359        1983       13376
+Mem:            7937        2233        1310          20        4393        5368
+Swap:          15359        1982       13377
 --- kernel ---
 --- build log tail ---
-[ 41% 12815/30660] //system/core/libsparse:libsparse link libsparse.so (priority: 16)
-[ 41% 12816/30660] //system/core/fs_mgr/libsnapshot/snapuserd:libsnapuserd_client clang++ snapuserd_client.cpp (priority: 16)
-[ 41% 12817/30660] //external/sqlite/dist:libsqlite strip libsqlite.so [arm] (priority: 16)
-[ 41% 12818/30660] //external/sqlite/android:libsqlite3_android static link libsqlite3_android.a (priority: 16)
-[ 41% 12819/30660] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc (priority: 16)
+[ 43% 13262/30660] //external/libcxx:libc++_static clang++ src/variant.cpp [apex31] (priority: 15)
+[ 43% 13263/30660] //external/libcxxabi:libc++abi clang++ src/abort_message.cpp [apex31] (priority: 15)
+[ 43% 13264/30660] //external/libcxxabi:libc++abi clang++ src/cxa_aux_runtime.cpp [apex31] (priority: 15)
+[ 43% 13265/30660] //external/libcxx:libc++_static clang++ src/vector.cpp [apex31] (priority: 15)
+[ 43% 13266/30660] //external/libcxxabi:libc++abi clang++ src/cxa_default_handlers.cpp [apex31] (priority: 15)
