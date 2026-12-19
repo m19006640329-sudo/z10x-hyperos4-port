@@ -1,14 +1,14 @@
-Sat Dec 19 11:28:57 UTC 2026
+Sat Dec 19 11:30:58 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1724        4921          12        1292        5885
-Swap:          15359         260       15099
+Mem:            7937         383        6223          13        1329        7224
+Swap:          15359         249       15110
 --- kernel ---
 --- build log tail ---
-device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
-/mnt/fox_14.1/out/build-fox_pd2445.ninja is missing, regenerating...
-[100% 1160/1160] initializing legacy Make module parser ...
-device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
-[ 96% 1161/1209] including /mnt/fox_14.1/out/soong/installs-fox_pd2445.mk ...
+/mnt/fox_14.1/out/soong/Android-fox_pd2445.mk: error: conscrypt-host: Installable device module must have LOCAL_SOONG_DEX_JAR set 
+In file included from /mnt/fox_14.1/out/soong/installs-fox_pd2445.mk:185541:
+In file included from /mnt/fox_14.1/out/soong/Android-fox_pd2445.mk:623173:
+build/make/core/soong_java_prebuilt.mk:147: error: done.
+11:29:01 ckati failed with: exit status 1
