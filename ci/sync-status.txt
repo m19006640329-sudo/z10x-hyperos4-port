@@ -1,9 +1,24 @@
-Sat Dec 19 03:53:45 UTC 2026
+Sat Dec 19 05:54:07 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   66G  7.2G  91% /
-42G	/mnt/fox_14.1
+/dev/root        73G   25G   49G  34% /
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           2           0           5           6
+Swap:              8           0           8
+--- top mem ---
+  RSS %CPU COMMAND
+142132 0.7 Runner.Worker
+118208 0.4 provjobd3611829
+108956 0.2 Runner.Listener
+72088  0.0 dockerd
+49904  0.0 php-fpm8.1
+44016  0.0 multipathd
+43332  0.0 containerd
+--- du top ---
+--- .repo size ---
+620M	/mnt/fox_14.1/.repo
+--- prebuilts detail ---
 --- log errors ---
---- log tail 120 ---
+--- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
 **************
 *** Syncing will take a *VERY* long time
@@ -15,98 +30,5 @@ Filesystem      Size  Used Avail Use% Mounted on
 repo has been initialized in /mnt/fox_14.1
 -- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
-[phase_sync] project count: 0
-[phase_sync] WARN: empty project list, falling back to full sync
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
 [phase_sync] project count: 497
 [phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   69G  4.3G  95% /
-9.9G	prebuilts/rust
-3.4G	prebuilts/clang
-15G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  7.8G  90% /
-6.4G	prebuilts/rust
-3.4G	prebuilts/clang
-15G	.repo
-[phase_sync] syncing 11 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  7.8G  90% /
-6.4G	prebuilts/rust
-3.4G	prebuilts/clang
-15G	.repo
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  7.8G  90% /
-6.4G	prebuilts/rust
-3.4G	prebuilts/clang
-15G	.repo
-[phase_sync] syncing 161 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  7.8G  90% /
-6.4G	prebuilts/rust
-3.4G	prebuilts/clang
-15G	.repo
-[phase_sync] syncing 161 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  7.7G  90% /
-6.4G	prebuilts/rust
-3.4G	prebuilts/clang
-15G	.repo
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
-patching file core/fs_mgr/liblp/include/liblp/builder.h
--- The twrp-14 system/ has been patched successfully
--- Patching the twrp-14 vendor/twrp ...
-patching file build/soong/Android.bp
-patching file config/BoardConfigSoong.mk
--- The twrp-14 vendor/twrp has been patched successfully
--- Cloning the fox_14.1 system/update_engine ...
-Cloning into '/mnt/fox_14.1/system/update_engine'...
--- fox_14.1 system/update_engine successfully cloned.
--- Cloning the fox_14.1 system/vold ...
-Cloning into '/mnt/fox_14.1/system/vold'...
--- fox_14.1 system/vold successfully cloned.
--- Cloning the fox_14.1 external/zstd ...
-Cloning into '/mnt/fox_14.1/external/zstd'...
--- fox_14.1 external/zstd successfully cloned.
--- Cloning se_omapi ...
-Cloning into 'external/se_omapi'...
--- se_omapi has been cloned successfully
--- Moving the TWRP recovery sources to /tmp
--- Pulling the OrangeFox recovery sources ...
-Cloning into 'recovery'...
--- The OrangeFox sources have been cloned successfully
--- Cleaning up the TWRP recovery sources from /tmp
--- Preparing for cloning the OrangeFox vendor tree ...
--- Pulling the OrangeFox vendor tree ...
-Cloning into 'recovery'...
--- The OrangeFox vendor tree has been cloned successfully
--- Stop time =Sat Dec 19 03:52:49 UTC 2026
--- Start time=Sat Dec 19 03:37:57 UTC 2026
--- Now, clone your device trees to the correct locations!
