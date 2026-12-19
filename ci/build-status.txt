@@ -1,14 +1,14 @@
-Sat Dec 19 22:39:30 UTC 2026
+Sat Dec 19 22:41:31 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1406        1765          25        4765        6189
-Swap:          11263        2874        8389
+Mem:            7937        1561        1482          25        4893        6034
+Swap:          11263        2871        8392
 --- kernel ---
 --- build log tail ---
-[ 38% 11751/30669] //system/core/libcutils:libcutils_sockets header-abi-dumper socket_local_server_unix.cpp (priority: 17)
-[ 38% 11752/30669] //system/core/libcutils:libcutils_sockets header-abi-dumper socket_network_client_unix.cpp (priority: 17)
-[ 38% 11753/30669] //system/core/libcutils:libcutils_sockets header-abi-dumper sockets_unix.cpp (priority: 17)
-[ 38% 11754/30669] //system/core/libcutils:libcutils_sockets clang++ sockets.cpp [linux_glibc] (priority: 17)
-[ 38% 11755/30669] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp [linux_glibc] (priority: 17)
+[ 39% 12194/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp (priority: 16)
+[ 39% 12195/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp (priority: 16)
+[ 39% 12196/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp (priority: 16)
+[ 39% 12197/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 link android.hardware.health@2.0.so (priority: 16)
+[ 39% 12198/30669] //system/sepolicy:system_ext_sepolicy.cil Building cil for system_ext_sepolicy.cil [common] (priority: 17)
