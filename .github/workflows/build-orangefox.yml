@@ -418,6 +418,31 @@ jobs:
           else
             echo '[kati] WARN: update-host-shared-libs-deps-for-suites call not found'
           fi
+          # 诊断：定位 "module X missing dependencies" 的真实定义/被禁用情况，推到 ci/diag.txt
+          WTD="$GITHUB_WORKSPACE/device_tree"
+          git -C "$WTD" config user.name ci
+          git -C "$WTD" config user.email ci@ci
+          {
+            echo "=== unsupportedappusage refs (bp/mk) ==="
+            grep -rn 'unsupportedappusage' --include=*.bp --include=*.mk . 2>/dev/null | head -40 || true
+            echo "=== UnsupportedAppUsage.java ==="
+            find . -name 'UnsupportedAppUsage.java' 2>/dev/null | head -10 || true
+            echo "=== 'enabled: false' occurrences in bp (first 60 lines) ==="
+            grep -rn -B6 'enabled: *false' --include=*.bp . 2>/dev/null | grep -E 'name: *"|enabled: *false' | head -60 || true
+            echo "=== icu4j / icu_aconfig_flags_lib refs ==="
+            grep -rn 'icu_aconfig_flags_lib\|"icu4j"\|:icu4j' --include=*.bp --include=*.mk . 2>/dev/null | head -30 || true
+            echo "=== files referencing framework-annotations-lib ==="
+            grep -rln 'framework-annotations-lib' --include=*.bp . 2>/dev/null | head -20 || true
+            echo "=== java_sdk_library named modules with sdk_version none in frameworks/base ==="
+            grep -rn -A4 'name: *"unsupportedappusage"' --include=*.bp --include=*.mk . 2>/dev/null | head -30 || true
+          } > "$WTD/ci/diag.txt" 2>/dev/null || true
+          git -C "$WTD" add ci/diag.txt 2>/dev/null || true
+          git -C "$WTD" commit -q -m "ci: diag unsupportedappusage" 2>/dev/null || true
+          for i in 1 2 3; do
+            git -C "$WTD" push -q origin HEAD:main 2>/dev/null && break
+            sleep 5
+          done
+          head -50 "$WTD/ci/diag.txt" || true
 
       - name: Build vendorbootimage
         timeout-minutes: 200
