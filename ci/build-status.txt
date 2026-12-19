@@ -1,14 +1,14 @@
-Sat Dec 19 18:48:11 UTC 2026
+Sat Dec 19 18:50:12 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  8.5G  89% /
+/dev/root        73G   65G  8.4G  89% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2233         991          20        4712        5368
-Swap:          15359        1981       13378
+Mem:            7937        2072        1154          20        4711        5529
+Swap:          15359        2288       13071
 --- kernel ---
 --- build log tail ---
-[ 48% 14774/30660] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u7.cpp [linux_glibc] (priority: 14)
-[ 48% 14775/30660] //external/icu/icu4c/source/common:libicuuc clang++ ucnv_u8.cpp [linux_glibc] (priority: 14)
-[ 48% 14776/30660] //external/icu/icu4c/source/common:libicuuc clang++ ucnvbocu.cpp [linux_glibc] (priority: 14)
-[ 48% 14777/30660] //external/icu/icu4c/source/common:libicuuc clang++ ucnvdisp.cpp [linux_glibc] (priority: 14)
-[ 48% 14778/30660] //external/icu/icu4c/source/common:libicuuc clang++ ucnvhz.cpp [linux_glibc] (priority: 14)
+[ 49% 15228/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_objectwriter.cc [arm] (priority: 14)
+[ 49% 15229/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_stream_parser.cc [arm] (priority: 14)
+[ 49% 15230/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/object_writer.cc [arm] (priority: 14)
+[ 49% 15231/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/proto_writer.cc [arm] (priority: 14)
+[ 49% 15232/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/protostream_objectsource.cc [arm] (priority: 14)
