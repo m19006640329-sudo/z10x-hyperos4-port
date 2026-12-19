@@ -1,14 +1,14 @@
-Sat Dec 19 20:06:55 UTC 2026
+Sat Dec 19 20:09:03 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   58G   16G  79% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        7190         158           7         588         443
-Swap:          11263       10976         287
+Mem:            7937        3625        3033          10        1278        3986
+Swap:          11263         260       11003
 --- kernel ---
 --- build log tail ---
-[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
-[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
-[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
+device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
+[ 96% 1162/1210] including /mnt/fox_14.1/out/soong/installs-fox_pd2445.mk ...
+[ 96% 1163/1210] including /mnt/fox_14.1/out/soong/Android-fox_pd2445.mk ...
+[ 96% 1164/1210] including art/Android.mk ...
+[ 96% 1165/1210] including bionic/Android.mk ...
