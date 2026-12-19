@@ -1,69 +1,48 @@
-Sat Dec 19 06:46:20 UTC 2026
+Sat Dec 19 06:58:36 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   63G  9.8G  87% /
+/dev/root        73G   30G   44G  41% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-1691900 66.4 git
-88560  1.3 provjobd1955592
-50408  0.1 Runner.Listener
+132796 1.0 Runner.Worker
+118928 0.9 provjobd3077364
+102952 0.4 Runner.Listener
+71056  0.0 dockerd
+48884  0.0 php-fpm8.1
 44052  0.0 multipathd
-37836  0.1 python3
-33360  0.5 Runner.Worker
-32312  0.0 python3
+43264  0.0 snapd
 --- du top ---
+31M	/mnt/fox_14.1/bootable
+65M	/mnt/fox_14.1/bionic
+70M	/mnt/fox_14.1/packages
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
-355M	/mnt/fox_14.1/packages
-693M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-20G	/mnt/fox_14.1/prebuilts
+570M	/mnt/fox_14.1/system
+1.3G	/mnt/fox_14.1/external
+1.7G	/mnt/fox_14.1/frameworks
 --- .repo size ---
-15G	/mnt/fox_14.1/.repo
+1.7G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-6.0G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
 --- tail sync.log ---
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   29G   44G  40% /
-1.6G	.repo
+./orangefox_sync.sh, v20261210_v2
+**************
+*** Syncing will take a *VERY* long time
+**************
+-- Starting the script ...
+-- The new build system will be located in "/mnt/fox_14.1"
+-- Initialising the twrp-14 minimal manifest repo ...
+
+repo has been initialized in /mnt/fox_14.1
+-- Done.
+-- Syncing the twrp-14 minimal manifest repo ...
+[phase_sync] project count: 497
 [phase_sync] syncing 162 projects
 Finalizing sync state...
 repo sync has finished successfully.
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   30G   43G  41% /
-1.8G	.repo
-[phase_sync] syncing 161 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   32G   42G  44% /
-2.3G	.repo
-[phase_sync] syncing 10 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   47G   26G  65% /
-6.8G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-[phase_sync] default clang: clang-r510928
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   54G   20G  74% /
-3.4G	prebuilts/clang
-9.7G	.repo
-[phase_sync] syncing 1 projects
+/dev/root        73G   29G   44G  40% /
+1.6G	.repo
+[phase_sync] syncing 162 projects
