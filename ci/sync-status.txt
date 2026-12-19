@@ -1,18 +1,18 @@
-Sat Dec 19 11:55:56 UTC 2026
+Sat Dec 19 11:57:31 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   24G  68% /
+/dev/root        73G   56G   17G  77% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-1616368 47.9 git
-97224  0.6 provjobd3975072
-55232  0.0 dockerd
-50304  0.1 Runner.Listener
+3145256 43.1 git
+94776  0.8 provjobd3975072
+49928  0.1 Runner.Listener
 44048  0.0 multipathd
-43648  0.0 php-fpm8.1
-42580  0.0 containerd
+38076  0.1 python3
+32532  0.0 python3
+32496  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,7 +21,7 @@ Swap:              2           0           2
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-17G	/mnt/fox_14.1/prebuilts
+23G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 9.7G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
@@ -34,12 +34,9 @@ Swap:              2           0           2
 2.5G	/mnt/fox_14.1/prebuilts/jdk
 2.6G	/mnt/fox_14.1/prebuilts/misc
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-5.8G	/mnt/fox_14.1/prebuilts/clang
+8.5G	/mnt/fox_14.1/prebuilts/clang
 --- log errors ---
 --- tail sync.log ---
-
-repo has been initialized in /mnt/fox_14.1
--- Done.
 -- Syncing the twrp-14 minimal manifest repo ...
 [phase_sync] project count: 497
 [phase_sync] syncing 162 projects
@@ -67,3 +64,6 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   41G   32G  57% /
 6.8G	.repo
 [phase_sync] syncing 1 projects
+Finalizing sync state...
+repo sync has finished successfully.
+[phase_sync] default clang: clang-r510928
