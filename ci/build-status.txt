@@ -1,14 +1,14 @@
-Sat Dec 19 20:43:25 UTC 2026
+Sat Dec 19 20:45:26 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3416        1392          22        3128        3921
-Swap:          11263         709       10554
+Mem:            7937        3484        1114          22        3339        3853
+Swap:          11263         708       10555
 --- kernel ---
 --- build log tail ---
-[ 39% 12080/30669] //external/libpng:libpng clang arm/arm_init.c [arm] (priority: 17)
-[ 39% 12081/30669] //external/libpng:libpng clang arm/filter_neon.S [arm] (priority: 17)
-[ 39% 12082/30669] //external/libpng:libpng clang arm/filter_neon_intrinsics.c [arm] (priority: 17)
-[ 39% 12083/30669] //external/libpng:libpng clang pngwutil.c [arm] (priority: 17)
-[ 39% 12084/30669] //external/libpng:libpng clang arm/palette_neon_intrinsics.c [arm] (priority: 17)
+[ 41% 12608/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_symbols.cpp (priority: 16)
+[ 41% 12609/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numparse_validators.cpp (priority: 16)
+[ 41% 12610/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_capi.cpp (priority: 16)
+[ 41% 12611/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_fluent.cpp (priority: 16)
+[ 41% 12612/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ numrange_impl.cpp (priority: 16)
