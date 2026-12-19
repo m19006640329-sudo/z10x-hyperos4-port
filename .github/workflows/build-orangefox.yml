@@ -408,6 +408,16 @@ jobs:
                   print('[nodoc] disabled %d droiddoc module(s) in %s' % (blocks, path))
           print('[nodoc] files changed: %d' % changed)
           EOD
+          # CTS/vts 相关工程被精简掉后 COMPATIBILITY_TESTCASES_OUT_* 为空，core/main.mk 会把
+          # host 共享库映射到 "/lib/libbase.so" 这类根路径，kati 直接报 writing to readonly directory。
+          # 只编 vendor_boot，不需要 compatibility 包，跳过这段展开。
+          MKM=build/make/core/main.mk
+          if grep -q '^\$(call update-host-shared-libs-deps-for-suites)$' "$MKM"; then
+            sed -i 's|^\$(call update-host-shared-libs-deps-for-suites)$|# [ci] skipped: vts/test suites trimmed from manifest|' "$MKM"
+            echo '[kati] disabled update-host-shared-libs-deps-for-suites'
+          else
+            echo '[kati] WARN: update-host-shared-libs-deps-for-suites call not found'
+          fi
 
       - name: Build vendorbootimage
         timeout-minutes: 200
