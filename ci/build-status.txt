@@ -1,14 +1,14 @@
-Sat Dec 19 22:05:09 UTC 2026
+Sat Dec 19 22:07:11 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   59G   14G  82% /
+/dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2564        1359          12        4013        5045
-Swap:          11263        1654        9609
+Mem:            7937        2502        1130          14        4304        5105
+Swap:          11263        1651        9612
 --- kernel ---
 --- build log tail ---
-[  8% 2600/30669] //system/tools/hidl:libhidl-gen clang++ CompoundType.cpp [linux_glibc] (priority: 46)
-[  8% 2601/30669] //system/tools/hidl:libhidl-gen clang++ HandleType.cpp [linux_glibc] (priority: 46)
-[  8% 2602/30669] //system/tools/hidl:libhidl-gen clang++ HidlTypeAssertion.cpp [linux_glibc] (priority: 46)
-[  8% 2603/30669] //system/tools/hidl:libhidl-gen clang++ Location.cpp [linux_glibc] (priority: 46)
-[  8% 2604/30669] //system/tools/hidl:libhidl-gen clang++ MemoryType.cpp [linux_glibc] (priority: 46)
+[  9% 2912/30669] //system/libbase:libbase strip libbase.so [arm] (priority: 39)
+[  9% 2913/30669] //frameworks/native/libs/binder:libbinder generate toc libbinder.so (priority: 39)
+[  9% 2914/30669] //prebuilts/rust:libstd rustc linux-x86/1.75.0/src/stdlibs/library/std/src/lib.rs [arm] (priority: 41)
+[  9% 2915/30669] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp (priority: 39)
+[  9% 2916/30669] //external/rust/crates/thiserror:libthiserror rustc src/lib.rs [arm] (priority: 40)
