@@ -1,14 +1,14 @@
-Sat Dec 19 16:36:13 UTC 2026
+Sat Dec 19 16:38:14 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   13G  83% /
+/dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3627        2871           9        1438        3985
-Swap:          15359         258       15101
+Mem:            7937         372        3555           8        4009        7209
+Swap:          15359         256       15103
 --- kernel ---
 --- build log tail ---
-[ 97% 1175/1210] including external/googletest/googletest/Android.mk ...
-[ 97% 1176/1210] including external/icu/icu4c/Android.mk ...
-[ 97% 1177/1210] including external/libusb/Android.mk ...
-[ 97% 1178/1210] including external/magisk-prebuilt/Android.mk ...
-[ 97% 1179/1210] including external/python3/Android.mk ...
+echo "module libc missing dependencies: gwp_asan_headers, gwp_asan, gwp_asan_crash_handler" && false
+module libc missing dependencies: gwp_asan_headers, gwp_asan, gwp_asan_crash_handler
+[  4% 1297/28873] //external/rust/crates/proc-macro2:libproc_macro2 rustc src/lib.rs [linux_glibc] (priority: 61)
+ninja: build stopped: subcommand failed.
+16:37:20 ninja failed with: exit status 1
