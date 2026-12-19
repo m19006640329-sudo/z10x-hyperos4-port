@@ -1,14 +1,14 @@
-Sat Dec 19 22:25:22 UTC 2026
+Sat Dec 19 22:27:23 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2442         608          17        4886        5162
+Mem:            7937        1349        2512          17        4076        6255
 Swap:          11263        2885        8378
 --- kernel ---
 --- build log tail ---
-[ 29% 8931/30669] //external/zlib:libz strip libz.so [arm] (priority: 22)
-[ 29% 8932/30669] //external/selinux/secilc:secilc clang secilc.c [linux_glibc] (priority: 22)
-[ 29% 8933/30669] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc (priority: 22)
-[ 29% 8934/30669] //prebuilts/rust:libcore.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/core/src/lib.rs (priority: 22)
-[ 29% 8935/30669] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc] (priority: 22)
+[ 29% 9101/30669] //system/core/fs_mgr/liblp:liblp clang++ super_layout_builder.cpp (priority: 21)
+[ 29% 9102/30669] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp (priority: 21)
+[ 29% 9103/30669] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp (priority: 21)
+[ 29% 9104/30669] //system/core/fs_mgr/liblp:liblp clang++ images.cpp (priority: 21)
+[ 29% 9105/30669] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp (priority: 21)
