@@ -1,14 +1,14 @@
-Sat Dec 19 20:29:17 UTC 2026
+Sat Dec 19 20:31:18 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4273        1255          16        2408        3332
+Mem:            7937        3891        1561          16        2484        3714
 Swap:          11263         241       11022
 --- kernel ---
 --- build log tail ---
-[ 26% 8259/30669] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp (priority: 23)
-[ 26% 8260/30669] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp (priority: 23)
-[ 26% 8261/30669] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp (priority: 23)
-[ 26% 8262/30669] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp (priority: 23)
-[ 26% 8263/30669] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp (priority: 23)
+[ 27% 8556/30669] //external/selinux/libsepol:libsepol clang src/ebitmap.c [linux_glibc] (priority: 23)
+[ 27% 8557/30669] //external/selinux/libsepol:libsepol clang src/handle.c [linux_glibc] (priority: 23)
+[ 27% 8558/30669] //external/selinux/libsepol:libsepol clang src/hashtab.c [linux_glibc] (priority: 23)
+[ 27% 8559/30669] //external/selinux/libsepol:libsepol clang src/hierarchy.c [linux_glibc] (priority: 23)
+[ 27% 8560/30669] //external/selinux/libsepol:libsepol clang src/iface_record.c [linux_glibc] (priority: 23)
