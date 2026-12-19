@@ -1,14 +1,14 @@
-Sat Dec 19 15:06:23 UTC 2026
+Sat Dec 19 15:47:30 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   13G  84% /
+/dev/root        73G   58G   16G  80% /
                total        used        free      shared  buff/cache   available
-Mem:            7937         414        4211          13        3311        7193
-Swap:          15359         232       15127
+Mem:            7937        6025         142          33        1769        1562
+Swap:          15359         180       15179
 --- kernel ---
 --- build log tail ---
-[ 99% 1212/1213] including distdir.mk ...
-[100% 1213/1213] writing packaging rules ...
-Starting ninja...
-FAILED: ninja: 'prebuilts/clang-tools/linux-x86/bin/header-abi-dumper', needed by '/mnt/fox_14.1/out/soong/.intermediates/system/core/libcutils/libcutils/android_vendor_arm64_armv8-a_static_lto-none/obj/system/core/libcutils/config_utils.sdump', missing and no known rule to make it
-15:04:24 ninja failed with: exit status 1
+[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
+[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
