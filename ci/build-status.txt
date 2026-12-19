@@ -1,14 +1,14 @@
-Sat Dec 19 22:29:24 UTC 2026
+Sat Dec 19 22:31:25 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   13G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1285        2416          20        4234        6315
-Swap:          11263        2881        8382
+Mem:            7937        1882        1762          23        4291        5716
+Swap:          11263        2879        8384
 --- kernel ---
 --- build log tail ---
-[ 31% 9643/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsCamera => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsCamera_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9644/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsCameraStream => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsCameraStream_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9645/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsDisplay => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsDisplay_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9646/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsEnumerator => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsEnumerator_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9647/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsUltrasonicsArray => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsUltrasonicsArray_inheritance_hierarchy.json' (priority: 19)
+[ 33% 10301/30669] //external/fec:libfec_rs clang encode_rs_char.c (priority: 19)
+[ 33% 10302/30669] //external/fec:libfec_rs clang decode_rs_char.c (priority: 19)
+[ 33% 10303/30669] //external/fec:libfec_rs clang init_rs_char.c (priority: 19)
+[ 33% 10304/30669] //system/server_configurable_flags/libflags:libflags_rust_cpp_bridge static link libflags_rust_cpp_bridge.a (priority: 19)
+[ 33% 10305/30669] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp (priority: 19)
