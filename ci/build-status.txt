@@ -1,14 +1,14 @@
-Sat Dec 19 18:07:46 UTC 2026
+Sat Dec 19 18:09:47 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   62G   11G  86% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4306         899          12        2731        3303
-Swap:          15359         260       15099
+Mem:            7937        4304         449          12        3182        3304
+Swap:          15359         259       15100
 --- kernel ---
 --- build log tail ---
-[  8% 2657/30660] //system/tools/hidl/hashing:libhidl-gen-hash static link libhidl-gen-hash.a [linux_glibc] (priority: 45)
-[  8% 2658/30660] //system/tools/hidl/host_utils:libhidl-gen-host-utils static link libhidl-gen-host-utils.a [linux_glibc] (priority: 45)
-[  8% 2659/30660] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [linux_glibc] (priority: 45)
-[  8% 2660/30660] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [linux_glibc] (priority: 45)
-[  8% 2661/30660] //system/core/libutils:libutils clang++ FileMap.cpp (priority: 45)
+[ 10% 3122/30660] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 38)
+[ 10% 3123/30660] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 38)
+[ 10% 3124/30660] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 38)
+[ 10% 3125/30660] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 38)
+[ 10% 3126/30660] //bionic/libm:libm generate stubs libm.map.txt (priority: 38)
