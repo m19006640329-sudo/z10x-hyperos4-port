@@ -1,14 +1,14 @@
-Sat Dec 19 20:17:09 UTC 2026
+Sat Dec 19 20:19:10 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   59G   14G  82% /
+/dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4041        1380          13        2515        3567
-Swap:          11263         251       11012
+Mem:            7937        3837        1177          15        2922        3769
+Swap:          11263         247       11016
 --- kernel ---
 --- build log tail ---
-[  8% 2603/30669] //system/tools/hidl:libhidl-gen clang++ Location.cpp [linux_glibc] (priority: 46)
-[  8% 2604/30669] //system/tools/hidl:libhidl-gen clang++ MemoryType.cpp [linux_glibc] (priority: 46)
-[  8% 2605/30669] //system/tools/hidl:libhidl-gen clang++ Method.cpp [linux_glibc] (priority: 46)
-[  8% 2606/30669] //system/tools/hidl:libhidl-gen clang++ NamedType.cpp [linux_glibc] (priority: 46)
-[  8% 2607/30669] //system/tools/hidl:libhidl-gen clang++ PointerType.cpp [linux_glibc] (priority: 46)
+[ 10% 3109/30669] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a [arm] (priority: 38)
+[ 10% 3110/30669] //bionic/libdl:libdl generate stubs libdl.map.txt (priority: 38)
+[ 10% 3111/30669] //bionic/libdl:libdl_android generate toc libdl_android.so [arm] (priority: 38)
+[ 10% 3112/30669] //system/libhidl:libhidlbase link libhidlbase.so (priority: 38)
+[ 10% 3113/30669] //system/logging/liblog:liblog clang++ log_event_list.cpp (priority: 38)
