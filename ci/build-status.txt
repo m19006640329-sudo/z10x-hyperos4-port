@@ -1,14 +1,14 @@
-Sat Dec 19 22:31:25 UTC 2026
+Sat Dec 19 22:33:26 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   13G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1882        1762          23        4291        5716
+Mem:            7937        1402        2102          23        4431        6196
 Swap:          11263        2879        8384
 --- kernel ---
 --- build log tail ---
-[ 33% 10301/30669] //external/fec:libfec_rs clang encode_rs_char.c (priority: 19)
-[ 33% 10302/30669] //external/fec:libfec_rs clang decode_rs_char.c (priority: 19)
-[ 33% 10303/30669] //external/fec:libfec_rs clang init_rs_char.c (priority: 19)
-[ 33% 10304/30669] //system/server_configurable_flags/libflags:libflags_rust_cpp_bridge static link libflags_rust_cpp_bridge.a (priority: 19)
-[ 33% 10305/30669] //system/core/fs_mgr/libfs_avb:libfs_avb clang++ avb_ops.cpp (priority: 19)
+[ 35% 10875/30669] //system/libbase:libbase strip libbase.so (priority: 18)
+[ 35% 10876/30669] //frameworks/native/libs/binder:libbinder raw aidl.sbox.textproto (priority: 18)
+[ 35% 10877/30669] //frameworks/native/libs/binder/ndk:libbinder_ndk strip libbinder_ndk.so (priority: 18)
+[ 35% 10878/30669] Joining JSON objects into array /mnt/fox_14.1/out/soong/.intermediates/hidl_inheritance_hierarchy.json (priority: 18)
+[ 35% 10879/30669] //system/core/libprocessgroup/cgrouprc:libcgrouprc clang++ cgroup_controller.cpp (priority: 18)
