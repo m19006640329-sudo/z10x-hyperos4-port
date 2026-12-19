@@ -1,14 +1,14 @@
-Sat Dec 19 18:05:44 UTC 2026
+Sat Dec 19 18:07:46 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   62G   12G  85% /
+/dev/root        73G   62G   11G  86% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3934        1222          12        2779        3675
-Swap:          15359         262       15097
+Mem:            7937        4306         899          12        2731        3303
+Swap:          15359         260       15099
 --- kernel ---
 --- build log tail ---
-[  5% 1733/30660] //bionic/libm:libm clang stub.c [arm] (priority: 49)
-[  5% 1734/30660] //external/rust/crates/once_cell:libonce_cell rustc src/lib.rs (priority: 49)
-[  5% 1735/30660] //external/rust/crates/protobuf:libprotobuf cp out (priority: 49)
-[  5% 1736/30660] //external/rust/crates/protobuf-support:libprotobuf_support rustc src/lib.rs (priority: 49)
-[  5% 1737/30660] //system/tools/aidl:aidl-cpp clang++ main.cpp [linux_glibc] (priority: 48)
+[  8% 2657/30660] //system/tools/hidl/hashing:libhidl-gen-hash static link libhidl-gen-hash.a [linux_glibc] (priority: 45)
+[  8% 2658/30660] //system/tools/hidl/host_utils:libhidl-gen-host-utils static link libhidl-gen-host-utils.a [linux_glibc] (priority: 45)
+[  8% 2659/30660] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [linux_glibc] (priority: 45)
+[  8% 2660/30660] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [linux_glibc] (priority: 45)
+[  8% 2661/30660] //system/core/libutils:libutils clang++ FileMap.cpp (priority: 45)
