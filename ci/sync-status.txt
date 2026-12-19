@@ -1,29 +1,29 @@
-Sat Dec 19 13:22:01 UTC 2026
+Sat Dec 19 13:23:37 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   50G   24G  68% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           3           0           3           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-2555652 67.7 git
-88464  1.4 provjobd1526863
-50936  0.1 Runner.Listener
+87148  1.7 provjobd1526863
 44184  0.0 multipathd
-37728  0.1 python3
-35440  0.4 Runner.Worker
-32360  0.0 python3
+39540  0.1 Runner.Listener
+38168 12.2 python3
+33504  1.3 python3
+33340  1.0 python3
+33324  0.3 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-22G	/mnt/fox_14.1/prebuilts
+21G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-5.1G	/mnt/fox_14.1/.repo
+6.0G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -34,36 +34,66 @@ Swap:              2           0           2
 2.6G	/mnt/fox_14.1/prebuilts/misc
 3.4G	/mnt/fox_14.1/prebuilts/clang
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-7.0G	/mnt/fox_14.1/prebuilts/rust
+6.4G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+651:error: The following untracked working tree files would be overwritten by checkout:
+733:	error_prints.c
+734:	error_prints.h
+820:	linux/aarch64/get_error.c
+829:	linux/aarch64/set_error.c
+841:	linux/alpha/get_error.c
+848:	linux/alpha/set_error.c
+856:	linux/arc/get_error.c
+862:	linux/arc/set_error.c
+874:	linux/arm/get_error.c
+882:error: external/strace/: platform/external/strace checkout 49eb4d6a8baaa85e046f0a9fe9751da7dcce0275
+883:error: The following untracked working tree files would be overwritten by checkout:
+967:error: packages/modules/Bluetooth/: platform/packages/modules/Bluetooth checkout de2248e503812528d440d0717e76b84148a92e56
+968:error: The following untracked working tree files would be overwritten by checkout:
+1084:error: packages/modules/Wifi/: platform/packages/modules/Wifi checkout 436d6b9e88f7b6587c6c3712f8945edb93c9176d
+1085:error: The following untracked working tree files would be overwritten by checkout:
+1169:	doc/devhelp/libxml2-xmlerror.html
+1246:error: external/libxml2/: android_external_libxml2 checkout ee09a0753c6c327d93f61bf70bc5e378d003d6e5
+1247:error: The following untracked working tree files would be overwritten by checkout:
+1395:error: bootable/recovery/: android_bootable_recovery checkout edf59d8b504a4b3db197286aeac1c73727708175
+1396:error: The following untracked working tree files would be overwritten by checkout:
+1522:error: external/zstd/: platform/external/zstd checkout 2d21c182728d37742263296f96673f5cdde69898
+1523:error: The following untracked working tree files would be overwritten by checkout:
+1612:error: external/golang-protobuf/: platform/external/golang-protobuf checkout 1c12ee1efe575feb122dbf939ff15148a3b3e8f2
+1613:error: The following untracked working tree files would be overwritten by checkout:
+1750:error: external/compiler-rt/: platform/external/compiler-rt checkout 27d3250ad1ac7cf8f34a77d3ef5bc46b56153869
+1751:error: The following untracked working tree files would be overwritten by checkout:
+1951:error: external/selinux/: platform/external/selinux checkout c13ae2c6572b0e295630f44d6727aa3a567b392d
+1952:error: The following untracked working tree files would be overwritten by checkout:
+2022:error: external/double-conversion/: platform/external/double-conversion checkout 372c8a80d3f1247c8dc10eb59f65dd681a5d7e89
 --- tail sync.log ---
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   25G   49G  34% /
-2.0G	.repo
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   47G  36% /
-2.3G	.repo
-[phase_sync] syncing 10 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   41G   32G  57% /
-6.8G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-[phase_sync] default clang: clang-r510928
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   48G   26G  66% /
-3.4G	prebuilts/clang
-9.7G	.repo
-[phase_sync] dropping .repo object stores before rust phase
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   38G   35G  52% /
-[phase_sync] syncing 1 projects
+	msvc/run_tests/run_tests.vcxproj
+	msvc/run_tests/run_tests.vcxproj.filters
+	msvc/testrunner.cmd
+	test/CMakeLists.txt
+	test/cctest/CMakeLists.txt
+	test/cctest/SConscript
+	test/cctest/cctest.cc
+	test/cctest/cctest.h
+	test/cctest/checks.h
+	test/cctest/gay-fixed.cc
+	test/cctest/gay-fixed.h
+	test/cctest/gay-precision.cc
+	test/cctest/gay-precision.h
+	test/cctest/gay-shortest-single.cc
+	test/cctest/gay-shortest-single.h
+	test/cctest/gay-shortest.cc
+	test/cctest/gay-shortest.h
+	test/cctest/test-bignum-dtoa.cc
+	test/cctest/test-bignum.cc
+	test/cctest/test-conversions.cc
+	test/cctest/test-diy-fp.cc
+	test/cctest/test-dtoa.cc
+	test/cctest/test-fast-dtoa.cc
+	test/cctest/test-fixed-dtoa.cc
+	test/cctest/test-ieee.cc
+	test/cctest/test-strtod.cc
+Please move or remove them before you switch branches.
+Aborting
+external/double-conversion/: leaving master; does not track upstream
+error: external/double-conversion/: platform/external/double-conversion checkout 372c8a80d3f1247c8dc10eb59f65dd681a5d7e89
