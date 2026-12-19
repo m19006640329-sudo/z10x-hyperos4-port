@@ -1,14 +1,14 @@
-Sat Dec 19 18:38:05 UTC 2026
+Sat Dec 19 18:40:06 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   64G  9.0G  88% /
+/dev/root        73G   64G  8.9G  88% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2238        1648          20        4051        5363
+Mem:            7937        2233        1438          20        4265        5368
 Swap:          15359        1983       13376
 --- kernel ---
 --- build log tail ---
-[ 40% 12334/30660] //external/libcxxabi:libc++abi clang++ src/cxa_vector.cpp (priority: 16)
-[ 40% 12335/30660] //external/libcxxabi:libc++abi clang++ src/fallback_malloc.cpp (priority: 16)
-[ 40% 12336/30660] //external/libcxxabi:libc++abi clang++ src/private_typeinfo.cpp (priority: 16)
-[ 40% 12337/30660] //external/libcxxabi:libc++abi clang++ src/stdlib_exception.cpp (priority: 16)
-[ 40% 12338/30660] //external/libcxxabi:libc++abi clang++ src/stdlib_new_delete.cpp (priority: 16)
+[ 41% 12815/30660] //system/core/libsparse:libsparse link libsparse.so (priority: 16)
+[ 41% 12816/30660] //system/core/fs_mgr/libsnapshot/snapuserd:libsnapuserd_client clang++ snapuserd_client.cpp (priority: 16)
+[ 41% 12817/30660] //external/sqlite/dist:libsqlite strip libsqlite.so [arm] (priority: 16)
+[ 41% 12818/30660] //external/sqlite/android:libsqlite3_android static link libsqlite3_android.a (priority: 16)
+[ 41% 12819/30660] //external/boringssl:libssl clang++ src/ssl/bio_ssl.cc (priority: 16)
