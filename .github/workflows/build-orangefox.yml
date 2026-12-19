@@ -66,8 +66,8 @@ jobs:
 
       - name: Setup swap (2G)
         run: |
-          # 7G 内存编 AOSP 容易 OOM，加 4G swap 兜底
-          sudo fallocate -l 4G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=4096
+          # 7.9G 内存编 AOSP 14 非常吃紧（soong 分析 + 并发编译），加 6G swap 兜底
+          sudo fallocate -l 6G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=6144
           sudo chmod 600 /swapfile_build
           sudo mkswap /swapfile_build
           sudo swapon /swapfile_build
@@ -294,7 +294,7 @@ jobs:
             "$WORKDIR/device/vivo/pd2445/patches/0001-minuitwrp-skip-unavailable-aidl-haptics.patch" || true
 
       - name: Build vendorbootimage
-        timeout-minutes: 120
+        timeout-minutes: 200
         env:
           PERM: ${{ inputs.selinux_permissive }}
         run: |
@@ -322,7 +322,7 @@ jobs:
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
           git -C "$WT" config user.email ci@ci
-          mka adbd vendorbootimage -j4 > "$HOME/build.log" 2>&1 &
+          mka adbd vendorbootimage -j2 > "$HOME/build.log" 2>&1 &
           BPID=$!
           while kill -0 "$BPID" 2>/dev/null; do
             sleep 120
