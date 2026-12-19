@@ -1,14 +1,14 @@
-Sat Dec 19 20:39:23 UTC 2026
+Sat Dec 19 20:41:24 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   13G  84% /
+/dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3494        1652          18        2790        3847
+Mem:            7937        3475        1499          18        2962        3866
 Swap:          11263         715       10548
 --- kernel ---
 --- build log tail ---
-[ 36% 11084/30669] //external/libchrome:libchrome clang++ ui/gfx/range/range.cc (priority: 18)
-[ 36% 11085/30669] //external/libchrome:libchrome clang++ ui/gfx/range/range_f.cc (priority: 18)
-[ 36% 11086/30669] //external/libchrome:libchrome clang++ base/files/file_util_linux.cc (priority: 18)
-[ 36% 11087/30669] //external/libchrome:libchrome clang++ base/files/file_path_watcher_linux.cc (priority: 18)
-[ 36% 11088/30669] //external/libchrome:libchrome clang++ base/memory/shared_memory_posix.cc (priority: 18)
+[ 37% 11404/30669] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/int128.cc (priority: 18)
+[ 37% 11405/30669] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/status.cc (priority: 18)
+[ 37% 11406/30669] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/statusor.cc (priority: 18)
+[ 37% 11407/30669] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringpiece.cc (priority: 18)
+[ 37% 11408/30669] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringprintf.cc (priority: 18)
