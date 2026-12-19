@@ -1,14 +1,14 @@
-Sat Dec 19 18:19:53 UTC 2026
+Sat Dec 19 18:21:54 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   63G   10G  87% /
+/dev/root        73G   63G  9.9G  87% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3896        1260          12        2780        3451
-Swap:          15359         255       15104
+Mem:            7937        3885        1323          15        2727        3721
+Swap:          15359         251       15108
 --- kernel ---
 --- build log tail ---
-[ 25% 7728/30660] Verify hardware/interfaces/boot/aidl/aidl_api/android.hardware.boot/1 files have not been modified (priority: 24)
-[ 25% 7729/30660] AIDL CHECK API: hardware/interfaces/boot/aidl/aidl_api/android.hardware.boot/current against hardware/interfaces/boot/aidl/aidl_api/android.hardware.boot/1 (priority: 24)
-[ 25% 7730/30660]  (priority: 24)
-[ 25% 7731/30660] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 generate toc android.hardware.boot@1.0.so (priority: 24)
-[ 25% 7732/30660] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/types.cpp [arm] (priority: 24)
+[ 27% 8373/30660] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline.c (priority: 23)
+[ 27% 8374/30660] //external/e2fsprogs/lib/ext2fs:libext2fs clang initialize.c (priority: 23)
+[ 27% 8375/30660] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline_data.c (priority: 23)
+[ 27% 8376/30660] //external/e2fsprogs/lib/ext2fs:libext2fs clang io_manager.c (priority: 23)
+[ 27% 8377/30660] //external/e2fsprogs/lib/ext2fs:libext2fs clang inode.c (priority: 23)
