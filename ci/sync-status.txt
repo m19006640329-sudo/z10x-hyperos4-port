@@ -1,99 +1,42 @@
-Sat Dec 19 03:19:12 UTC 2026
+Sat Dec 19 03:39:27 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   36G   37G  50% /
+/dev/root        73G   27G   47G  36% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-144612 0.9 Runner.Worker
-130312 19.6 git
-117240 0.6 provjobd1861568
-105708 0.3 Runner.Listener
-71912  0.0 dockerd
-49032  0.0 php-fpm8.1
-44016  0.0 multipathd
+135516 1.2 Runner.Worker
+115892 0.8 provjobd1372425
+104852 0.5 Runner.Listener
+71196  0.0 dockerd
+48716  0.0 php-fpm8.1
+44184  0.0 multipathd
+44068  0.1 snapd
 --- du top ---
+4.0K	/mnt/fox_14.1/Makefile
+204K	/mnt/fox_14.1/device
+26M	/mnt/fox_14.1/dalvik
+33M	/mnt/fox_14.1/bootable
+39M	/mnt/fox_14.1/build
 65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
-355M	/mnt/fox_14.1/packages
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-24G	/mnt/fox_14.1/prebuilts
+1.7G	/mnt/fox_14.1/external
 --- .repo size ---
-15G	/mnt/fox_14.1/.repo
+604M	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-11G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
-16:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libhashbrown-0f491ea466da20e2.rlib
-17:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/liblibc-f89c9f117828535e.rlib
-18:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libmemchr-f02d01381c36c7d5.rlib
-19:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libminiz_oxide-283c95923f9c1f0b.rlib
-20:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libobject-9c3bab547880d3c7.rlib
-21:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libpanic_abort-e36fe7064135eba3.rlib
-22:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libpanic_unwind-8d95433b53694195.rlib
-23:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libproc_macro-c72b6c19c67a22f8.rlib
-24:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libprofiler_builtins-8e74a37625a2f14b.rlib
-25:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_demangle-b3fcd36b152ace62.rlib
-26:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_std_workspace_alloc-a99a469357da6943.rlib
-27:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_std_workspace_core-bfbcf0b69c39e1fe.rlib
-28:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_std_workspace_std-2003195cb40517fc.rlib
-29:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libstd-12b07cb2ba3672c4.dll.a
-30:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libstd-12b07cb2ba3672c4.rlib
-31:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libstd_detect-809ccf58ba46c917.rlib
-32:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libsysroot-4b153f98c03a2563.rlib
-33:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libtest-bc50faf2bc366072.dll.a
-34:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libtest-bc50faf2bc366072.rlib
-35:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libunicode_width-39cfb4292000de72.rlib
-36:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libunwind-a82aef2c922e4b55.rlib
-37:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/rsbegin.o
-38:error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/rsend.o
-39:fatal: cannot create directory at 'windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/self-contained': No space left on device
-40:error: Unable to fully sync the tree
-41:error: Checking out local projects failed.
-44:Try re-running with "-j1 --fail-fast" to exit at the first error.
-46:Repo command failed due to the following `SyncError` errors:
-47:Cannot initialize work tree for platform/prebuilts/rust
-48:-- Failed to Sync the minimal manifest repo. Quitting.
 --- tail sync.log ---
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libminiz_oxide-283c95923f9c1f0b.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libobject-9c3bab547880d3c7.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libpanic_abort-e36fe7064135eba3.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libpanic_unwind-8d95433b53694195.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libproc_macro-c72b6c19c67a22f8.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libprofiler_builtins-8e74a37625a2f14b.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_demangle-b3fcd36b152ace62.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_std_workspace_alloc-a99a469357da6943.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_std_workspace_core-bfbcf0b69c39e1fe.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/librustc_std_workspace_std-2003195cb40517fc.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libstd-12b07cb2ba3672c4.dll.a
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libstd-12b07cb2ba3672c4.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libstd_detect-809ccf58ba46c917.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libsysroot-4b153f98c03a2563.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libtest-bc50faf2bc366072.dll.a
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libtest-bc50faf2bc366072.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libunicode_width-39cfb4292000de72.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/libunwind-a82aef2c922e4b55.rlib
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/rsbegin.o
-error: unable to write file windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/rsend.o
-fatal: cannot create directory at 'windows-x86/1.73.0/lib/rustlib/x86_64-pc-windows-gnu/lib/self-contained': No space left on device
-error: Unable to fully sync the tree
-error: Checking out local projects failed.
-Failing repos (checkout):
-prebuilts/rust
-Try re-running with "-j1 --fail-fast" to exit at the first error.
-================================================================================
-Repo command failed due to the following `SyncError` errors:
-Cannot initialize work tree for platform/prebuilts/rust
--- Failed to Sync the minimal manifest repo. Quitting.
+./orangefox_sync.sh, v20261210_v2
+**************
+*** Syncing will take a *VERY* long time
+**************
+-- Starting the script ...
+-- The new build system will be located in "/mnt/fox_14.1"
+-- Initialising the twrp-14 minimal manifest repo ...
+
+repo has been initialized in /mnt/fox_14.1
+-- Done.
+-- Syncing the twrp-14 minimal manifest repo ...
+[phase_sync] project count: 0
+[phase_sync] WARN: empty project list, falling back to full sync
