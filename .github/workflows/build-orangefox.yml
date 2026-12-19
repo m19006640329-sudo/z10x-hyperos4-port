@@ -115,6 +115,27 @@ jobs:
           cd "$HOME/orangefox_sync"
           # 73G 磁盘装不下“整棵树 + .repo”：分阶段同步，每阶段后删 git 数据（构建不需要 .repo）
           cat > "$HOME/phase_sync.sh" <<'EOPS'
+          # clang / rust 预编译只保留 soong 默认版本（默认版本号来自 build/soong）
+          __trim_versions() {
+            __G=build/soong/cc/config/global.go
+            __D=prebuilts/clang/host/linux-x86
+            if [ -f "$__G" ] && [ -d "$__D" ]; then
+              __DEF=$(grep -E 'DefaultVersion' "$__G" 2>/dev/null | grep -oE 'clang-r[0-9]+[a-z]?' | head -1)
+              echo "[phase_sync] default clang: ${__DEF:-unknown}"
+              if [ -n "$__DEF" ] && [ -d "$__D/$__DEF" ]; then
+                ls -d "$__D"/clang-r* 2>/dev/null | grep -vx "$__D/$__DEF" | xargs -r rm -rf
+              fi
+            fi
+            __RG=build/soong/rust/config/global.go
+            __R=prebuilts/rust/linux-x86
+            if [ -f "$__RG" ] && [ -d "$__R" ]; then
+              __RV=$(grep -E 'DefaultVersion' "$__RG" 2>/dev/null | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1)
+              echo "[phase_sync] default rust: ${__RV:-unknown}"
+              if [ -n "$__RV" ] && [ -d "$__R/$__RV" ]; then
+                ls -d "$__R"/*/ 2>/dev/null | grep -vx "$__R/$__RV/" | xargs -r rm -rf
+              fi
+            fi
+          }
           phase_sync() {
             __mf="$HOME/merged-manifest.xml"
             rm -f "$__mf"
@@ -151,15 +172,15 @@ jobs:
             __n1=$(echo "$__n" | sed -n '1~3p' || true)
             __n2=$(echo "$__n" | sed -n '2~3p' || true)
             __n3=$(echo "$__n" | sed -n '3~3p' || true)
-            for __g in "$__r" "$__c" "$__p" "$__n1" "$__n2" "$__n3"; do
+            for __g in "$__n1" "$__n2" "$__n3" "$__p" "$__c" "$__r"; do
               [ -z "$__g" ] && continue
               echo "[phase_sync] syncing $(echo $__g | wc -w) projects"
               repo sync "$@" $(echo "$__g") || return 1
               rm -rf prebuilts/rust/windows-x86 prebuilts/rust/darwin-x86 prebuilts/rust/linux-musl 2>/dev/null
               rm -rf prebuilts/clang/host/darwin-x86 prebuilts/clang/host/windows-x86 2>/dev/null
+              __trim_versions
               df -h . || true
-              du -xsh prebuilts/rust prebuilts/clang 2>/dev/null || true
-              du -xsh .repo 2>/dev/null || true
+              du -xsh prebuilts/rust prebuilts/clang .repo 2>/dev/null || true
             done
             return 0
           }
@@ -272,7 +293,7 @@ jobs:
               git -C "$WT" commit -q -m "ci: sync status $(date -u +%H:%M:%S)" 2>/dev/null || true
               git -C "$WT" push -q origin HEAD:main 2>/dev/null || true
               AVAIL=$(df -BM --output=avail "$WORKDIR" 2>/dev/null | tail -1 | tr -dc '0-9')
-              if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 1200 ]; then
+              if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 4000 ]; then
                 echo "disk nearly full (${AVAIL}MB), aborting sync to keep runner alive"
                 ABORT=1
                 pkill -f 'orangefox_sync.sh' 2>/dev/null || true
@@ -388,6 +409,10 @@ jobs:
               break
             fi
             echo "===== mka failed (rc=$MKA_RC) on attempt $ATTEMPT ====="
+            grep -nE '(^| )error:|FAILED:|fatal error|error\.' "$HOME/build.log" | head -30 || true
+            echo '--- bootstrap context ---'
+            grep -n -B25 'soong bootstrap failed' "$HOME/build.log" | head -60 || true
+            echo '--- tail 40 ---'
             tail -40 "$HOME/build.log"
             cp "$HOME/build.log" "$HOME/build-attempt${ATTEMPT}.log" 2>/dev/null || true
             MOD=$(grep -ohE 'panic in GenerateBuildActions for module "[^"]+"' "$HOME/build.log" | sed 's/.*module "//; s/"$//' | head -1 || true)
