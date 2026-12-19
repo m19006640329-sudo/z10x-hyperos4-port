@@ -1,14 +1,14 @@
-Sat Dec 19 20:19:10 UTC 2026
+Sat Dec 19 20:21:12 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3837        1177          15        2922        3769
-Swap:          11263         247       11016
+Mem:            7937        3879        1450          15        2607        3726
+Swap:          11263         246       11017
 --- kernel ---
 --- build log tail ---
-[ 10% 3109/30669] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a [arm] (priority: 38)
-[ 10% 3110/30669] //bionic/libdl:libdl generate stubs libdl.map.txt (priority: 38)
-[ 10% 3111/30669] //bionic/libdl:libdl_android generate toc libdl_android.so [arm] (priority: 38)
-[ 10% 3112/30669] //system/libhidl:libhidlbase link libhidlbase.so (priority: 38)
-[ 10% 3113/30669] //system/logging/liblog:liblog clang++ log_event_list.cpp (priority: 38)
+[ 11% 3545/30669] //system/keymaster:libkeymaster_portable clang++ km_openssl/wrapped_key.cpp (priority: 36)
+[ 11% 3546/30669] //system/core/libutils/binder:libutils_binder clang++ SharedBuffer.cpp [arm] (priority: 36)
+[ 11% 3547/30669] //system/core/libutils/binder:libutils_binder clang++ RefBase.cpp [arm] (priority: 36)
+[ 11% 3548/30669] //system/core/libutils/binder:libutils_binder clang++ String16.cpp [arm] (priority: 36)
+[ 11% 3549/30669] //system/core/libutils/binder:libutils_binder clang++ StrongPointer.cpp [arm] (priority: 36)
