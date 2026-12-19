@@ -1,14 +1,14 @@
-Sat Dec 19 22:27:23 UTC 2026
+Sat Dec 19 22:29:24 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   13G  83% /
+/dev/root        73G   61G   13G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1349        2512          17        4076        6255
-Swap:          11263        2885        8378
+Mem:            7937        1285        2416          20        4234        6315
+Swap:          11263        2881        8382
 --- kernel ---
 --- build log tail ---
-[ 29% 9101/30669] //system/core/fs_mgr/liblp:liblp clang++ super_layout_builder.cpp (priority: 21)
-[ 29% 9102/30669] //system/core/fs_mgr/liblp:liblp clang++ builder.cpp (priority: 21)
-[ 29% 9103/30669] //system/core/fs_mgr/liblp:liblp clang++ partition_opener.cpp (priority: 21)
-[ 29% 9104/30669] //system/core/fs_mgr/liblp:liblp clang++ images.cpp (priority: 21)
-[ 29% 9105/30669] //system/core/fs_mgr/liblp:liblp clang++ property_fetcher.cpp (priority: 21)
+[ 31% 9643/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsCamera => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsCamera_inheritance_hierarchy.json' (priority: 19)
+[ 31% 9644/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsCameraStream => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsCameraStream_inheritance_hierarchy.json' (priority: 19)
+[ 31% 9645/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsDisplay => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsDisplay_inheritance_hierarchy.json' (priority: 19)
+[ 31% 9646/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsEnumerator => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsEnumerator_inheritance_hierarchy.json' (priority: 19)
+[ 31% 9647/30669] HIDL inheritance hierarchy: android.hardware.automotive.evs@1.1::IEvsUltrasonicsArray => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/evs/1.1/android.hardware.automotive.evs@1.1-inheritance-hierarchy/gen/IEvsUltrasonicsArray_inheritance_hierarchy.json' (priority: 19)
