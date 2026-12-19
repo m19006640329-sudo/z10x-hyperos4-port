@@ -1,14 +1,14 @@
-Sat Dec 19 22:11:13 UTC 2026
+Sat Dec 19 22:13:14 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2142        1198          17        4596        5462
-Swap:          11263        2146        9116
+Mem:            7937        2453         759          17        4724        5151
+Swap:          11263        2145        9118
 --- kernel ---
 --- build log tail ---
-[ 11% 3655/30669] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 generate toc android.hardware.keymaster@3.0.so (priority: 33)
-[ 11% 3656/30669] //bionic/libc:syscalls-arm64 generate syscalls-arm64.S (priority: 34)
-[ 11% 3657/30669] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/types.cpp (priority: 33)
-[ 11% 3658/30669] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Algorithm.cpp (priority: 33)
-[ 11% 3659/30669] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp (priority: 33)
+[ 14% 4563/30669] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc] (priority: 30)
+[ 14% 4564/30669] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp (priority: 30)
+[ 14% 4565/30669] //external/rust/crates/bitflags:libbitflags rustc src/lib.rs [linux_glibc] (priority: 30)
+[ 14% 4566/30669] //bionic/libc:libc strip libc.so (priority: 30)
+[ 14% 4567/30669] //external/rust/crates/cexpr:libcexpr rustc src/lib.rs [linux_glibc] (priority: 30)
