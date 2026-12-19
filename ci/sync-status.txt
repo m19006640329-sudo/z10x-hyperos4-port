@@ -1,17 +1,17 @@
-Sat Dec 19 17:10:33 UTC 2026
+Sat Dec 19 17:12:06 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   43G   30G  59% /
+/dev/root        73G   50G   24G  68% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           7           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-95596  0.8 provjobd2023166
-53768  0.1 Runner.Listener
+2265276 44.9 git
+95788  0.9 provjobd2023166
+55268  0.1 Runner.Listener
 44016  0.0 multipathd
-38140  0.1 python3
-37964  0.4 Runner.Worker
-37500 29.4 git
+41964  0.4 Runner.Worker
+38224  0.1 python3
 32552  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
@@ -21,11 +21,10 @@ Swap:              2           0           2
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-15G	/mnt/fox_14.1/prebuilts
+23G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-4.7G	/mnt/fox_14.1/.repo
+5.1G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
 383M	/mnt/fox_14.1/prebuilts/tools
 437M	/mnt/fox_14.1/prebuilts/clang-tools
@@ -35,6 +34,7 @@ Swap:              2           0           2
 2.6G	/mnt/fox_14.1/prebuilts/misc
 3.4G	/mnt/fox_14.1/prebuilts/clang
 4.1G	/mnt/fox_14.1/prebuilts/sdk
+7.7G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
 --- tail sync.log ---
 [phase_sync] syncing 162 projects
