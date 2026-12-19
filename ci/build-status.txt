@@ -1,14 +1,14 @@
-Sat Dec 19 18:23:55 UTC 2026
+Sat Dec 19 18:25:57 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   63G  9.8G  87% /
+/dev/root        73G   63G  9.7G  87% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4363         655          15        2918        3243
-Swap:          15359         251       15108
+Mem:            7937        2275        2526          20        3135        5326
+Swap:          15359        1988       13371
 --- kernel ---
 --- build log tail ---
-[ 28% 8870/30660] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atanl.c (priority: 22)
-[ 28% 8871/30660] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrtl.c (priority: 22)
-[ 28% 8872/30660] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ceill.c (priority: 22)
-[ 28% 8873/30660] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogl.c (priority: 22)
-[ 28% 8874/30660] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_coshl.c (priority: 22)
+[ 29% 9021/30660] //external/avb:libavb static link libavb.a (priority: 21)
+[ 29% 9022/30660] //system/libbase:libbase generate toc libbase.so [linux_glibc] (priority: 21)
+[ 29% 9023/30660] //frameworks/native/libs/binder:libbinder strip libbinder.so (priority: 21)
+[ 29% 9024/30660] //frameworks/native/libs/binder/rust:libbinder_rs rustc src/lib.rs (priority: 21)
+[ 29% 9025/30660] //external/rust/crates/byteorder:libbyteorder rustc src/lib.rs (priority: 21)
