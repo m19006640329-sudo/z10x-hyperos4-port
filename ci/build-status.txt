@@ -1,14 +1,14 @@
-Sat Dec 19 11:26:55 UTC 2026
+Sat Dec 19 11:28:57 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   14G  82% /
+/dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        6866         178           9         892         745
-Swap:          15359       10356        5003
+Mem:            7937        1724        4921          12        1292        5885
+Swap:          15359         260       15099
 --- kernel ---
 --- build log tail ---
-[ 99% 1154/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
-[ 99% 1155/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 99% 1156/1159] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 99% 1157/1159] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
-[ 99% 1158/1159] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
+device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
+/mnt/fox_14.1/out/build-fox_pd2445.ninja is missing, regenerating...
+[100% 1160/1160] initializing legacy Make module parser ...
+device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
+[ 96% 1161/1209] including /mnt/fox_14.1/out/soong/installs-fox_pd2445.mk ...
