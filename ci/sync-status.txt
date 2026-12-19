@@ -1,17 +1,17 @@
-Sat Dec 19 09:20:03 UTC 2026
+Sat Dec 19 09:21:36 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   45G   29G  61% /
+/dev/root        73G   46G   28G  63% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           3           0           3           6
+Mem:               7           0           2           0           4           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-87804  0.7 provjobd4381068
-48084  0.2 Runner.Listener
+91228  0.7 provjobd4381068
+56336 32.5 git
+48416  0.1 Runner.Listener
 44048  0.0 multipathd
-37784  0.5 python3
-37016 24.4 git
-34780  0.4 Runner.Worker
+37784  0.2 python3
+35656  0.4 Runner.Worker
 32420  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
@@ -23,7 +23,7 @@ Swap:              8           0           8
 2.1G	/mnt/fox_14.1/external
 15G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-632M	/mnt/fox_14.1/.repo
+1.9G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
