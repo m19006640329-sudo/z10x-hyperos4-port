@@ -123,16 +123,22 @@ jobs:
             if [ -z "$__all" ]; then
               repo sync "$@"; return $?
             fi
-            __g1=$(echo "$__all" | grep -v '^prebuilts/' || true)
-            __g2=$(echo "$__all" | grep '^prebuilts/' | grep -vE '^prebuilts/(rust|clang)(/|$)' || true)
-            __g3=$(echo "$__all" | grep -E '^prebuilts/rust(/|$)' || true)
-            __g4=$(echo "$__all" | grep -E '^prebuilts/clang(/|$)' || true)
-            for __g in "$__g1" "$__g2" "$__g3" "$__g4"; do
+            __r=$(echo "$__all" | grep -E '^prebuilts/rust(/|$)' || true)
+            __c=$(echo "$__all" | grep -E '^prebuilts/clang(/|$)' || true)
+            __p=$(echo "$__all" | grep '^prebuilts/' | grep -vE '^prebuilts/(rust|clang)(/|$)' || true)
+            __n=$(echo "$__all" | grep -v '^prebuilts/' || true)
+            __n1=$(echo "$__n" | sed -n '1~3p' || true)
+            __n2=$(echo "$__n" | sed -n '2~3p' || true)
+            __n3=$(echo "$__n" | sed -n '3~3p' || true)
+            for __g in "$__r" "$__c" "$__p" "$__n1" "$__n2" "$__n3"; do
               [ -z "$__g" ] && continue
               echo "[phase_sync] syncing $(echo $__g | wc -w) projects"
               repo sync "$@" $(echo "$__g") || return 1
+              rm -rf prebuilts/rust/windows-x86 prebuilts/rust/darwin-x86 prebuilts/rust/linux-musl 2>/dev/null
+              rm -rf prebuilts/clang/host/darwin-x86 prebuilts/clang/host/windows-x86 2>/dev/null
               rm -rf .repo/projects .repo/project-objects
               df -h . || true
+              du -xsh prebuilts/rust prebuilts/clang .repo 2>/dev/null || true
             done
             return 0
           }
