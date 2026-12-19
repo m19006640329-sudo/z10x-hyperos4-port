@@ -1,14 +1,14 @@
-Sat Dec 19 18:44:08 UTC 2026
+Sat Dec 19 18:46:10 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   64G  8.7G  89% /
+/dev/root        73G   64G  8.6G  89% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2373        1099          20        4464        5228
+Mem:            7937        2200        1148          20        4588        5400
 Swap:          15359        1982       13377
 --- kernel ---
 --- build log tail ---
-      |                ^
-external/boringssl/src/include/openssl/base.h:153:43: note: expanded from macro 'OPENSSL_DEPRECATED'
-  153 | #define OPENSSL_DEPRECATED __attribute__((__deprecated__))
-      |                                           ^
-2 warnings generated.
+[ 45% 14070/30660] target Prebuilt: libprotobuf-cpp-lite (/mnt/fox_14.1/out/target/product/pd2445/obj/SHARED_LIBRARIES/libprotobuf-cpp-lite_intermediates/libprotobuf-cpp-lite.so) (priority: 14)
+[ 45% 14071/30660] target Prebuilt: libusbhost (/mnt/fox_14.1/out/target/product/pd2445/obj/SHARED_LIBRARIES/libusbhost_intermediates/libusbhost.so) (priority: 14)
+[ 45% 14072/30660] Install: /mnt/fox_14.1/out/target/product/pd2445/system/lib64/libext2fs.so (priority: 14)
+[ 45% 14073/30660] Install: /mnt/fox_14.1/out/target/product/pd2445/system/lib64/libext2_blkid.so (priority: 14)
+[ 45% 14074/30660] target Prebuilt: libboot_control_client (/mnt/fox_14.1/out/target/product/pd2445/obj/SHARED_LIBRARIES/libboot_control_client_intermediates/libboot_control_client.so) (priority: 14)
