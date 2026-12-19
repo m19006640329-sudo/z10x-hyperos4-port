@@ -1,14 +1,14 @@
-Sat Dec 19 20:47:28 UTC 2026
+Sat Dec 19 20:49:29 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   62G   12G  85% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3525         920          22        3490        3812
-Swap:          11263         708       10555
+Mem:            7937         462        3947          23        3527        6875
+Swap:          11263         222       11041
 --- kernel ---
 --- build log tail ---
-[ 42% 13115/30669] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationUIAll.cpp [arm] (priority: 15)
-[ 42% 13116/30669] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/types.cpp [arm] (priority: 15)
-[ 42% 13117/30669] //hardware/interfaces/fastboot/1.0:android.hardware.fastboot@1.0 strip android.hardware.fastboot@1.0.so (priority: 15)
-[ 42% 13118/30669] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk strip android.hardware.gatekeeper-V1-ndk.so (priority: 15)
-[ 42% 13119/30669] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/GatekeeperEnrollResponse.cpp [arm] (priority: 15)
+echo "module icu_aconfig_flags_lib missing dependencies: unsupportedappusage-sdk-none" && false
+module icu_aconfig_flags_lib missing dependencies: unsupportedappusage-sdk-none
+[ 42% 13186/30669] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/MappedImage.cpp [arm] (priority: 15)
+ninja: build stopped: subcommand failed.
+20:47:44 ninja failed with: exit status 1
