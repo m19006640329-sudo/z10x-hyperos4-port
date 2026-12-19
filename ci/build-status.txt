@@ -1,14 +1,14 @@
-Sat Dec 19 18:27:58 UTC 2026
+Sat Dec 19 18:29:59 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   63G  9.6G  87% /
+/dev/root        73G   64G  9.5G  88% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2113        2477          20        3345        5488
+Mem:            7937        2170        2303          20        3463        5431
 Swap:          15359        1987       13372
 --- kernel ---
 --- build log tail ---
-[ 31% 9651/30660] HIDL inheritance hierarchy: android.hardware.automotive.sv@1.0::ISurroundViewService => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/sv/1.0/android.hardware.automotive.sv@1.0-inheritance-hierarchy/gen/ISurroundViewService_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9652/30660] HIDL inheritance hierarchy: android.hardware.automotive.sv@1.0::ISurroundViewSession => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/sv/1.0/android.hardware.automotive.sv@1.0-inheritance-hierarchy/gen/ISurroundViewSession_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9653/30660] HIDL inheritance hierarchy: android.hardware.automotive.sv@1.0::ISurroundViewStream => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/sv/1.0/android.hardware.automotive.sv@1.0-inheritance-hierarchy/gen/ISurroundViewStream_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9654/30660] HIDL inheritance hierarchy: android.hardware.automotive.vehicle@2.0::IVehicle => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/vehicle/2.0/android.hardware.automotive.vehicle@2.0-inheritance-hierarchy/gen/IVehicle_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9655/30660] HIDL inheritance hierarchy: android.hardware.automotive.vehicle@2.0::IVehicleCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/automotive/vehicle/2.0/android.hardware.automotive.vehicle@2.0-inheritance-hierarchy/gen/IVehicleCallback_inheritance_hierarchy.json' (priority: 19)
+[ 33% 10374/30660] //external/icu/icu4c/source/common:libicuuc clang++ putil.cpp (priority: 19)
+[ 33% 10375/30660] //external/icu/icu4c/source/common:libicuuc clang++ rbbi.cpp (priority: 19)
+[ 33% 10376/30660] //external/icu/icu4c/source/common:libicuuc clang++ rbbi_cache.cpp (priority: 19)
+[ 33% 10377/30660] //external/icu/icu4c/source/common:libicuuc clang++ rbbinode.cpp (priority: 19)
+[ 33% 10378/30660] //external/icu/icu4c/source/common:libicuuc clang++ rbbidata.cpp (priority: 19)
