@@ -1,14 +1,14 @@
-Sat Dec 19 22:41:31 UTC 2026
+Sat Dec 19 22:43:33 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1561        1482          25        4893        6034
+Mem:            7937        1400        1524          26        5012        6195
 Swap:          11263        2871        8392
 --- kernel ---
 --- build log tail ---
-[ 39% 12194/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp (priority: 16)
-[ 39% 12195/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp (priority: 16)
-[ 39% 12196/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp (priority: 16)
-[ 39% 12197/30669] //hardware/interfaces/health/2.0:android.hardware.health@2.0 link android.hardware.health@2.0.so (priority: 16)
-[ 39% 12198/30669] //system/sepolicy:system_ext_sepolicy.cil Building cil for system_ext_sepolicy.cil [common] (priority: 17)
+[ 41% 12638/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ scientificnumberformatter.cpp (priority: 16)
+[ 41% 12639/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ rulebasedcollator.cpp (priority: 16)
+[ 41% 12640/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ scriptset.cpp (priority: 16)
+[ 41% 12641/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ search.cpp (priority: 16)
+[ 41% 12642/30669] //external/icu/icu4c/source/i18n:libicui18n clang++ selfmt.cpp (priority: 16)
