@@ -1,29 +1,29 @@
-Sat Dec 19 13:23:37 UTC 2026
+Sat Dec 19 13:25:28 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   24G  68% /
+/dev/root        73G   52G   22G  71% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           3           0           3           6
+Mem:               7           0           0           0           6           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-87148  1.7 provjobd1526863
+88444  1.7 provjobd1526863
+46592  0.1 Runner.Listener
 44184  0.0 multipathd
-39540  0.1 Runner.Listener
-38168 12.2 python3
-33504  1.3 python3
-33340  1.0 python3
-33324  0.3 python3
+31672  0.4 Runner.Worker
+22096  0.0 snapd
+20872  0.0 dockerd
+18800  0.1 python3
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
 124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 355M	/mnt/fox_14.1/packages
-693M	/mnt/fox_14.1/system
+389M	/mnt/fox_14.1/vendor
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
 21G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-6.0G	/mnt/fox_14.1/.repo
+6.6G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,64 +36,64 @@ Swap:              2           0           2
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 6.4G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
-651:error: The following untracked working tree files would be overwritten by checkout:
-733:	error_prints.c
-734:	error_prints.h
-820:	linux/aarch64/get_error.c
-829:	linux/aarch64/set_error.c
-841:	linux/alpha/get_error.c
-848:	linux/alpha/set_error.c
-856:	linux/arc/get_error.c
-862:	linux/arc/set_error.c
-874:	linux/arm/get_error.c
-882:error: external/strace/: platform/external/strace checkout 49eb4d6a8baaa85e046f0a9fe9751da7dcce0275
-883:error: The following untracked working tree files would be overwritten by checkout:
-967:error: packages/modules/Bluetooth/: platform/packages/modules/Bluetooth checkout de2248e503812528d440d0717e76b84148a92e56
-968:error: The following untracked working tree files would be overwritten by checkout:
-1084:error: packages/modules/Wifi/: platform/packages/modules/Wifi checkout 436d6b9e88f7b6587c6c3712f8945edb93c9176d
-1085:error: The following untracked working tree files would be overwritten by checkout:
-1169:	doc/devhelp/libxml2-xmlerror.html
-1246:error: external/libxml2/: android_external_libxml2 checkout ee09a0753c6c327d93f61bf70bc5e378d003d6e5
-1247:error: The following untracked working tree files would be overwritten by checkout:
-1395:error: bootable/recovery/: android_bootable_recovery checkout edf59d8b504a4b3db197286aeac1c73727708175
-1396:error: The following untracked working tree files would be overwritten by checkout:
-1522:error: external/zstd/: platform/external/zstd checkout 2d21c182728d37742263296f96673f5cdde69898
-1523:error: The following untracked working tree files would be overwritten by checkout:
-1612:error: external/golang-protobuf/: platform/external/golang-protobuf checkout 1c12ee1efe575feb122dbf939ff15148a3b3e8f2
-1613:error: The following untracked working tree files would be overwritten by checkout:
-1750:error: external/compiler-rt/: platform/external/compiler-rt checkout 27d3250ad1ac7cf8f34a77d3ef5bc46b56153869
-1751:error: The following untracked working tree files would be overwritten by checkout:
-1951:error: external/selinux/: platform/external/selinux checkout c13ae2c6572b0e295630f44d6727aa3a567b392d
-1952:error: The following untracked working tree files would be overwritten by checkout:
-2022:error: external/double-conversion/: platform/external/double-conversion checkout 372c8a80d3f1247c8dc10eb59f65dd681a5d7e89
+11786:error: The following untracked working tree files would be overwritten by checkout:
+11817:	src/errors.rs
+11823:error: external/rust/crates/gpio-cdev/: platform/external/rust/crates/gpio-cdev checkout fed9200e15f3b6f97ff3833541b93e3783102c0b
+11824:error: The following untracked working tree files would be overwritten by checkout:
+11850:error: packages/modules/CrashRecovery/: platform/packages/modules/CrashRecovery checkout fdeeab4c41dad3a5dc33acff30aa27b28cc807f2
+11851:error: The following untracked working tree files would be overwritten by checkout:
+11870:error: external/rust/crates/synstructure/: platform/external/rust/crates/synstructure checkout 275569d7d4d5c2d9fb2ffa0db98c8e782a175613
+11871:error: The following untracked working tree files would be overwritten by checkout:
+11891:error: external/rust/crates/fastrand/: platform/external/rust/crates/fastrand checkout 07ae508ea1e4c7c0ff2243ed854d0853bf757923
+11892:error: The following untracked working tree files would be overwritten by checkout:
+11913:error: external/rust/crates/remove_dir_all/: platform/external/rust/crates/remove_dir_all checkout cb3bc26de85e1953e6d02c509fd78c2df5d2effb
+11914:error: The following untracked working tree files would be overwritten by checkout:
+11931:error: external/rust/crates/termtree/: platform/external/rust/crates/termtree checkout c39468af91c21231070eb64639cd041b8928cb9b
+11932:error: The following untracked working tree files would be overwritten by checkout:
+11950:error: external/rust/crates/foreign-types-shared/: platform/external/rust/crates/foreign-types-shared checkout 84f0cded872ea3444ad5e5179e80bcc0c97c0841
+11951:error: The following untracked working tree files would be overwritten by checkout:
+11965:error: external/rust/crates/strum/: platform/external/rust/crates/strum checkout f53d16976828a8f1009b13840373f86745e38e5c
+11966:error: The following untracked working tree files would be overwritten by checkout:
+11987:	src/error.rs
+11995:error: external/rust/crates/userfaultfd/: platform/external/rust/crates/userfaultfd checkout c5b10f43ef695f6073e5d38286fe6af1694cf1f5
+11996:error: The following untracked working tree files would be overwritten by checkout:
+12011:error: device/qcom/common/: android_device_qcom_common checkout 2cf934339972feb6f711e5ad182b82157269c7f3
+12012:error: The following untracked working tree files would be overwritten by checkout:
+12029:error: hardware/qcom-caf/bootctrl/: android_hardware_qcom_bootctrl checkout 581fb573e1e26168f7fd56f5ad84ce75d92fe623
+12030:error: Unable to fully sync the tree
+12031:error: Checking out local projects failed.
+12135:external/rust/crates/thiserror-impl
+12194:Try re-running with "-j1 --fail-fast" to exit at the first error.
+12196:Repo command failed due to the following `SyncError` errors:
+12202:+156 additional errors...
 --- tail sync.log ---
-	msvc/run_tests/run_tests.vcxproj
-	msvc/run_tests/run_tests.vcxproj.filters
-	msvc/testrunner.cmd
-	test/CMakeLists.txt
-	test/cctest/CMakeLists.txt
-	test/cctest/SConscript
-	test/cctest/cctest.cc
-	test/cctest/cctest.h
-	test/cctest/checks.h
-	test/cctest/gay-fixed.cc
-	test/cctest/gay-fixed.h
-	test/cctest/gay-precision.cc
-	test/cctest/gay-precision.h
-	test/cctest/gay-shortest-single.cc
-	test/cctest/gay-shortest-single.h
-	test/cctest/gay-shortest.cc
-	test/cctest/gay-shortest.h
-	test/cctest/test-bignum-dtoa.cc
-	test/cctest/test-bignum.cc
-	test/cctest/test-conversions.cc
-	test/cctest/test-diy-fp.cc
-	test/cctest/test-dtoa.cc
-	test/cctest/test-fast-dtoa.cc
-	test/cctest/test-fixed-dtoa.cc
-	test/cctest/test-ieee.cc
-	test/cctest/test-strtod.cc
-Please move or remove them before you switch branches.
-Aborting
-external/double-conversion/: leaving master; does not track upstream
-error: external/double-conversion/: platform/external/double-conversion checkout 372c8a80d3f1247c8dc10eb59f65dd681a5d7e89
+patching file core/fs_mgr/liblp/include/liblp/builder.h
+-- The twrp-14 system/ has been patched successfully
+-- Patching the twrp-14 vendor/twrp ...
+patching file build/soong/Android.bp
+patching file config/BoardConfigSoong.mk
+-- The twrp-14 vendor/twrp has been patched successfully
+-- Cloning the fox_14.1 system/update_engine ...
+Cloning into '/mnt/fox_14.1/system/update_engine'...
+-- fox_14.1 system/update_engine successfully cloned.
+-- Cloning the fox_14.1 system/vold ...
+Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
+-- fox_14.1 external/zstd successfully cloned.
+-- Cloning se_omapi ...
+Cloning into 'external/se_omapi'...
+-- se_omapi has been cloned successfully
+-- Moving the TWRP recovery sources to /tmp
+-- Pulling the OrangeFox recovery sources ...
+Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Sat Dec 19 13:24:51 UTC 2026
+-- Start time=Sat Dec 19 13:02:50 UTC 2026
+-- Now, clone your device trees to the correct locations!
