@@ -1,14 +1,14 @@
-Sat Dec 19 18:01:39 UTC 2026
+Sat Dec 19 18:03:43 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   62G   12G  85% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4227         897          11        2812        3383
-Swap:          15359         265       15094
+Mem:            7937        3868        1141          11        2927        3741
+Swap:          15359         263       15096
 --- kernel ---
 --- build log tail ---
-[  4% 1446/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 53)
-[  4% 1447/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 53)
-[  4% 1448/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 53)
-[  4% 1449/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 53)
-[  4% 1450/30660] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 53)
+[  5% 1590/30660] //external/zlib:libz_static clang deflate.c [linux_glibc] (priority: 53)
+[  5% 1591/30660] //external/zlib:libz_static clang gzclose.c [linux_glibc] (priority: 53)
+[  5% 1592/30660] //external/zlib:libz_static clang gzlib.c [linux_glibc] (priority: 53)
+[  5% 1593/30660] //external/zlib:libz_static clang gzread.c [linux_glibc] (priority: 53)
+[  5% 1594/30660] //external/zlib:libz_static clang gzwrite.c [linux_glibc] (priority: 53)
