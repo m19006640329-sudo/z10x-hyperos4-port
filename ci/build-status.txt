@@ -1,14 +1,14 @@
-Sat Dec 19 20:13:06 UTC 2026
+Sat Dec 19 20:15:07 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   59G   15G  81% /
+/dev/root        73G   59G   14G  81% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3833        1428          12        2675        3777
-Swap:          11263         257       11006
+Mem:            7937        4436         568          12        2932        3173
+Swap:          11263         255       11008
 --- kernel ---
 --- build log tail ---
-[  4% 1524/30669] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message.cc [linux_glibc] (priority: 53)
-[  4% 1525/30669] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_primitive_field.cc [linux_glibc] (priority: 53)
-[  4% 1526/30669] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_reflection_class.cc [linux_glibc] (priority: 53)
-[  4% 1527/30669] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_enum_field.cc [linux_glibc] (priority: 53)
-[  4% 1528/30669] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_message_field.cc [linux_glibc] (priority: 53)
+[  5% 1666/30669] //external/rust/crates/protobuf-codegen:protoc-gen-rust rustc src/bin/protoc-gen-rust.rs [linux_glibc] (priority: 51)
+[  5% 1667/30669] host Prebuilt: protoc-gen-rust (/mnt/fox_14.1/out/host/linux-x86/obj/EXECUTABLES/protoc-gen-rust_intermediates/protoc-gen-rust) (priority: 50)
+[  5% 1668/30669] Install: /mnt/fox_14.1/out/host/linux-x86/bin/protoc-gen-rust (priority: 49)
+[  5% 1669/30669] //system/tools/aidl:libaidl-common clang++ aidl_to_ndk.cpp [linux_glibc] (priority: 49)
+[  5% 1670/30669] //system/tools/aidl:libaidl-common clang++ aidl_to_rust.cpp [linux_glibc] (priority: 49)
