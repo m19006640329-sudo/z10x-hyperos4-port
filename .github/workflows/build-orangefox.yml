@@ -354,6 +354,39 @@ jobs:
           python3 device/vivo/pd2445/patches/apply_haptics_patch.py \
             "$WORKDIR/bootable/recovery" \
             "$WORKDIR/device/vivo/pd2445/patches/0001-minuitwrp-skip-unavailable-aidl-haptics.patch" || true
+          # 文档模块（BUILD_DROIDDOC）在 soong 分析阶段会 panic（缺少 doclava/metalava 资源 ->
+          # rule_builder paths cannot be nil），而 vendor_boot 完全不需要它们：直接改名禁用。
+          python3 - <<'EOD'
+          import re, subprocess
+          files = subprocess.run(['grep','-rl','BUILD_DROIDDOC','--include=Android.mk','.'],
+                                 capture_output=True, text=True).stdout.split()
+          p_clear = re.compile(r'^\s*include \$\(CLEAR_VARS\)')
+          p_mod = re.compile(r'^(\s*)LOCAL_MODULE\s*:=\s*(\S+)\s*$')
+          p_doc = re.compile(r'^\s*include \$\(BUILD_DROIDDOC\)')
+          changed = 0
+          for path in files:
+              lines = open(path, encoding='utf-8', errors='replace').read().split('\n')
+              mod_idx, dirty, blocks = None, False, 0
+              for i, ln in enumerate(lines):
+                  if p_clear.match(ln):
+                      mod_idx = None
+                  m = p_mod.match(ln)
+                  if m:
+                      mod_idx = i
+                  if p_doc.match(ln):
+                      blocks += 1
+                      if mod_idx is not None:
+                          mm = p_mod.match(lines[mod_idx])
+                          name = mm.group(2)
+                          if not name.endswith('-nodoc'):
+                              lines[mod_idx] = mm.group(1) + 'LOCAL_MODULE := ' + name + '-nodoc'
+                              dirty = True
+              if dirty:
+                  open(path, 'w', encoding='utf-8').write('\n'.join(lines))
+                  changed += 1
+                  print('[nodoc] disabled %d droiddoc module(s) in %s' % (blocks, path))
+          print('[nodoc] files changed: %d' % changed)
+          EOD
 
       - name: Build vendorbootimage
         timeout-minutes: 200
@@ -431,7 +464,14 @@ jobs:
             echo "panicking module: $MOD"
             BP=$(grep -rl "name: \"$MOD\"" --include=Android.bp . 2>/dev/null | head -1 || true)
             if [ -z "$BP" ]; then
-              echo "no Android.bp defines $MOD; stopping"
+              MK=$(grep -rl "LOCAL_MODULE := $MOD\$" --include=Android.mk . 2>/dev/null | head -1 || true)
+              if [ -n "$MK" ]; then
+                echo "disabling Android.mk module $MOD in $MK"
+                sed -i "s/^\(\s*\)LOCAL_MODULE := $MOD\$/\1LOCAL_MODULE := $MOD-disabled/" "$MK"
+                grep -n "LOCAL_MODULE := $MOD-disabled" "$MK" | head -3 || true
+                continue
+              fi
+              echo "no Android.bp/Android.mk defines $MOD; stopping"
               grep -rl "$MOD" --include=Android.bp --include=Android.mk . 2>/dev/null | head -5 || true
               break
             fi
