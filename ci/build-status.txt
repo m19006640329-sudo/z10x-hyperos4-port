@@ -1,14 +1,14 @@
-Sat Dec 19 20:35:21 UTC 2026
+Sat Dec 19 20:37:22 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   13G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3348        2110          16        2477        3995
-Swap:          11263         718       10545
+Mem:            7937        3430        1887          16        2618        3913
+Swap:          11263         717       10546
 --- kernel ---
 --- build log tail ---
-[ 31% 9664/30669] HIDL inheritance hierarchy: android.hardware.bluetooth.a2dp@1.0::IBluetoothAudioOffload => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/bluetooth/a2dp/1.0/android.hardware.bluetooth.a2dp@1.0-inheritance-hierarchy/gen/IBluetoothAudioOffload_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9665/30669] HIDL inheritance hierarchy: android.hardware.bluetooth.audio@2.0::IBluetoothAudioPort => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/bluetooth/audio/2.0/android.hardware.bluetooth.audio@2.0-inheritance-hierarchy/gen/IBluetoothAudioPort_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9666/30669] HIDL inheritance hierarchy: android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvider => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/bluetooth/audio/2.0/android.hardware.bluetooth.audio@2.0-inheritance-hierarchy/gen/IBluetoothAudioProvider_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9667/30669] HIDL inheritance hierarchy: android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/bluetooth/audio/2.0/android.hardware.bluetooth.audio@2.0-inheritance-hierarchy/gen/IBluetoothAudioProvidersFactory_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9668/30669] HIDL inheritance hierarchy: android.hardware.bluetooth.audio@2.1::IBluetoothAudioProvider => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/bluetooth/audio/2.1/android.hardware.bluetooth.audio@2.1-inheritance-hierarchy/gen/IBluetoothAudioProvider_inheritance_hierarchy.json' (priority: 19)
+[ 34% 10436/30669] //external/icu/icu4c/source/common:libicuuc clang++ ucnvdisp.cpp (priority: 19)
+[ 34% 10437/30669] //external/icu/icu4c/source/common:libicuuc clang++ ucnvhz.cpp (priority: 19)
+[ 34% 10438/30669] //external/icu/icu4c/source/common:libicuuc clang++ ucnvlat1.cpp (priority: 19)
+[ 34% 10439/30669] //external/icu/icu4c/source/common:libicuuc clang++ ucnvisci.cpp (priority: 19)
+[ 34% 10440/30669] //external/icu/icu4c/source/common:libicuuc clang++ ucnvscsu.cpp (priority: 19)
