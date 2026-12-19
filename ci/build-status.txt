@@ -1,14 +1,14 @@
-Sat Dec 19 17:57:36 UTC 2026
+Sat Dec 19 17:59:38 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   13G  83% /
+/dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        6999         157           9         780         613
-Swap:          15359       11817        3542
+Mem:            7937        3991         228          13        3716        3616
+Swap:          15359         253       15106
 --- kernel ---
 --- build log tail ---
-[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
-[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
-[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
+[  4% 1308/30660] //external/libcxx:libc++_static clang++ src/future.cpp (priority: 58)
+[  4% 1309/30660] //external/libcxx:libc++_static clang++ src/hash.cpp (priority: 58)
+[  4% 1310/30660] //external/rust/crates/quote:libquote rustc src/lib.rs [linux_glibc] (priority: 60)
+[  4% 1311/30660] //external/libcxx:libc++_static clang++ src/ios.cpp (priority: 58)
+[  4% 1312/30660] //external/libcxx:libc++_static clang++ src/iostream.cpp (priority: 58)
