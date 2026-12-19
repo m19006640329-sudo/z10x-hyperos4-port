@@ -1,25 +1,25 @@
-Sat Dec 19 06:09:24 UTC 2026
+Sat Dec 19 06:10:57 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   44G   29G  61% /
+/dev/root        73G   52G   21G  72% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           0           0           7           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-1041672 57.2 git
-91844  0.9 provjobd3611829
+2751504 43.4 git
+88012  1.0 provjobd3611829
 44016  0.0 multipathd
-43868  0.1 Runner.Listener
-37796  0.1 python3
-34660  0.0 php-fpm8.1
-32332  0.0 python3
+40992  0.1 Runner.Listener
+37520  0.1 python3
+32192  0.0 python3
+32040  0.0 python3
 --- du top ---
-13G	/mnt/fox_14.1/prebuilts
+23G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 8.1G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
-2.3G	/mnt/fox_14.1/prebuilts/clang
 9.9G	/mnt/fox_14.1/prebuilts/rust
+13G	/mnt/fox_14.1/prebuilts/clang
 --- log errors ---
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
@@ -42,3 +42,11 @@ Filesystem      Size  Used Avail Use% Mounted on
 9.9G	prebuilts/rust
 5.1G	.repo
 [phase_sync] syncing 1 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   54G   19G  75% /
+9.9G	prebuilts/rust
+13G	prebuilts/clang
+8.1G	.repo
+[phase_sync] syncing 10 projects
