@@ -1,18 +1,18 @@
-Sat Dec 19 00:48:33 UTC 2026
+Sat Dec 19 00:50:23 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   70G  3.0G  96% /
+/dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           7
+Mem:               7           0           0           0           6           6
 Swap:              6           0           6
 --- top mem ---
   RSS %CPU COMMAND
-92444  0.7 provjobd2713268
+93196  0.7 provjobd2713268
 44016  0.0 multipathd
-43232  0.1 Runner.Listener
-32036  0.4 Runner.Worker
-16980  0.1 python3
-16816  0.0 php-fpm8.1
-14696  0.0 dockerd
+42184  0.1 Runner.Listener
+38440  0.6 python3
+33680  0.0 python3
+33496  0.0 python3
+33420  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -23,7 +23,7 @@ Swap:              6           0           6
 2.1G	/mnt/fox_14.1/external
 28G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-15G	/mnt/fox_14.1/.repo
+4.5G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -36,29 +36,50 @@ Swap:              6           0           6
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 14G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+29:error: The following untracked working tree files would be overwritten by checkout:
+85:error: prebuilts/misc/: platform/prebuilts/misc checkout bf0944438975453fe00546f6a6848012d43a4ffa
+86:error: The following untracked working tree files would be overwritten by checkout:
+171:error: prebuilts/jdk/jdk17/: platform/prebuilts/jdk/jdk17 checkout 8f1e82f22eadc7057e2a9528fd599a182d694214
+172:error: The following untracked working tree files would be overwritten by checkout:
+302:error: prebuilts/sdk/: platform/prebuilts/sdk checkout 7a8acb7d37bfc84892f53931f667f3aa08932455
+303:error: The following untracked working tree files would be overwritten by checkout:
+366:error: prebuilts/tools/: platform/prebuilts/tools checkout afd745acd2a9819bba9c5347c3c4b6bc3719ef82
+367:error: The following untracked working tree files would be overwritten by checkout:
+454:error: prebuilts/jdk/jdk11/: platform/prebuilts/jdk/jdk11 checkout 559b6c1784e6f579a2212eed78bd053474005fe1
+455:error: The following untracked working tree files would be overwritten by checkout:
+581:error: prebuilts/build-tools/: platform/prebuilts/build-tools checkout 84d04c76b72691cf1f4639c12bda519930229e09
+582:error: The following untracked working tree files would be overwritten by checkout:
+619:error: prebuilts/bazel/common/: platform/prebuilts/bazel/common checkout 412a875da5a1632c7fadcc1eb91abba4cf650356
+620:error: The following untracked working tree files would be overwritten by checkout:
+742:error: prebuilts/tools-lineage/: android_prebuilts_tools-lineage checkout 10b65c9a4181390c2258a8c4f947e31f649b6756
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
+	common/perl-base/unicore/To/NFKCCF.pl
+	common/perl-base/unicore/To/NFKCQC.pl
+	common/perl-base/unicore/To/NFKDQC.pl
+	common/perl-base/unicore/To/Na1.pl
+	common/perl-base/unicore/To/NameAlia.pl
+	common/perl-base/unicore/To/Nt.pl
+	common/perl-base/unicore/To/Nv.pl
+	common/perl-base/unicore/To/PerlDeci.pl
+	common/perl-base/unicore/To/SB.pl
+	common/perl-base/unicore/To/Sc.pl
+	common/perl-base/unicore/To/Scx.pl
+	common/perl-base/unicore/To/Tc.pl
+	common/perl-base/unicore/To/Title.pl
+	common/perl-base/unicore/To/Uc.pl
+	common/perl-base/unicore/To/Upper.pl
+	common/perl-base/unicore/To/WB.pl
+	common/perl-base/unicore/To/_PerlLB.pl
+	common/perl-base/unicore/To/_PerlWB.pl
+	common/perl-base/unicore/lib/Age/NA.pl
+	common/perl-base/unicore/lib/Age/V11.pl
+	common/perl-base/unicore/lib/Age/V20.pl
+	common/perl-base/unicore/lib/Age/V30.pl
+	common/perl-base/unicore/lib/Age/V31.pl
+	common/perl-base/unicore/lib/Age/V32.pl
+	common/perl-base/unicore/lib/Age/V40.pl
+	common/perl-base/unicore/lib/Age/V41.pl
 
-repo has been initialized in /mnt/fox_14.1
--- Done.
--- Syncing the twrp-14 minimal manifest repo ...
-Finalizing sync state...
-repo sync has finished successfully.
--- Done.
--- Patching the twrp-14 minimal manifest for building OrangeFox for native android-14 devices ...
-patching file core/Makefile
-patching file core/config.mk
-patching file make/envsetup.sh
--- The twrp-14 minimal manifest has been patched successfully
--- Patching the twrp-14 .repo/manifests for building OrangeFox for native android-14 devices ...
-patching file remove-minimal.xml
--- The twrp-14 .repo/manifests has been patched successfully
-[phase_sync] syncing 483 projects
-Finalizing sync state...
-repo sync has finished successfully.
+Aborting
+prebuilts/tools-lineage/: leaving master; does not track upstream
+error: prebuilts/tools-lineage/: android_prebuilts_tools-lineage checkout 10b65c9a4181390c2258a8c4f947e31f649b6756
