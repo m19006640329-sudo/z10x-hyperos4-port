@@ -1,14 +1,14 @@
-Sat Dec 19 22:35:28 UTC 2026
+Sat Dec 19 22:37:29 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   13G  84% /
+/dev/root        73G   61G   12G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1916        1539          23        4481        5681
-Swap:          11263        2879        8384
+Mem:            7937        1375        1930          25        4631        6220
+Swap:          11263        2874        8389
 --- kernel ---
 --- build log tail ---
-[ 36% 11160/30669] //system/extras/libfec:libfec clang++ fec_verity.cpp [arm] (priority: 18)
-[ 36% 11161/30669] //system/extras/libfec:libfec clang++ fec_process.cpp [arm] (priority: 18)
-[ 36% 11162/30669] //system/extras/libfec:libfec clang++ avb_utils.cpp [arm] (priority: 18)
-[ 36% 11163/30669] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 18)
-[ 36% 11164/30669] //system/extras/libfec:libfec clang++ fec_read.cpp (priority: 18)
+[ 37% 11371/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/protostream_objectsource.cc (priority: 18)
+[ 37% 11372/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/protostream_objectwriter.cc (priority: 18)
+[ 37% 11373/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/type_info.cc (priority: 18)
+[ 37% 11374/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/utility.cc (priority: 18)
+[ 37% 11375/30669] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/json_util.cc (priority: 18)
