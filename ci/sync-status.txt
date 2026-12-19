@@ -1,33 +1,35 @@
-Sat Dec 19 10:11:24 UTC 2026
+Sat Dec 19 10:12:57 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   38G   36G  52% /
+/dev/root        73G   41G   33G  56% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:             16           0          16
 --- top mem ---
   RSS %CPU COMMAND
-136172 1.0 Runner.Worker
-117412 0.7 provjobd1850805
-103100 0.4 Runner.Listener
+136584 0.8 Runner.Worker
+116680 0.7 provjobd1850805
+102260 0.3 Runner.Listener
 70772  0.0 dockerd
 48656  0.0 php-fpm8.1
 44052  0.0 multipathd
 42544  0.0 containerd
 --- du top ---
-31M	/mnt/fox_14.1/bootable
-65M	/mnt/fox_14.1/bionic
-70M	/mnt/fox_14.1/packages
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-570M	/mnt/fox_14.1/system
-1.3G	/mnt/fox_14.1/external
-1.7G	/mnt/fox_14.1/frameworks
+119M	/mnt/fox_14.1/hardware
+355M	/mnt/fox_14.1/packages
+389M	/mnt/fox_14.1/prebuilts
+693M	/mnt/fox_14.1/system
+2.0G	/mnt/fox_14.1/frameworks
+2.1G	/mnt/fox_14.1/external
 --- .repo size ---
-1.7G	/mnt/fox_14.1/.repo
+3.0G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
+24M	/mnt/fox_14.1/prebuilts/tools-lineage
+171M	/mnt/fox_14.1/prebuilts/bazel
+195M	/mnt/fox_14.1/prebuilts/gcc
 --- log errors ---
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
 **************
 *** Syncing will take a *VERY* long time
 **************
@@ -46,3 +48,15 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   37G   36G  51% /
 1.6G	.repo
 [phase_sync] syncing 162 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   38G   35G  52% /
+1.8G	.repo
+[phase_sync] syncing 161 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   40G   33G  55% /
+2.3G	.repo
+[phase_sync] syncing 10 projects
