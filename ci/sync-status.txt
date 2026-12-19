@@ -1,41 +1,38 @@
-Sat Dec 19 13:25:28 UTC 2026
+Sat Dec 19 13:25:31 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   52G   22G  71% /
-               total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
-Swap:              2           0           2
---- top mem ---
-  RSS %CPU COMMAND
-88444  1.7 provjobd1526863
-46592  0.1 Runner.Listener
-44184  0.0 multipathd
-31672  0.4 Runner.Worker
-22096  0.0 snapd
-20872  0.0 dockerd
-18800  0.1 python3
---- du top ---
-124M	/mnt/fox_14.1/hardware
-177M	/mnt/fox_14.1/bootable
-355M	/mnt/fox_14.1/packages
-389M	/mnt/fox_14.1/vendor
-717M	/mnt/fox_14.1/system
-2.0G	/mnt/fox_14.1/frameworks
-2.1G	/mnt/fox_14.1/external
-21G	/mnt/fox_14.1/prebuilts
---- .repo size ---
-6.6G	/mnt/fox_14.1/.repo
---- prebuilts detail ---
-171M	/mnt/fox_14.1/prebuilts/bazel
-195M	/mnt/fox_14.1/prebuilts/gcc
-383M	/mnt/fox_14.1/prebuilts/tools
-602M	/mnt/fox_14.1/prebuilts/go
-770M	/mnt/fox_14.1/prebuilts/build-tools
-2.5G	/mnt/fox_14.1/prebuilts/jdk
-2.6G	/mnt/fox_14.1/prebuilts/misc
-3.4G	/mnt/fox_14.1/prebuilts/clang
-4.1G	/mnt/fox_14.1/prebuilts/sdk
-6.4G	/mnt/fox_14.1/prebuilts/rust
+34G	/mnt/fox_14.1
 --- log errors ---
+11402:error: The following untracked working tree files would be overwritten by checkout:
+11420:error: external/rust/crates/pathdiff/: platform/external/rust/crates/pathdiff checkout e56553d39a0d0232ab6c9928a8de653c08145be6
+11421:error: The following untracked working tree files would be overwritten by checkout:
+11442:error: external/rust/crates/pest_generator/: platform/external/rust/crates/pest_generator checkout dbfa3827a7567483f0f40c586e90332fe68ea94d
+11443:error: The following untracked working tree files would be overwritten by checkout:
+11468:error: external/rust/crates/p9/: platform/external/rust/crates/p9 checkout 1bb7048524e5e6539d0095f69d3e19be752454f6
+11469:error: The following untracked working tree files would be overwritten by checkout:
+11490:error: external/rust/crates/ciborium-ll/: platform/external/rust/crates/ciborium-ll checkout ceb6f40d13e2ba96e0124dc6c4932bf3b92814ba
+11491:error: The following untracked working tree files would be overwritten by checkout:
+11514:error: external/rust/crates/socket2/: platform/external/rust/crates/socket2 checkout a01b7c9d15caa0e19fd6a0ba7cc374724553cd20
+11515:error: The following untracked working tree files would be overwritten by checkout:
+11553:error: external/rust/crates/clap_complete/: platform/external/rust/crates/clap_complete checkout 498e5a1e70d64f8723f6e212f258cd1517b22083
+11554:error: The following untracked working tree files would be overwritten by checkout:
+11581:error: external/rust/crates/miette-derive/: platform/external/rust/crates/miette-derive checkout cf0a0773ec114703dd13effc7a84765186430f3f
+11582:error: The following untracked working tree files would be overwritten by checkout:
+11608:error: external/rust/crates/pin-utils/: platform/external/rust/crates/pin-utils checkout 37f908d90d85283085b261cc00243c1c01f7fbc1
+11609:error: The following untracked working tree files would be overwritten by checkout:
+11634:error: external/rust/crates/cfg-if/: platform/external/rust/crates/cfg-if checkout 758a07066edb271d71c48f21fc12d8af4c07b99d
+11635:error: The following untracked working tree files would be overwritten by checkout:
+11657:error: external/rust/crates/document-features/: platform/external/rust/crates/document-features checkout 832c3302f7f176d1992b2656a07ad0c22125d03b
+11658:error: The following untracked working tree files would be overwritten by checkout:
+11680:error: external/rust/crates/glob/: platform/external/rust/crates/glob checkout 9c1d2961757306e19de8d6c9d6d587ae6c2a9201
+11681:error: The following untracked working tree files would be overwritten by checkout:
+11713:error: system/memory/libion/: platform/system/memory/libion checkout d58c90fa16bcd0fb807bf99189958df533825337
+11714:error: The following untracked working tree files would be overwritten by checkout:
+11739:error: external/rust/crates/android_logger/: platform/external/rust/crates/android_logger checkout a816b04b6528b80aeb754014ccf6838cb8563a96
+11740:error: The following untracked working tree files would be overwritten by checkout:
+11763:error: external/rust/crates/shlex/: platform/external/rust/crates/shlex checkout b35b80c62e8be2d0d797eebfcedfaaed5948eda1
+11764:error: The following untracked working tree files would be overwritten by checkout:
+11785:error: external/rust/crates/peeking_take_while/: platform/external/rust/crates/peeking_take_while checkout aceb1f0ab2efac4d4b76f36914c007cd7137b0f9
 11786:error: The following untracked working tree files would be overwritten by checkout:
 11817:	src/errors.rs
 11823:error: external/rust/crates/gpio-cdev/: platform/external/rust/crates/gpio-cdev checkout fed9200e15f3b6f97ff3833541b93e3783102c0b
@@ -66,7 +63,97 @@ Swap:              2           0           2
 12194:Try re-running with "-j1 --fail-fast" to exit at the first error.
 12196:Repo command failed due to the following `SyncError` errors:
 12202:+156 additional errors...
---- tail sync.log ---
+--- log tail 120 ---
+external/rust/crates/pest_generator
+external/rust/crates/pin-utils
+external/rust/crates/ppv-lite86
+external/rust/crates/predicates-tree
+external/rust/crates/protobuf
+external/rust/crates/protobuf-parse
+external/rust/crates/quote
+external/rust/crates/rand_core
+external/rust/crates/remove_dir_all
+external/rust/crates/rustc-demangle
+external/rust/crates/ryu
+external/rust/crates/serde
+external/rust/crates/serde_derive
+external/rust/crates/serde_yaml
+external/rust/crates/shlex
+external/rust/crates/socket2
+external/rust/crates/strum
+external/rust/crates/synstructure
+external/rust/crates/termtree
+external/rust/crates/thiserror-impl
+external/rust/crates/tinytemplate
+external/rust/crates/tokio
+external/rust/crates/toml
+external/rust/crates/tracing
+external/rust/crates/tracing-subscriber
+external/rust/crates/ucd-trie
+external/rust/crates/unicode-width
+external/rust/crates/userfaultfd
+external/rust/crates/vhost
+external/rust/crates/virtio-bindings
+external/rust/crates/virtio-vsock
+external/rust/crates/vulkano
+external/rust/crates/winnow
+external/rust/crates/yaml-rust
+external/rust/crates/zeroize
+external/rust/pica
+external/selinux
+external/skia
+external/stardoc
+external/strace
+external/trusty/lk
+external/trusty/musl
+external/xz-embedded
+external/zstd
+frameworks/base
+frameworks/libs/gsma_services
+frameworks/opt/net/ims
+hardware/libhardware
+hardware/qcom-caf/bootctrl
+libnativehelper
+packages/modules/Bluetooth
+packages/modules/CrashRecovery
+packages/modules/Gki
+packages/modules/ImsMedia
+packages/modules/OnDevicePersonalization
+packages/modules/RemoteKeyProvisioning
+packages/modules/Scheduling
+packages/modules/Telephony
+packages/modules/Wifi
+packages/services/Telecomm
+system/authgraph
+system/dmesgd
+system/extras
+system/hardware/interfaces
+system/keymaster
+system/libbase
+system/libhwbinder
+system/libufdt
+system/linkerconfig
+system/memory/libion
+system/memory/libmemunreachable
+system/nfc
+system/server_configurable_flags
+system/tools/hidl
+system/tools/xsdc
+system/update_engine
+tools/apksig
+vendor/qcom/opensource/interfaces
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+android_external_icu checkout ac1ccb521023c03a2dcc4b8be4dd4dc15d7224b4 
+android_system_extras checkout a2dd28081e2113cd7cd64dc55feeb463b04c2fd3 
+platform/external/skia checkout 525697f8635f828c2cb5f7d2d037ef9dc1b3941a 
+platform/art checkout 842b5cbd6e02232a3c407a98271a525f5e8aaf84 
+platform/external/stardoc checkout b39c924f9874a70abaf116b780e785952eac2a12 
++156 additional errors...
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
