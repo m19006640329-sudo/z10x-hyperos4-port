@@ -116,19 +116,38 @@ jobs:
           # 73G 磁盘装不下“整棵树 + .repo”：分阶段同步，每阶段后删 git 数据（构建不需要 .repo）
           cat > "$HOME/phase_sync.sh" <<'EOPS'
           phase_sync() {
-            __all=$(repo list -p 2>/dev/null | sed 's/[[:space:]]*:.*$//' | grep -E '^[A-Za-z0-9._/@+-]+$' || true)
+            __mf="$HOME/merged-manifest.xml"
+            rm -f "$__mf"
+            repo manifest -o "$__mf" >/dev/null 2>&1 || true
+            __all=""
+            if [ -f "$__mf" ]; then
+              __all=$(python3 - "$__mf" <<'PY'
+          import sys, xml.etree.ElementTree as ET
+          try:
+              root = ET.parse(sys.argv[1]).getroot()
+          except Exception:
+              sys.exit(0)
+          seen = set()
+          for el in root.iter('project'):
+              n = el.get('name')
+              if n and n not in seen:
+                  seen.add(n)
+                  print(n)
+          PY
+          )
+            fi
             if [ -z "$__all" ]; then
-              __all=$(repo forall -c 'echo "$REPO_PATH"' 2>/dev/null | sed 's/[[:space:]]*:.*$//' | grep -E '^[A-Za-z0-9._/@+-]+$' || true)
+              __all=$(repo list -p 2>/dev/null | sed 's/[[:space:]]*:.*$//' | grep -E '^[A-Za-z0-9._/@+-]+$' || true)
             fi
             echo "[phase_sync] project count: $(echo "$__all" | grep -c . || true)"
             if [ -z "$__all" ]; then
               echo "[phase_sync] WARN: empty project list, falling back to full sync"
               repo sync "$@"; return $?
             fi
-            __r=$(echo "$__all" | grep -E '^prebuilts/rust(/|$)' || true)
-            __c=$(echo "$__all" | grep -E '^prebuilts/clang(/|$)' || true)
-            __p=$(echo "$__all" | grep '^prebuilts/' | grep -vE '^prebuilts/(rust|clang)(/|$)' || true)
-            __n=$(echo "$__all" | grep -v '^prebuilts/' || true)
+            __r=$(echo "$__all" | grep -E '(^|/)prebuilts/rust$' || true)
+            __c=$(echo "$__all" | grep -E '(^|/)prebuilts/clang(/|$)' || true)
+            __p=$(echo "$__all" | grep -E '(^|/)prebuilts/' | grep -vE '(^|/)prebuilts/(rust|clang)(/|$)' || true)
+            __n=$(echo "$__all" | grep -vE '(^|/)prebuilts/' || true)
             __n1=$(echo "$__n" | sed -n '1~3p' || true)
             __n2=$(echo "$__n" | sed -n '2~3p' || true)
             __n3=$(echo "$__n" | sed -n '3~3p' || true)
@@ -279,6 +298,8 @@ jobs:
           # 再挤空间给 out/：cts / external/clang / external/conscrypt 与 recovery 编译无关
           # （clang 用到 llvm_tblgen；conscrypt 需要 prebuilts/sdk 的 API 追踪文件）
           rm -rf cts external/clang external/conscrypt || true
+          # rust 预编译只保留 linux 平台（构建在 linux-x86 上跑）
+          rm -rf prebuilts/rust/windows-x86 prebuilts/rust/darwin-x86 prebuilts/rust/linux-musl || true
           # 只保留 soong 默认 clang 版本；若识别不到默认版本则全部保留（宁多勿缺）
           CLANG_DIR="$WORKDIR/prebuilts/clang/host/linux-x86"
           DEF=$(grep -E 'DefaultVersion' "$WORKDIR/build/soong/cc/config/global.go" 2>/dev/null | grep -oE 'clang-r[0-9]+[a-z]?' | head -1 || true)
