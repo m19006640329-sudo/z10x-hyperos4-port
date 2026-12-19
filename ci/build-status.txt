@@ -1,14 +1,14 @@
-Sat Dec 19 18:09:47 UTC 2026
+Sat Dec 19 18:11:48 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   62G   11G  86% /
+/dev/root        73G   63G   11G  86% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4304         449          12        3182        3304
-Swap:          15359         259       15100
+Mem:            7937        3836        1501          12        2598        3773
+Swap:          15359         258       15101
 --- kernel ---
 --- build log tail ---
-[ 10% 3122/30660] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 38)
-[ 10% 3123/30660] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 38)
-[ 10% 3124/30660] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 38)
-[ 10% 3125/30660] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 38)
-[ 10% 3126/30660] //bionic/libm:libm generate stubs libm.map.txt (priority: 38)
+[ 11% 3527/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac.cpp (priority: 36)
+[ 11% 3528/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_key.cpp (priority: 36)
+[ 11% 3529/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_operation.cpp (priority: 36)
+[ 11% 3530/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/iso18033kdf.cpp (priority: 36)
+[ 11% 3531/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/kdf.cpp (priority: 36)
