@@ -1,14 +1,14 @@
-Sat Dec 19 20:15:07 UTC 2026
+Sat Dec 19 20:17:09 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   59G   14G  81% /
+/dev/root        73G   59G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4436         568          12        2932        3173
-Swap:          11263         255       11008
+Mem:            7937        4041        1380          13        2515        3567
+Swap:          11263         251       11012
 --- kernel ---
 --- build log tail ---
-[  5% 1666/30669] //external/rust/crates/protobuf-codegen:protoc-gen-rust rustc src/bin/protoc-gen-rust.rs [linux_glibc] (priority: 51)
-[  5% 1667/30669] host Prebuilt: protoc-gen-rust (/mnt/fox_14.1/out/host/linux-x86/obj/EXECUTABLES/protoc-gen-rust_intermediates/protoc-gen-rust) (priority: 50)
-[  5% 1668/30669] Install: /mnt/fox_14.1/out/host/linux-x86/bin/protoc-gen-rust (priority: 49)
-[  5% 1669/30669] //system/tools/aidl:libaidl-common clang++ aidl_to_ndk.cpp [linux_glibc] (priority: 49)
-[  5% 1670/30669] //system/tools/aidl:libaidl-common clang++ aidl_to_rust.cpp [linux_glibc] (priority: 49)
+[  8% 2603/30669] //system/tools/hidl:libhidl-gen clang++ Location.cpp [linux_glibc] (priority: 46)
+[  8% 2604/30669] //system/tools/hidl:libhidl-gen clang++ MemoryType.cpp [linux_glibc] (priority: 46)
+[  8% 2605/30669] //system/tools/hidl:libhidl-gen clang++ Method.cpp [linux_glibc] (priority: 46)
+[  8% 2606/30669] //system/tools/hidl:libhidl-gen clang++ NamedType.cpp [linux_glibc] (priority: 46)
+[  8% 2607/30669] //system/tools/hidl:libhidl-gen clang++ PointerType.cpp [linux_glibc] (priority: 46)
