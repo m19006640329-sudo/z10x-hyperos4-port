@@ -1,14 +1,14 @@
-Sat Dec 19 22:33:26 UTC 2026
+Sat Dec 19 22:35:28 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   13G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1402        2102          23        4431        6196
+Mem:            7937        1916        1539          23        4481        5681
 Swap:          11263        2879        8384
 --- kernel ---
 --- build log tail ---
-[ 35% 10875/30669] //system/libbase:libbase strip libbase.so (priority: 18)
-[ 35% 10876/30669] //frameworks/native/libs/binder:libbinder raw aidl.sbox.textproto (priority: 18)
-[ 35% 10877/30669] //frameworks/native/libs/binder/ndk:libbinder_ndk strip libbinder_ndk.so (priority: 18)
-[ 35% 10878/30669] Joining JSON objects into array /mnt/fox_14.1/out/soong/.intermediates/hidl_inheritance_hierarchy.json (priority: 18)
-[ 35% 10879/30669] //system/core/libprocessgroup/cgrouprc:libcgrouprc clang++ cgroup_controller.cpp (priority: 18)
+[ 36% 11160/30669] //system/extras/libfec:libfec clang++ fec_verity.cpp [arm] (priority: 18)
+[ 36% 11161/30669] //system/extras/libfec:libfec clang++ fec_process.cpp [arm] (priority: 18)
+[ 36% 11162/30669] //system/extras/libfec:libfec clang++ avb_utils.cpp [arm] (priority: 18)
+[ 36% 11163/30669] //system/extras/libfec:libfec clang++ fec_open.cpp (priority: 18)
+[ 36% 11164/30669] //system/extras/libfec:libfec clang++ fec_read.cpp (priority: 18)
