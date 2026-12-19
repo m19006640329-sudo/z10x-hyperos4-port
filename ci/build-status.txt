@@ -1,10 +1,10 @@
-Sat Dec 19 17:21:04 UTC 2026
+Sat Dec 19 17:23:07 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   58G   16G  80% /
+/dev/root        73G   58G   15G  80% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        7022         145          12         769         587
-Swap:          15359        2436       12923
+Mem:            7937        6882         374          12         681         727
+Swap:          15359        5598        9761
 --- kernel ---
 --- build log tail ---
 [ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
