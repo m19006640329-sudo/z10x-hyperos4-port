@@ -1,23 +1,23 @@
-Sat Dec 19 21:19:57 UTC 2026
+Sat Dec 19 21:21:38 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   52G   22G  71% /
+/dev/root        73G   52G   21G  72% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           1           0           5           6
+Mem:               7           0           1           0           6           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-94764  1.4 provjobd9958954
+94000  1.4 provjobd9958954
 44052  0.0 multipathd
-35068  124 git
-32584  0.1 Runner.Listener
-23576  0.4 Runner.Worker
+36208  0.1 Runner.Listener
+26056  0.4 Runner.Worker
 19800  0.0 php-fpm8.1
 19000  0.0 snapd
+16788  0.1 python3
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
 124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 355M	/mnt/fox_14.1/packages
+389M	/mnt/fox_14.1/vendor
 717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
@@ -67,10 +67,6 @@ Swap:              2           0           2
 11638:Repo command failed due to the following `SyncError` errors:
 11644:+155 additional errors...
 --- tail sync.log ---
-+155 additional errors...
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
@@ -97,3 +93,7 @@ Cloning into 'recovery'...
 -- Preparing for cloning the OrangeFox vendor tree ...
 -- Pulling the OrangeFox vendor tree ...
 Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Sat Dec 19 21:20:14 UTC 2026
+-- Start time=Sat Dec 19 20:58:51 UTC 2026
+-- Now, clone your device trees to the correct locations!
