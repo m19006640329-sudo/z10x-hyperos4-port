@@ -1,4 +1,4 @@
-Sat Dec 19 03:46:11 UTC 2026
+Sat Dec 19 03:48:16 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   58G   15G  80% /
                total        used        free      shared  buff/cache   available
@@ -6,13 +6,13 @@ Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-1618540 62.9 git
-84732  1.4 provjobd1372425
+92280  1.8 provjobd1372425
+78916 42.9 git
 44184  0.0 multipathd
-37060 33.4 git
-35872  0.2 Runner.Listener
-34096  0.7 Runner.Worker
-22992  0.0 dockerd
+43616  0.2 Runner.Listener
+34124  0.7 Runner.Worker
+25820  0.0 snapd
+21816  0.0 php-fpm8.1
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,9 +21,9 @@ Swap:              8           0           8
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-19G	/mnt/fox_14.1/prebuilts
+15G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-13G	/mnt/fox_14.1/.repo
+15G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
@@ -33,8 +33,8 @@ Swap:              8           0           8
 770M	/mnt/fox_14.1/prebuilts/build-tools
 2.5G	/mnt/fox_14.1/prebuilts/jdk
 2.6G	/mnt/fox_14.1/prebuilts/misc
+3.4G	/mnt/fox_14.1/prebuilts/clang
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-8.0G	/mnt/fox_14.1/prebuilts/clang
 --- log errors ---
 --- tail sync.log ---
 ./orangefox_sync.sh, v20261210_v2
