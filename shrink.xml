@@ -62,7 +62,6 @@
   <remove-project path="external/python/six" />
   <remove-project path="external/python/timeout-decorator" />
   <remove-project path="external/python/typing" />
-  <remove-project path="external/rappor" />
   <remove-project path="external/roboto-fonts" />
   <remove-project path="external/sandboxed-api" />
   <remove-project path="external/sdv/vsomeip" />
