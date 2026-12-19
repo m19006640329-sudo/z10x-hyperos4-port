@@ -1,0 +1,137 @@
+=== unsupportedappusage refs (bp/mk) ===
+./frameworks/opt/telephony/Android.bp:95:        "unsupportedappusage",
+./frameworks/opt/telephony/tests/telephonytests/Android.bp:27:        "unsupportedappusage",
+./frameworks/opt/net/ims/Android.bp:47:        "unsupportedappusage",
+./frameworks/base/location/Android.bp:30:        "unsupportedappusage", // for android.compat.annotation.UnsupportedAppUsage
+./frameworks/base/Android.bp:400:        "unsupportedappusage",
+./frameworks/base/Android.bp:639:        "unsupportedappusage",
+./frameworks/base/test-base/hiddenapi/Android.bp:40:        "unsupportedappusage",
+./frameworks/base/cmds/uiautomator/library/Android.bp:34:        "unsupportedappusage",
+./frameworks/base/test-mock/Android.bp:44:        "unsupportedappusage",
+./frameworks/base/tests/TelephonyCommonTests/Android.bp:56:        "unsupportedappusage",
+./frameworks/base/core/tests/fuzzers/java_service_fuzzer/Android.bp:35:        "unsupportedappusage",
+./frameworks/base/core/tests/fuzzers/ParcelFuzzer/Android.bp:27:        "unsupportedappusage",
+./frameworks/base/core/java/Android.bp:176:    libs: ["unsupportedappusage"],
+./frameworks/base/core/java/android/service/wallpaper/Android.bp:19:    libs: ["unsupportedappusage"],
+./frameworks/base/nfc/Android.bp:40:        "unsupportedappusage", // for android.compat.annotation.UnsupportedAppUsage
+./frameworks/base/api/ApiDocs.bp:160:        "unsupportedappusage",
+./frameworks/base/apex/jobscheduler/framework/Android.bp:37:        "unsupportedappusage",
+./frameworks/base/apex/jobscheduler/service/Android.bp:27:        "unsupportedappusage",
+./frameworks/base/packages/SettingsProvider/Android.bp:32:        "unsupportedappusage",
+./frameworks/base/packages/SettingsProvider/Android.bp:74:        "unsupportedappusage",
+./frameworks/libs/gsma_services/satellite_client/Android.bp:18:        "unsupportedappusage",
+./frameworks/libs/modules-utils/java/com/android/internal/util/Android.bp:25:        "unsupportedappusage",
+./frameworks/libs/modules-utils/java/com/android/internal/util/Android.bp:38:        "unsupportedappusage",
+./frameworks/libs/modules-utils/java/com/android/internal/util/Android.bp:49:        "unsupportedappusage",
+./libcore/JavaLibrary.bp:237:        "unsupportedappusage-annotation-processor",
+./libcore/JavaLibrary.bp:443:    plugins: ["unsupportedappusage-annotation-processor"],
+./packages/modules/Bluetooth/android/app/Android.bp:49:    libs: ["unsupportedappusage"],
+./packages/modules/Bluetooth/android/app/Android.bp:251:        "unsupportedappusage",
+./packages/modules/Bluetooth/framework/Android.bp:35:        "unsupportedappusage", // for android.compat.annotation.UnsupportedAppUsage
+./packages/modules/Permission/framework-s/Android.bp:50:        "unsupportedappusage",
+./packages/modules/Scheduling/service/Android.bp:62:        "unsupportedappusage",
+./packages/modules/AdServices/adservices/clients/Android.bp:45:        "unsupportedappusage", // for android.compat.annotation.UnsupportedAppUsage
+./packages/modules/Wifi/framework/Android.bp:114:        "unsupportedappusage", // for android.compat.annotation.UnsupportedAppUsage
+./packages/modules/Wifi/service/Android.bp:69:        "unsupportedappusage",
+./packages/modules/Connectivity/Tethering/Android.bp:45:        "unsupportedappusage",
+./packages/modules/Connectivity/service-t/Android.bp:65:        "unsupportedappusage",
+./packages/modules/Connectivity/framework-t/Android.bp:58:        "unsupportedappusage",
+./packages/modules/Connectivity/framework/Android.bp:104:        "unsupportedappusage",
+./packages/modules/Connectivity/service/Android.bp:179:        "unsupportedappusage",
+./packages/modules/Connectivity/tools/Android.bp:44:    libs: ["unsupportedappusage"],
+=== UnsupportedAppUsage.java ===
+=== 'enabled: false' occurrences in bp (first 60 lines) ===
+./art/build/Android.bp:100:    enabled: false,
+./art/build/Android.bp:211:            enabled: false,
+./art/build/Android.bp:218:            enabled: false,
+./art/build/Android.bp:356:            enabled: false,
+./art/build/Android.bp-387-    name: "art_module_source_build_defaults",
+./art/build/Android.bp:393:    enabled: false,
+./art/build/Android.bp:403:            enabled: false,
+./art/build/Android.bp-409-    name: "art_module_source_build_java_defaults",
+./art/build/Android.bp:415:    enabled: false,
+./art/build/Android.bp:423:            enabled: false,
+./art/build/Android.bp-429-    name: "art_module_source_build_genrule_defaults",
+./art/build/Android.bp:435:    enabled: false,
+./art/build/Android.bp:443:            enabled: false,
+./art/build/Android.bp-449-    name: "art_module_source_build_prebuilt_defaults",
+./art/build/Android.bp:455:    enabled: false,
+./art/build/Android.bp:463:            enabled: false,
+./art/build/sdk/Android.bp-43-    name: "art-module-sdk",
+./art/build/sdk/Android.bp:47:    enabled: false,
+./art/build/sdk/Android.bp:140:            enabled: false,
+./art/build/sdk/Android.bp:143:            enabled: false,
+./art/build/sdk/Android.bp-150-    name: "art-module-host-exports",
+./art/build/sdk/Android.bp:154:    enabled: false,
+./art/build/sdk/Android.bp:192:            enabled: false,
+./art/build/sdk/Android.bp:195:            enabled: false,
+./art/build/sdk/Android.bp:198:            enabled: false,
+./art/build/sdk/Android.bp-205-    name: "art-module-test-exports",
+./art/build/sdk/Android.bp:208:    enabled: false,
+./art/build/apex/Android.bp-172-    name: "com.android.art-base-defaults",
+./art/build/apex/Android.bp:175:    enabled: false,
+./art/build/apex/Android.bp:187:            enabled: false,
+./art/build/apex/Android.bp-424-    name: "art-check-apex-gen-fakebin-defaults",
+./art/build/apex/Android.bp:429:    enabled: false,
+./art/build/apex/Android.bp:438:            enabled: false, // No python3.
+./art/dexlayout/Android.bp:96:                enabled: false,
+./art/dexlayout/Android.bp:212:            enabled: false,
+./art/dexopt_chroot_setup/binder/Android.bp:40:            enabled: false,
+./art/oatdump/Android.bp:152:            enabled: false,
+./art/libdexfile/Android.bp:205:                enabled: false,
+./art/libdexfile/Android.bp:260:                enabled: false,
+./art/libdexfile/Android.bp:588:    enabled: false,
+./art/profman/Android.bp:156:            enabled: false,
+./art/profman/Android.bp-166-    name: "profman_headers",
+./art/profman/Android.bp:172:            enabled: false,
+./art/dex2oat/Android.bp:356:            enabled: false,
+./art/libprofile/Android.bp:126:                enabled: false,
+./art/dt_fd_forward/Android.bp:68:            enabled: false,
+./art/perfetto_hprof/Android.bp:66:            enabled: false,
+./art/adbconnection/Android.bp:49:            enabled: false,
+./art/artd/binder/Android.bp:40:            enabled: false,
+./art/dexlist/Android.bp:53:            enabled: false,
+./art/libartbase/Android.bp:220:                enabled: false,
+./art/libartbase/Android.bp:245:                enabled: false,
+./art/tools/Android.bp-60-    name: "art-script",
+./art/tools/Android.bp:66:    enabled: false,
+./art/tools/Android.bp:87:            enabled: false,
+./art/tools/Android.bp:94:            enabled: false,
+./art/tools/Android.bp:114:            enabled: false,
+./art/tools/Android.bp-120-    name: "check_cfi",
+./art/tools/Android.bp:123:    enabled: false,
+./art/tools/Android.bp:153:            enabled: false,
+=== icu4j / icu_aconfig_flags_lib refs ===
+./system/timezone/input_tools/android/telephonylookup_generator/Android.bp:39:        "icu4j",
+./system/timezone/input_tools/android/tzlookup_generator/Android.bp:39:        "icu4j",
+./bootable/recovery/tools/image_generator/Android.bp:31:        "icu4j",
+./external/icu/Android.bp:97:    name: "icu_aconfig_flags_lib",
+./external/icu/android_icu4j/Android.bp:108:        "icu_aconfig_flags_lib",
+./external/icu/android_icu4j/Android.bp:211:        "icu_aconfig_flags_lib",
+./external/icu/icu4j/Android.bp:63:    name: "icu4j",
+./external/icu/icu4j/Android.bp:82:        "icu_aconfig_flags_lib",
+./external/icu/icu4j/Android.bp:130:        "icu4j",
+./external/icu/icu4j/Android.bp:197:    static_libs: ["icu4j"],
+./external/icu/tools/srcgen/Android.bp:35:        "icu4j",
+=== files referencing framework-annotations-lib ===
+./art/build/apex/Android.bp
+./art/libartservice/service/Android.bp
+./frameworks/base/Android.bp
+./frameworks/base/services/tests/apexsystemservices/services/Android.bp
+./frameworks/base/test-mock/Android.bp
+./frameworks/base/errorprone/Android.bp
+./frameworks/base/api/StubLibraries.bp
+./frameworks/base/tools/lint/global/integration_tests/Android.bp
+./frameworks/libs/gsma_services/satellite_client/Android.bp
+./frameworks/libs/modules-utils/javatests/android/annotation/Android.bp
+./frameworks/libs/modules-utils/javatests/com/android/internal/annotations/Android.bp
+./frameworks/libs/modules-utils/java/Android.bp
+./frameworks/libs/modules-utils/java/com/android/internal/logging/Android.bp
+./frameworks/libs/modules-utils/java/com/android/modules/utils/testing/Android.bp
+./frameworks/libs/modules-utils/java/com/android/modules/utils/Android.bp
+./packages/modules/Media/apex/framework/Android.bp
+./packages/modules/ImsMedia/framework/Android.bp
+./packages/modules/StatsD/service/Android.bp
+./packages/modules/Bluetooth/android/app/Android.bp
+./packages/modules/Bluetooth/framework/Android.bp
+=== java_sdk_library named modules with sdk_version none in frameworks/base ===
