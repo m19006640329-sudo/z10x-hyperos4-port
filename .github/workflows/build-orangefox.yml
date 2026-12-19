@@ -354,17 +354,41 @@ jobs:
           python3 device/vivo/pd2445/patches/apply_haptics_patch.py \
             "$WORKDIR/bootable/recovery" \
             "$WORKDIR/device/vivo/pd2445/patches/0001-minuitwrp-skip-unavailable-aidl-haptics.patch" || true
-          # 文档模块（BUILD_DROIDDOC）在 soong 分析阶段会 panic（缺少 doclava/metalava 资源 ->
-          # rule_builder paths cannot be nil），而 vendor_boot 完全不需要它们：直接改名禁用。
+          # 文档模块（droiddoc）在 soong 分析阶段会 panic（rule_builder paths cannot be nil），
+          # vendor_boot 完全不需要：bp 里的 droiddoc 块加 enabled:false，Android.mk 的改名。
+          # 注意：frameworks/base/api/Android.bp 用 build=["ApiDocs.bp"] 引入，文件名不是 Android.bp。
           python3 - <<'EOD'
           import re, subprocess
-          files = subprocess.run(['grep','-rl','BUILD_DROIDDOC','--include=Android.mk','.'],
-                                 capture_output=True, text=True).stdout.split()
+
+          def grep(*args):
+              return subprocess.run(['grep', '-rl', '-E'] + list(args) + ['.'],
+                                    capture_output=True, text=True).stdout.split()
+
+          p_block = re.compile(r'^(\s*)droiddoc\s*\{\s*$')
+          p_name = re.compile(r'^(\s*)name:\s*"[^"]+",?\s*$')
+          changed = 0
+          for path in grep(r'^\s*droiddoc\s*\{', '--include=*.bp'):
+              lines = open(path, encoding='utf-8', errors='replace').read().split('\n')
+              out, in_doc, done = [], False, False
+              for ln in lines:
+                  out.append(ln)
+                  if p_block.match(ln):
+                      in_doc = True
+                      continue
+                  if in_doc and p_name.match(ln):
+                      out.append(p_name.match(ln).group(1) + 'enabled: false,')
+                      in_doc = False
+                      done = True
+              if done:
+                  open(path, 'w', encoding='utf-8').write('\n'.join(out))
+                  changed += 1
+                  print('[nodoc] droiddoc -> enabled:false in %s' % path)
+
           p_clear = re.compile(r'^\s*include \$\(CLEAR_VARS\)')
           p_mod = re.compile(r'^(\s*)LOCAL_MODULE\s*:=\s*(\S+)\s*$')
           p_doc = re.compile(r'^\s*include \$\(BUILD_DROIDDOC\)')
-          changed = 0
-          for path in files:
+          for path in subprocess.run(['grep', '-rl', 'BUILD_DROIDDOC', '--include=Android.mk', '.'],
+                                     capture_output=True, text=True).stdout.split():
               lines = open(path, encoding='utf-8', errors='replace').read().split('\n')
               mod_idx, dirty, blocks = None, False, 0
               for i, ln in enumerate(lines):
@@ -462,7 +486,7 @@ jobs:
               break
             fi
             echo "panicking module: $MOD"
-            BP=$(grep -rl "name: \"$MOD\"" --include=Android.bp . 2>/dev/null | head -1 || true)
+            BP=$(grep -rl "name: \"$MOD\"" --include=*.bp . 2>/dev/null | head -1 || true)
             if [ -z "$BP" ]; then
               MK=$(grep -rl "LOCAL_MODULE := $MOD\$" --include=Android.mk . 2>/dev/null | head -1 || true)
               if [ -n "$MK" ]; then
