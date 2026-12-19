@@ -1,4 +1,4 @@
-free / = 56553 MB, /mnt = 56553 MB
+free / = 56556 MB, /mnt = 56556 MB
 WORKDIR=/mnt/fox_14.1
 
 Filesystem       Size  Used Avail Use% Mounted on
