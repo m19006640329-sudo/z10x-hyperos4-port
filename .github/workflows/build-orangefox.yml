@@ -66,8 +66,8 @@ jobs:
 
       - name: Setup swap (2G)
         run: |
-          # 7.9G 内存编 AOSP 14 非常吃紧（soong 分析 + 并发编译），加 6G swap 兜底
-          sudo fallocate -l 6G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=6144
+          # 7.9G 内存编 AOSP 14 非常吃紧（soong 分析峰值 ~16G），加 14G swap 兜底
+          sudo fallocate -l 14G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=14336
           sudo chmod 600 /swapfile_build
           sudo mkswap /swapfile_build
           sudo swapon /swapfile_build
@@ -422,7 +422,7 @@ jobs:
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
           export GOGC=20
-          export GOMAXPROCS=4
+          export GOMAXPROCS=2
           export _JAVA_OPTIONS="-Xmx4g"
           if [ "$PERM" = "true" ]; then
             export PD2445_RECOVERY_PERMISSIVE=true
