@@ -1,18 +1,18 @@
-Sat Dec 19 03:48:16 UTC 2026
+Sat Dec 19 03:50:00 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   58G   15G  80% /
+/dev/root        73G   62G   11G  86% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-92280  1.8 provjobd1372425
-78916 42.9 git
+1234008 62.2 git
+92196  1.7 provjobd1372425
+45916  0.2 Runner.Listener
 44184  0.0 multipathd
-43616  0.2 Runner.Listener
-34124  0.7 Runner.Worker
-25820  0.0 snapd
-21816  0.0 php-fpm8.1
+37016  0.6 Runner.Worker
+22716  0.0 snapd
+21204  0.0 php-fpm8.1
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,16 +21,16 @@ Swap:              8           0           8
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-15G	/mnt/fox_14.1/prebuilts
+16G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 15G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
-24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
 383M	/mnt/fox_14.1/prebuilts/tools
 602M	/mnt/fox_14.1/prebuilts/go
 770M	/mnt/fox_14.1/prebuilts/build-tools
+1.6G	/mnt/fox_14.1/prebuilts/rust
 2.5G	/mnt/fox_14.1/prebuilts/jdk
 2.6G	/mnt/fox_14.1/prebuilts/misc
 3.4G	/mnt/fox_14.1/prebuilts/clang
