@@ -1,14 +1,14 @@
-Sat Dec 19 22:13:14 UTC 2026
+Sat Dec 19 22:15:15 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   14G  82% /
+/dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2453         759          17        4724        5151
-Swap:          11263        2145        9118
+Mem:            7937        1749        1301          17        4886        5855
+Swap:          11263        2380        8883
 --- kernel ---
 --- build log tail ---
-[ 14% 4563/30669] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc] (priority: 30)
-[ 14% 4564/30669] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp (priority: 30)
-[ 14% 4565/30669] //external/rust/crates/bitflags:libbitflags rustc src/lib.rs [linux_glibc] (priority: 30)
-[ 14% 4566/30669] //bionic/libc:libc strip libc.so (priority: 30)
-[ 14% 4567/30669] //external/rust/crates/cexpr:libcexpr rustc src/lib.rs [linux_glibc] (priority: 30)
+[ 17% 5445/30669] //external/scudo:libscudo clang++ standalone/flags_parser.cpp (priority: 29)
+[ 17% 5446/30669] //external/scudo:libscudo clang++ standalone/linux.cpp (priority: 29)
+[ 17% 5447/30669] //external/scudo:libscudo clang++ standalone/mem_map.cpp (priority: 29)
+[ 17% 5448/30669] //external/scudo:libscudo clang++ standalone/mem_map_linux.cpp (priority: 29)
+[ 17% 5449/30669] //external/scudo:libscudo clang++ standalone/release.cpp (priority: 29)
