@@ -1,14 +1,14 @@
-Sat Dec 19 22:45:34 UTC 2026
+Sat Dec 19 22:47:35 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   12G  85% /
+/dev/root        73G   62G   12G  85% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1416        1424          26        5096        6179
-Swap:          11263        2869        8394
+Mem:            7937         447        2302          26        5187        7148
+Swap:          11263         205       11058
 --- kernel ---
 --- build log tail ---
-[ 42% 12916/30669] //external/zstd:libzstd clang lib/compress/zstd_ldm.c (priority: 16)
-[ 42% 12917/30669] //external/zstd:libzstd clang lib/compress/zstd_opt.c (priority: 16)
-[ 42% 12918/30669] //external/zstd:libzstd clang lib/compress/zstd_preSplit.c (priority: 16)
-[ 42% 12919/30669] //external/zstd:libzstd clang lib/compress/zstdmt_compress.c (priority: 16)
-[ 42% 12920/30669] //external/zstd:libzstd clang lib/compress/zstd_lazy.c (priority: 16)
+echo "module icu_aconfig_flags_lib missing dependencies: unsupportedappusage-sdk-none" && false
+module icu_aconfig_flags_lib missing dependencies: unsupportedappusage-sdk-none
+[ 42% 13186/30669] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/MappedImage.cpp [arm] (priority: 15)
+ninja: build stopped: subcommand failed.
+22:46:46 ninja failed with: exit status 1
