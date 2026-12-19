@@ -1,14 +1,14 @@
-Sat Dec 19 15:04:21 UTC 2026
+Sat Dec 19 15:06:23 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   61G   13G  84% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3547        1143          13        3246        4061
-Swap:          15359         241       15118
+Mem:            7937         414        4211          13        3311        7193
+Swap:          15359         232       15127
 --- kernel ---
 --- build log tail ---
-/mnt/fox_14.1/out/build-fox_pd2445-package.ninja is missing, regenerating...
-[ 99% 1211/1213] initializing packaging system ...
 [ 99% 1212/1213] including distdir.mk ...
 [100% 1213/1213] writing packaging rules ...
 Starting ninja...
+FAILED: ninja: 'prebuilts/clang-tools/linux-x86/bin/header-abi-dumper', needed by '/mnt/fox_14.1/out/soong/.intermediates/system/core/libcutils/libcutils/android_vendor_arm64_armv8-a_static_lto-none/obj/system/core/libcutils/config_utils.sdump', missing and no known rule to make it
+15:04:24 ninja failed with: exit status 1
