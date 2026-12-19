@@ -1,14 +1,14 @@
-Sat Dec 19 13:54:39 UTC 2026
+Sat Dec 19 13:56:40 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3631        3213          10        1091        3718
-Swap:          15359         252       15107
+Mem:            7937         434        6203          13        1299        7173
+Swap:          15359         236       15123
 --- kernel ---
 --- build log tail ---
-/mnt/fox_14.1/out/build-fox_pd2445.ninja is missing, regenerating...
-[100% 1161/1161] initializing legacy Make module parser ...
-device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
-[ 96% 1162/1210] including /mnt/fox_14.1/out/soong/installs-fox_pd2445.mk ...
-[ 96% 1163/1210] including /mnt/fox_14.1/out/soong/Android-fox_pd2445.mk ...
+build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/bin/test-utils-script has no license metadata
+[100% 1210/1210] writing legacy Make module rules ...
+FAILED: 
+build/make/core/tasks/tools/compatibility.mk:85: error: writing to readonly directory: "/lib/libbase.so"
+13:55:00 ckati failed with: exit status 1
