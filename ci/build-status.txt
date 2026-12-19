@@ -1,14 +1,14 @@
-Sat Dec 19 20:27:15 UTC 2026
+Sat Dec 19 20:29:17 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        4273        1528          16        2135        3331
-Swap:          11263         242       11021
+Mem:            7937        4273        1255          16        2408        3332
+Swap:          11263         241       11022
 --- kernel ---
 --- build log tail ---
-[ 22% 6982/30669] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp (priority: 26)
-[ 22% 6983/30669] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp (priority: 26)
-[ 22% 6984/30669] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp (priority: 26)
-[ 22% 6985/30669] //system/libhidl:libhidlbase clang++ transport/Static.cpp (priority: 26)
-[ 22% 6986/30669] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp (priority: 26)
+[ 26% 8259/30669] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp (priority: 23)
+[ 26% 8260/30669] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp (priority: 23)
+[ 26% 8261/30669] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp (priority: 23)
+[ 26% 8262/30669] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp (priority: 23)
+[ 26% 8263/30669] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp (priority: 23)
