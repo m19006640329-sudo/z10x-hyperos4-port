@@ -1,14 +1,14 @@
-Sat Dec 19 20:09:03 UTC 2026
+Sat Dec 19 20:11:05 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   58G   16G  79% /
+/dev/root        73G   59G   15G  81% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3625        3033          10        1278        3986
-Swap:          11263         260       11003
+Mem:            7937        3833        1650           9        2452        3779
+Swap:          11263         264       10999
 --- kernel ---
 --- build log tail ---
-device/vivo/pd2445/BoardConfig.mk:19: warning: TARGET_USES_64_BIT_BINDER has been deprecated. All devices use 64-bit binder by default now. Uses of TARGET_USES_64_BIT_BINDER should be removed..
-[ 96% 1162/1210] including /mnt/fox_14.1/out/soong/installs-fox_pd2445.mk ...
-[ 96% 1163/1210] including /mnt/fox_14.1/out/soong/Android-fox_pd2445.mk ...
-[ 96% 1164/1210] including art/Android.mk ...
-[ 96% 1165/1210] including bionic/Android.mk ...
+[  4% 1399/30669] //system/logging/liblog:liblog clang++ properties.cpp (priority: 54)
+[  4% 1400/30669] //system/logging/liblog:liblog clang++ logprint.cpp (priority: 54)
+[  4% 1401/30669] //system/logging/liblog:liblog clang++ log_time.cpp (priority: 54)
+[  4% 1402/30669] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 54)
+[  4% 1403/30669] //system/logging/liblog:liblog clang++ event_tag_map.cpp (priority: 54)
