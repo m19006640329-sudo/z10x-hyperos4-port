@@ -1,14 +1,14 @@
-Sat Dec 19 18:54:15 UTC 2026
+Sat Dec 19 18:56:16 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   65G  8.0G  89% /
+/dev/root        73G   65G  7.9G  90% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2456         316          20        5164        5145
-Swap:          15359        2287       13072
+Mem:            7937         464        2165          20        5306        7137
+Swap:          15359         229       15130
 --- kernel ---
 --- build log tail ---
-[ 54% 16604/30660] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so (priority: 13)
-[ 54% 16605/30660] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so [arm] (priority: 13)
-[ 54% 16606/30660] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so (priority: 13)
-[ 54% 16607/30660] //system/core/libusbhost:libusbhost strip libusbhost.so [arm] (priority: 13)
-[ 54% 16608/30660] //system/core/libvendorsupport:libvendorsupport strip libvendorsupport.so (priority: 13)
+echo "module icu4j missing dependencies: prebuilts/jdk/jdk8/linux-x86/jre/lib/jce.jar, prebuilts/jdk/jdk8/linux-x86/jre/lib/rt.jar" && false
+module icu4j missing dependencies: prebuilts/jdk/jdk8/linux-x86/jre/lib/jce.jar, prebuilts/jdk/jdk8/linux-x86/jre/lib/rt.jar
+[ 55% 16976/30660] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/stack_trace_compressor.cpp (priority: 12)
+ninja: build stopped: subcommand failed.
+18:55:38 ninja failed with: exit status 1
