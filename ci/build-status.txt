@@ -1,14 +1,14 @@
-Sat Dec 19 22:07:11 UTC 2026
+Sat Dec 19 22:09:12 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2502        1130          14        4304        5105
-Swap:          11263        1651        9612
+Mem:            7937        3216         256          16        4463        4388
+Swap:          11263        2149        9114
 --- kernel ---
 --- build log tail ---
-[  9% 2912/30669] //system/libbase:libbase strip libbase.so [arm] (priority: 39)
-[  9% 2913/30669] //frameworks/native/libs/binder:libbinder generate toc libbinder.so (priority: 39)
-[  9% 2914/30669] //prebuilts/rust:libstd rustc linux-x86/1.75.0/src/stdlibs/library/std/src/lib.rs [arm] (priority: 41)
-[  9% 2915/30669] //frameworks/native/libs/binder/ndk:libbinder_ndk clang++ ibinder.cpp (priority: 39)
-[  9% 2916/30669] //external/rust/crates/thiserror:libthiserror rustc src/lib.rs [arm] (priority: 40)
+[ 10% 3122/30669] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 38)
+[ 10% 3123/30669] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 38)
+[ 10% 3124/30669] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 38)
+[ 10% 3125/30669] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 38)
+[ 10% 3126/30669] //bionic/libm:libm generate stubs libm.map.txt (priority: 38)
