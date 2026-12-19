@@ -1,38 +1,35 @@
-Sat Dec 19 06:13:04 UTC 2026
+Sat Dec 19 06:14:39 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   61G   13G  84% /
+/dev/root        73G   69G  3.9G  95% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-92368  1.1 provjobd3611829
-68392 20.7 git
-45292  0.1 Runner.Listener
+983588 17.7 git
+93884  1.1 provjobd3611829
+49544  0.4 Runner.Worker
+47160  0.1 Runner.Listener
 44016  0.0 multipathd
-41672 42.0 git
-41408 43.9 git
-40704  0.4 Runner.Worker
+34656  0.2 python3
+31352  0.0 python3
 --- du top ---
-25G	/mnt/fox_14.1/prebuilts
+34G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
 13G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
+383M	/mnt/fox_14.1/prebuilts/tools
 602M	/mnt/fox_14.1/prebuilts/go
 770M	/mnt/fox_14.1/prebuilts/build-tools
-1.1G	/mnt/fox_14.1/prebuilts/jdk
+2.5G	/mnt/fox_14.1/prebuilts/jdk
+2.6G	/mnt/fox_14.1/prebuilts/misc
+4.1G	/mnt/fox_14.1/prebuilts/sdk
 9.9G	/mnt/fox_14.1/prebuilts/rust
 13G	/mnt/fox_14.1/prebuilts/clang
 --- log errors ---
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
 -- Initialising the twrp-14 minimal manifest repo ...
 
 repo has been initialized in /mnt/fox_14.1
@@ -55,3 +52,11 @@ Filesystem      Size  Used Avail Use% Mounted on
 13G	prebuilts/clang
 8.1G	.repo
 [phase_sync] syncing 10 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   70G  3.2G  96% /
+9.9G	prebuilts/rust
+13G	prebuilts/clang
+13G	.repo
+[phase_sync] syncing 162 projects
