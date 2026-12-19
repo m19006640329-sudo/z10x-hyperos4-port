@@ -302,7 +302,7 @@ jobs:
           cd "$WORKDIR"
           export ALLOW_MISSING_DEPENDENCIES=true
           export LC_ALL=C
-          export GOGC=50
+          export GOGC=20
           export GOMAXPROCS=4
           export _JAVA_OPTIONS="-Xmx4g"
           if [ "$PERM" = "true" ]; then
@@ -329,7 +329,9 @@ jobs:
             {
               date
               df -h "$WORKDIR" | tail -2
-              free -g | head -2
+              free -m | head -3
+              echo '--- kernel ---'
+              sudo dmesg 2>/dev/null | grep -iE 'killed process|out of memory|oom' | tail -5 || true
               echo '--- build log tail ---'
               tail -5 "$HOME/build.log"
             } > "$WT/ci/build-status.txt" 2>/dev/null
