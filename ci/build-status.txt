@@ -1,14 +1,14 @@
-Sat Dec 19 18:11:48 UTC 2026
+Sat Dec 19 18:13:49 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   63G   11G  86% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3836        1501          12        2598        3773
+Mem:            7937        3818        1341          12        2777        3791
 Swap:          15359         258       15101
 --- kernel ---
 --- build log tail ---
-[ 11% 3527/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac.cpp (priority: 36)
-[ 11% 3528/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_key.cpp (priority: 36)
-[ 11% 3529/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/hmac_operation.cpp (priority: 36)
-[ 11% 3530/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/iso18033kdf.cpp (priority: 36)
-[ 11% 3531/30660] //system/keymaster:libkeymaster_portable clang++ km_openssl/kdf.cpp (priority: 36)
+[ 14% 4561/30660] //system/libbase:libbase strip libbase.so (priority: 30)
+[ 14% 4562/30660] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp (priority: 30)
+[ 14% 4563/30660] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc] (priority: 30)
+[ 14% 4564/30660] //frameworks/native/libs/binder:libbinder strip libbinder.so [arm] (priority: 30)
+[ 14% 4565/30660] //bionic/libc:libc strip libc.so (priority: 30)
