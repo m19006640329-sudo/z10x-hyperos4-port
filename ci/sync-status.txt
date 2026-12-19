@@ -1,23 +1,23 @@
-Sat Dec 19 12:11:39 UTC 2026
+Sat Dec 19 12:13:16 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   23G  69% /
+/dev/root        73G   51G   23G  70% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           2           0           4           6
+Mem:               7           0           2           0           5           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-91952  1.0 provjobd3975072
-44608  0.1 Runner.Listener
+91700  1.0 provjobd3975072
+45060  0.1 Runner.Listener
 44048  0.0 multipathd
-35476  181 git
-32532  0.3 Runner.Worker
+35136  0.3 Runner.Worker
 23296  0.0 php-fpm8.1
-20596  0.0 snapd
+20604  0.0 snapd
+20216  0.1 python3
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
 124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 355M	/mnt/fox_14.1/packages
+389M	/mnt/fox_14.1/vendor
 717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
@@ -67,15 +67,6 @@ Swap:              2           0           2
 11348:Repo command failed due to the following `SyncError` errors:
 11354:+154 additional errors...
 --- tail sync.log ---
-platform/packages/modules/AdServices checkout 50c6b795de14812a67eca6a83cb50ac7e74a0a2e 
-platform/system/unwinding checkout 8e95104a4f5a56a023b460dc90cc702251bfa1f0 
-android_external_icu checkout ac1ccb521023c03a2dcc4b8be4dd4dc15d7224b4 
-platform/art checkout 842b5cbd6e02232a3c407a98271a525f5e8aaf84 
-android_system_update_engine checkout 14f6fac900fb4b242be7bb68ff778e0d97c33829 
-+154 additional errors...
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
@@ -97,3 +88,12 @@ Cloning into 'external/se_omapi'...
 -- Moving the TWRP recovery sources to /tmp
 -- Pulling the OrangeFox recovery sources ...
 Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Sat Dec 19 12:11:57 UTC 2026
+-- Start time=Sat Dec 19 11:44:48 UTC 2026
+-- Now, clone your device trees to the correct locations!
