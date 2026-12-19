@@ -435,24 +435,21 @@ jobs:
             export PD2445_RECOVERY_PERMISSIVE=true
           fi
           # soong 分析峰值 ~16G，物理 7.9G 不够：树已同步完，这里才建 swap，避免和 rust 同步抢磁盘
+          # 12G -> 8G：磁盘在 55% 时已到 90%，swap 少占 4G 给 out/
           if ! swapon --show 2>/dev/null | grep -q swapfile_build; then
-            sudo fallocate -l 12G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=12288
+            sudo fallocate -l 8G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=8192
             sudo chmod 600 /swapfile_build
             sudo mkswap /swapfile_build >/dev/null
             sudo swapon /swapfile_build
-            echo "swap enabled: 12G"
+            echo "swap enabled: 8G"
           fi
           free -h; df -h "$WORKDIR"
           source device/vivo/pd2445/fox_pd2445.sh
           source build/envsetup.sh
           lunch fox_pd2445-ap2a-eng || lunch fox_pd2445-eng
-          # out/ 空间不足时先腾地方（jdk 预编译只与 java 模块有关，本目标全是 native）
+          # out/ 空间不足时先腾地方：prebuilts/jdk 现在不能删（icu4j 等 java 模块要 jdk8 的 rt.jar/jce.jar）
           AVAIL=$(df -BM --output=avail "$WORKDIR" | tail -1 | tr -dc '0-9')
           echo "free before build: ${AVAIL} MB"
-          if [ -n "$AVAIL" ] && [ "$AVAIL" -lt 9000 ] && [ -d prebuilts/jdk ]; then
-            echo "freeing prebuilts/jdk to make room for out/"
-            rm -rf prebuilts/jdk || true
-          fi
           df -h "$WORKDIR"
           WT="$GITHUB_WORKSPACE/device_tree"
           git -C "$WT" config user.name ci
