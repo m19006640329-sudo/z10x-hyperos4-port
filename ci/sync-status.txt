@@ -1,29 +1,29 @@
-Sat Dec 19 17:12:06 UTC 2026
+Sat Dec 19 17:13:58 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   24G  68% /
+/dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           7           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-2265276 44.9 git
-95788  0.9 provjobd2023166
-55268  0.1 Runner.Listener
+3118712 42.5 git
+88152  1.2 provjobd2023166
+54900  0.4 Runner.Worker
+45592  0.1 Runner.Listener
 44016  0.0 multipathd
-41964  0.4 Runner.Worker
-38224  0.1 python3
-32552  0.0 python3
+36968  0.0 python3
+32292  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-23G	/mnt/fox_14.1/prebuilts
+22G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-5.1G	/mnt/fox_14.1/.repo
+5.7G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 195M	/mnt/fox_14.1/prebuilts/gcc
 383M	/mnt/fox_14.1/prebuilts/tools
@@ -34,36 +34,66 @@ Swap:              2           0           2
 2.6G	/mnt/fox_14.1/prebuilts/misc
 3.4G	/mnt/fox_14.1/prebuilts/clang
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-7.7G	/mnt/fox_14.1/prebuilts/rust
+6.4G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+4822:error: The following untracked working tree files would be overwritten by checkout:
+4922:	common/error.h
+4923:	common/error_code.h
+4924:	common/error_code_utils.cc
+4925:	common/error_code_utils.h
+4964:error: system/update_engine/: android_system_update_engine checkout 14f6fac900fb4b242be7bb68ff778e0d97c33829
+4965:error: The following untracked working tree files would be overwritten by checkout:
+5075:error: external/bazelbuild-kotlin-rules/: platform/external/bazelbuild-kotlin-rules checkout 3a22c0a33dd99bcca39a024d43e6fbcc55c2806e
+5076:error: The following untracked working tree files would be overwritten by checkout:
+5145:error: vendor/qcom/opensource/interfaces/: android_vendor_qcom_opensource_interfaces checkout 4ec046ad5f7402b07f673df1afe941e8466a9bb1
+5146:error: The following untracked working tree files would be overwritten by checkout:
+5185:	error.h
+5186:	error_test.cc
+5278:error: external/stg/: platform/external/stg checkout d095af1037cee51ce53ac1b7a6a32d8bfa0a4d40
+5279:error: The following untracked working tree files would be overwritten by checkout:
+5366:error: system/chre/: platform/system/chre checkout 187e2d6f72e9ff1ac49b83326415a3de6b28f78d
+5367:error: The following untracked working tree files would be overwritten by checkout:
+5465:error: external/rust/crates/clap/: platform/external/rust/crates/clap checkout e2e68a1a914844ca5534f5605705463ea5f20df1
+5466:error: The following untracked working tree files would be overwritten by checkout:
+5566:error: external/libultrahdr/: platform/external/libultrahdr checkout 7dea2d92601cc109ddc99989f77fd16b3e00b23b
+5567:error: The following untracked working tree files would be overwritten by checkout:
+5669:error: packages/modules/StatsD/: platform/packages/modules/StatsD checkout fdcd9810550e1e8d2b3438a5042350270fc676c2
+5670:error: The following untracked working tree files would be overwritten by checkout:
+5693:error: external/rust/crates/command-fds/: platform/external/rust/crates/command-fds checkout 0445a27228ddd017f6f5b68a3caaca90234f9433
+5694:error: The following untracked working tree files would be overwritten by checkout:
+5893:error: external/sg3_utils/: platform/external/sg3_utils checkout 44704f698541f6367e81f991ef8bb54ccbf3fc18
+5894:error: The following untracked working tree files would be overwritten by checkout:
+5922:	1.0.107/src/error.rs
+6028:	src/error.rs
+6082:error: external/rust/crates/syn/: platform/external/rust/crates/syn checkout d43803eff4552452478553d8a46316480d9df9f3
 --- tail sync.log ---
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   22G   52G  30% /
-971M	.repo
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   48G  36% /
-2.3G	.repo
-[phase_sync] syncing 11 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   42G   31G  58% /
-6.9G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-[phase_sync] default clang: clang-r510928
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   48G   25G  66% /
-3.4G	prebuilts/clang
-9.9G	.repo
-[phase_sync] dropping .repo object stores before rust phase
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   39G   35G  53% /
-[phase_sync] syncing 1 projects
+	src/parse.rs
+	src/parse_macro_input.rs
+	src/parse_quote.rs
+	src/pat.rs
+	src/path.rs
+	src/print.rs
+	src/punctuated.rs
+	src/restriction.rs
+	src/sealed.rs
+	src/span.rs
+	src/spanned.rs
+	src/stmt.rs
+	src/thread.rs
+	src/token.rs
+	src/tt.rs
+	src/ty.rs
+	src/verbatim.rs
+	src/whitespace.rs
+	tests/common/eq.rs
+	tests/common/mod.rs
+	tests/common/parse.rs
+	tests/debug/gen.rs
+	tests/debug/mod.rs
+	tests/macros/mod.rs
+	tests/regression.rs
+	tests/regression/issue1108.rs
+	tests
+Aborting
+external/rust/crates/syn/: leaving master; does not track upstream
+error: external/rust/crates/syn/: platform/external/rust/crates/syn checkout d43803eff4552452478553d8a46316480d9df9f3
