@@ -1,34 +1,35 @@
-Sat Dec 19 13:04:20 UTC 2026
+Sat Dec 19 13:05:55 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   22G   51G  30% /
+/dev/root        73G   27G   47G  37% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-136096 1.1 Runner.Worker
-117248 0.9 provjobd1526863
-104044 0.4 Runner.Listener
-70960  0.0 dockerd
+136112 0.9 Runner.Worker
+117908 1.0 provjobd1526863
+100772 0.3 Runner.Listener
+70876  0.0 dockerd
 48260  0.0 php-fpm8.1
-44572  0.1 snapd
 44184  0.0 multipathd
+43584  0.0 snapd
 --- du top ---
-31M	/mnt/fox_14.1/bootable
-65M	/mnt/fox_14.1/bionic
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-223M	/mnt/fox_14.1/packages
-255M	/mnt/fox_14.1/frameworks
-653M	/mnt/fox_14.1/system
-1.4G	/mnt/fox_14.1/external
+119M	/mnt/fox_14.1/hardware
+355M	/mnt/fox_14.1/packages
+389M	/mnt/fox_14.1/prebuilts
+693M	/mnt/fox_14.1/system
+2.0G	/mnt/fox_14.1/frameworks
+2.1G	/mnt/fox_14.1/external
 --- .repo size ---
-1.3G	/mnt/fox_14.1/.repo
+2.8G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
+171M	/mnt/fox_14.1/prebuilts/bazel
+195M	/mnt/fox_14.1/prebuilts/gcc
 --- log errors ---
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
 **************
 *** Syncing will take a *VERY* long time
 **************
@@ -47,3 +48,15 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   21G   53G  28% /
 735M	.repo
 [phase_sync] syncing 162 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   25G   49G  34% /
+2.0G	.repo
+[phase_sync] syncing 162 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   26G   47G  36% /
+2.3G	.repo
+[phase_sync] syncing 10 projects
