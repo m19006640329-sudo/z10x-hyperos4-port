@@ -1,14 +1,14 @@
-Sat Dec 19 13:56:40 UTC 2026
+Sat Dec 19 14:35:50 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   13G  83% /
+/dev/root        73G   57G   16G  79% /
                total        used        free      shared  buff/cache   available
-Mem:            7937         434        6203          13        1299        7173
-Swap:          15359         236       15123
+Mem:            7937        5297         121          33        2517        2290
+Swap:          15359         163       15196
 --- kernel ---
 --- build log tail ---
-build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/bin/test-utils-script has no license metadata
-[100% 1210/1210] writing legacy Make module rules ...
-FAILED: 
-build/make/core/tasks/tools/compatibility.mk:85: error: writing to readonly directory: "/lib/libbase.so"
-13:55:00 ckati failed with: exit status 1
+[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
+[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
