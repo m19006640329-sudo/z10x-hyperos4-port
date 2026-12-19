@@ -345,6 +345,10 @@ jobs:
           if [ "$MKA_RC" != "0" ]; then
             echo "===== mka failed (rc=$MKA_RC) ====="
             tail -40 "$HOME/build.log"
+            for M in $(grep -ohE 'panic in GenerateBuildActions for module "[^"]+"' "$HOME/build.log" | sed 's/.*module "//; s/"$//' | sort -u | head -3); do
+              echo "--- defining Android.bp for: $M"
+              grep -rl "$M" --include=Android.bp --include=Android.mk . 2>/dev/null | head -3 || true
+            done
             df -h "$WORKDIR" || true
             echo "===== end diagnostics ====="
             exit "$MKA_RC"
