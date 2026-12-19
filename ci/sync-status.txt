@@ -1,18 +1,18 @@
-Sat Dec 19 17:01:34 UTC 2026
+Sat Dec 19 17:05:41 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   47G   27G  64% /
+/dev/root        73G   39G   34G  54% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           3           0           4           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-795892 64.7 git
-87004  0.6 provjobd2023166
-51912  0.1 Runner.Listener
+95368  0.9 provjobd2023166
+50564  0.1 Runner.Listener
 44016  0.0 multipathd
-38164  0.2 python3
-36016  0.5 Runner.Worker
-32536  0.0 python3
+38140  0.4 python3
+37060 18.9 git
+35824  0.4 Runner.Worker
+32544  0.0 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -23,7 +23,7 @@ Swap:              2           0           2
 2.1G	/mnt/fox_14.1/external
 15G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-9.9G	/mnt/fox_14.1/.repo
+802M	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
@@ -37,9 +37,6 @@ Swap:              2           0           2
 4.1G	/mnt/fox_14.1/prebuilts/sdk
 --- log errors ---
 --- tail sync.log ---
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   20G   53G  28% /
-590M	.repo
 [phase_sync] syncing 162 projects
 Finalizing sync state...
 repo sync has finished successfully.
@@ -67,3 +64,6 @@ Filesystem      Size  Used Avail Use% Mounted on
 3.4G	prebuilts/clang
 9.9G	.repo
 [phase_sync] dropping .repo object stores before rust phase
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   39G   35G  53% /
+[phase_sync] syncing 1 projects
