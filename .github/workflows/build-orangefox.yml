@@ -481,6 +481,21 @@ jobs:
             grep -nE '(^| )error:|FAILED:|fatal error|error\.' "$HOME/build.log" | head -30 || true
             echo '--- bootstrap context ---'
             grep -n -B25 'soong bootstrap failed' "$HOME/build.log" | head -60 || true
+            if grep -q 'ckati failed' "$HOME/build.log"; then
+              echo '--- kati error context ---'
+              grep -n 'error:' "$HOME/build.log" | head -10 || true
+              L=$(grep -oE 'Android-fox_pd2445\.mk:[0-9]+' "$HOME/build.log" | head -1 | cut -d: -f2 || true)
+              if [ -n "$L" ]; then
+                echo "generated mk line $L:"
+                sed -n "$((L-8)),$((L+6))p" out/soong/Android-fox_pd2445.mk 2>/dev/null || true
+              fi
+              KM=$(grep -oE 'Android-fox_pd2445\.mk: error: [A-Za-z0-9_.@+-]+' "$HOME/build.log" | head -1 | sed 's/.*error: //' || true)
+              if [ -n "$KM" ]; then
+                echo "kati module: $KM"
+                grep -rn "name: \"$KM\"" --include=*.bp . 2>/dev/null | head -3 || true
+                grep -rn "LOCAL_MODULE := $KM\$" --include=Android.mk . 2>/dev/null | head -3 || true
+              fi
+            fi
             echo '--- tail 40 ---'
             tail -40 "$HOME/build.log"
             cp "$HOME/build.log" "$HOME/build-attempt${ATTEMPT}.log" 2>/dev/null || true
