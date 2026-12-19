@@ -1,14 +1,14 @@
-Sat Dec 19 18:34:01 UTC 2026
+Sat Dec 19 18:36:03 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   64G  9.2G  88% /
+/dev/root        73G   64G  9.1G  88% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2279        1941          20        3716        5322
-Swap:          15359        1985       13374
+Mem:            7937        2223        1836          20        3876        5377
+Swap:          15359        1984       13375
 --- kernel ---
 --- build log tail ---
-[ 36% 11335/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor_database.cc (priority: 18)
-[ 36% 11336/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.cc (priority: 18)
-[ 36% 11337/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/duration.pb.cc (priority: 18)
-[ 36% 11338/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/empty.pb.cc (priority: 18)
-[ 36% 11339/30660] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/dynamic_message.cc (priority: 18)
+[ 38% 11723/30660] //external/libcxxabi:libc++demangle header-abi-dumper src/cxa_demangle.cpp (priority: 17)
+[ 38% 11724/30660] //system/core/libprocessgroup/cgrouprc:libcgrouprc link libcgrouprc.so [linux_glibc] (priority: 17)
+[ 38% 11725/30660] //system/incremental_delivery/sysprop:libcom.android.sysprop.incremental sysprop IncrementalProperties.sysprop (priority: 17)
+[ 38% 11726/30660] //prebuilts/rust:libcompiler_builtins.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/compiler_builtins/src/lib.rs (priority: 17)
+[ 38% 11727/30660] //system/core/libcutils:libcutils header-abi-dumper config_utils.cpp (priority: 17)
