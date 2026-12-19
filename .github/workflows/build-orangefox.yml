@@ -66,11 +66,7 @@ jobs:
 
       - name: Setup swap (2G)
         run: |
-          # 7.9G 内存编 AOSP 14 非常吃紧（soong 分析峰值 ~16G），加 14G swap 兜底
-          sudo fallocate -l 14G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=14336
-          sudo chmod 600 /swapfile_build
-          sudo mkswap /swapfile_build
-          sudo swapon /swapfile_build
+          # swap 放到构建阶段再建：同步 rust 预编译时磁盘比内存更紧张，先别占这 12G
           free -h; df -h "$WORKDIR"
 
       - name: Install deps
@@ -427,6 +423,15 @@ jobs:
           if [ "$PERM" = "true" ]; then
             export PD2445_RECOVERY_PERMISSIVE=true
           fi
+          # soong 分析峰值 ~16G，物理 7.9G 不够：树已同步完，这里才建 swap，避免和 rust 同步抢磁盘
+          if ! swapon --show 2>/dev/null | grep -q swapfile_build; then
+            sudo fallocate -l 12G /swapfile_build || sudo dd if=/dev/zero of=/swapfile_build bs=1M count=12288
+            sudo chmod 600 /swapfile_build
+            sudo mkswap /swapfile_build >/dev/null
+            sudo swapon /swapfile_build
+            echo "swap enabled: 12G"
+          fi
+          free -h; df -h "$WORKDIR"
           source device/vivo/pd2445/fox_pd2445.sh
           source build/envsetup.sh
           lunch fox_pd2445-ap2a-eng || lunch fox_pd2445-eng
