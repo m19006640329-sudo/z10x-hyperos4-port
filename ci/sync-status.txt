@@ -1,18 +1,18 @@
-Sat Dec 19 06:33:06 UTC 2026
+Sat Dec 19 06:34:49 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   37G   36G  51% /
+/dev/root        73G   47G   26G  65% /
                total        used        free      shared  buff/cache   available
 Mem:               7           0           0           0           6           6
 Swap:              8           0           8
 --- top mem ---
   RSS %CPU COMMAND
-138128 0.8 Runner.Worker
-116172 0.9 provjobd1955592
-99532  0.3 Runner.Listener
-98052 59.2 git
-88304 59.5 git
-71064  0.0 dockerd
-48468  0.0 php-fpm8.1
+139736 0.7 Runner.Worker
+122088 1.0 provjobd1955592
+101636 0.3 Runner.Listener
+70908  0.0 dockerd
+48464  0.0 php-fpm8.1
+44052  0.0 multipathd
+43572  0.0 containerd
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -21,24 +21,21 @@ Swap:              8           0           8
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-2.8G	/mnt/fox_14.1/prebuilts
+12G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-5.4G	/mnt/fox_14.1/.repo
+7.0G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
+383M	/mnt/fox_14.1/prebuilts/tools
 602M	/mnt/fox_14.1/prebuilts/go
 770M	/mnt/fox_14.1/prebuilts/build-tools
-1.2G	/mnt/fox_14.1/prebuilts/jdk
+2.5G	/mnt/fox_14.1/prebuilts/jdk
+2.6G	/mnt/fox_14.1/prebuilts/misc
+4.1G	/mnt/fox_14.1/prebuilts/sdk
 --- log errors ---
 --- tail sync.log ---
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
 
 repo has been initialized in /mnt/fox_14.1
 -- Done.
@@ -63,3 +60,9 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   32G   42G  44% /
 2.3G	.repo
 [phase_sync] syncing 10 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   47G   26G  65% /
+6.8G	.repo
+[phase_sync] syncing 1 projects
