@@ -1,14 +1,14 @@
-Sun Dec 20 07:29:47 UTC 2026
+Sun Dec 20 07:31:48 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   65G   81G  45% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4277        1181          30       10530       11290
+Mem:           15988        4257         902          30       10829       11310
 Swap:          11263         165       11098
 --- kernel ---
 --- build log tail ---
-[ 86% 27373/31503] Install: /mnt/fox_14.1/out/target/product/pd2445/system_ext/etc/terminfo/m/mlterm+pcfkeys (priority: 9)
-[ 86% 27374/31503] Install: /mnt/fox_14.1/out/target/product/pd2445/system_ext/etc/terminfo/m/mlterm-256color (priority: 9)
-[ 86% 27375/31503] Install: /mnt/fox_14.1/out/target/product/pd2445/system_ext/etc/terminfo/m/mlterm-direct (priority: 9)
-[ 86% 27376/31503] Install: /mnt/fox_14.1/out/target/product/pd2445/system_ext/etc/terminfo/m/mlterm2 (priority: 9)
-[ 86% 27377/31503] Install: /mnt/fox_14.1/out/target/product/pd2445/system_ext/etc/terminfo/m/mlterm3 (priority: 9)
+[ 94% 29642/31503] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp (priority: 9)
+[ 94% 29643/31503] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp (priority: 9)
+[ 94% 29644/31503] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp (priority: 9)
+[ 94% 29645/31503] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp (priority: 9)
+[ 94% 29646/31503] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp (priority: 9)
