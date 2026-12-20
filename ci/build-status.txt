@@ -1,14 +1,14 @@
-Sun Dec 20 02:50:12 UTC 2026
+Sun Dec 20 02:52:13 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   59G   15G  81% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3863         681          11        3391        3690
-Swap:          11263         247       11016
+Mem:            7937        3977         706           8        3253        3636
+Swap:          11263         819       10444
 --- kernel ---
 --- build log tail ---
-[  4% 1230/30694] //external/libcxx:libc++_static clang++ src/ios.cpp [linux_glibc] (priority: 66)
-[  4% 1231/30694] //external/libcxx:libc++_static clang++ src/memory.cpp [linux_glibc] (priority: 66)
-[  4% 1232/30694] //external/libcxx:libc++_static clang++ src/mutex.cpp [linux_glibc] (priority: 66)
-[  4% 1233/30694] //external/libcxx:libc++_static clang++ src/new.cpp [linux_glibc] (priority: 66)
-[  4% 1234/30694] //external/libcxx:libc++_static clang++ src/optional.cpp [linux_glibc] (priority: 66)
+[  4% 1410/30694] //external/rust/crates/tempfile:libtempfile rustc src/lib.rs [linux_glibc] (priority: 54)
+[  4% 1411/30694] //external/rust/crates/which:libwhich rustc src/lib.rs [linux_glibc] (priority: 54)
+[  4% 1412/30694] //prebuilts/rust:liballoc.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/alloc/src/lib.rs (priority: 53)
+[  4% 1413/30694] //system/logging/liblog:liblog link liblog.so (priority: 53)
+[  4% 1414/30694] //external/protobuf:libprotoc clang++ src/google/protobuf/any_lite.cc [linux_glibc] (priority: 53)
