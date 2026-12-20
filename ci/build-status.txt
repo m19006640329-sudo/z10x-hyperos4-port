@@ -1,14 +1,14 @@
-Sun Dec 20 05:41:49 UTC 2026
+Sun Dec 20 05:43:50 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   85G  43% /
+/dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4196        3258          30        8533       11414
+Mem:           15988        4321        3010          30        8657       11290
 Swap:          11263         161       11102
 --- kernel ---
 --- build log tail ---
-[ 45% 14229/31419] //external/libchrome:libchrome clang++ base/synchronization/lock.cc [arm] (priority: 15)
-[ 45% 14230/31419] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc [arm] (priority: 15)
-[ 45% 14231/31419] //external/libchrome:libchrome clang++ base/sys_info.cc [arm] (priority: 15)
-[ 45% 14232/31419] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc [arm] (priority: 15)
-[ 45% 14233/31419] //external/libchrome:libchrome clang++ base/sys_info_posix.cc [arm] (priority: 15)
+[ 46% 14707/31419] //system/vold:libvold clang++ Loop.cpp (priority: 15)
+[ 46% 14708/31419] //system/vold:libvold clang++ MoveStorage.cpp (priority: 15)
+[ 46% 14709/31419] //system/vold:libvold clang++ MetadataCrypt.cpp (priority: 15)
+[ 46% 14710/31419] //system/vold:libvold clang++ NetlinkManager.cpp (priority: 15)
+[ 46% 14711/31419] //system/vold:libvold clang++ NetlinkHandler.cpp (priority: 15)
