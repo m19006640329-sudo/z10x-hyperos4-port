@@ -1,14 +1,14 @@
-Sun Dec 20 08:44:07 UTC 2026
+Sun Dec 20 08:46:08 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  43% /
+/dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4245        2208          29        9534       11366
-Swap:          11263         286       10977
+Mem:           15987        4096        2201          29        9689       11515
+Swap:          11263         285       10978
 --- kernel ---
 --- build log tail ---
-[ 56% 17671/31503] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk generate toc android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 12)
-[ 56% 17672/31503] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 generate toc android.hardware.gatekeeper@1.0.so [arm] (priority: 12)
-[ 56% 17673/31503] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk strip android.hardware.health-V3-ndk.so [arm] (priority: 12)
-[ 56% 17674/31503] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk strip android.hardware.health-V3-ndk.so (priority: 12)
-[ 56% 17675/31503] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk link android.hardware.health-translate-ndk.so (priority: 12)
+[ 60% 18939/31503] //external/boringssl:libcrypto_static clang linux-arm/crypto/fipsmodule/sha1-armv4-large-linux.S (priority: 12)
+[ 60% 18940/31503] //external/boringssl:libcrypto_static clang src/crypto/fipsmodule/bcm.c (priority: 12)
+[ 60% 18941/31503] //external/boringssl:libcrypto_static clang linux-arm/crypto/fipsmodule/sha256-armv4-linux.S (priority: 12)
+[ 60% 18942/31503] //external/boringssl:libcrypto_static clang linux-arm/crypto/fipsmodule/vpaes-armv7-linux.S (priority: 12)
+[ 60% 18943/31503] //external/boringssl:libcrypto_static clang linux-arm/crypto/fipsmodule/sha512-armv4-linux.S (priority: 12)
