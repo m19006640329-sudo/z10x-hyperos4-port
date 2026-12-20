@@ -1,14 +1,14 @@
-Sun Dec 20 10:00:56 UTC 2026
+Sun Dec 20 10:02:58 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4195        1328          28       10465       11418
-Swap:          11263         202       11061
+Mem:           15988        4193        1086          28       10708       11420
+Swap:          11263         200       11063
 --- kernel ---
 --- build log tail ---
-[ 58% 18374/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_fre.c [apex31] (priority: 12)
-[ 58% 18375/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_new.c [apex31] (priority: 12)
-[ 58% 18376/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_typ.c [apex31] (priority: 12)
-[ 58% 18377/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_utl.c [apex31] (priority: 12)
-[ 58% 18378/31504] //external/boringssl:libcrypto clang src/crypto/base64/base64.c [apex31] (priority: 12)
+[ 64% 20219/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 12)
+[ 64% 20220/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp (priority: 12)
+[ 64% 20221/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow static link libsnapshot_cow.a (priority: 12)
+[ 64% 20222/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v3.cpp (priority: 12)
+[ 64% 20223/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_init clang++ proto/android/snapshot/snapshot.pb.cc (priority: 12)
