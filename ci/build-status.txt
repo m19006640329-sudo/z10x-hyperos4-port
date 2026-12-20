@@ -1,14 +1,14 @@
-Sun Dec 20 03:08:24 UTC 2026
+Sun Dec 20 03:10:25 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   60G   14G  82% /
+/dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        2178        1041          17        4717        5426
-Swap:          11263        2282        8981
+Mem:            7937        1805        1217          17        4913        5798
+Swap:          11263        2496        8767
 --- kernel ---
 --- build log tail ---
-[ 14% 4564/30694] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc] (priority: 30)
-[ 14% 4565/30694] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp (priority: 30)
-[ 14% 4566/30694] //bionic/libc:libc strip libc.so (priority: 30)
-[ 14% 4567/30694] //external/rust/crates/bitflags:libbitflags rustc src/lib.rs [linux_glibc] (priority: 30)
-[ 14% 4568/30694] //external/rust/crates/cexpr:libcexpr rustc src/lib.rs [linux_glibc] (priority: 30)
+[ 17% 5231/30694] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [arm] (priority: 29)
+[ 17% 5232/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [arm] (priority: 29)
+[ 17% 5233/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [arm] (priority: 29)
+[ 17% 5234/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [arm] (priority: 29)
+[ 17% 5235/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [arm] (priority: 29)
