@@ -1,14 +1,14 @@
-Sun Dec 20 09:36:43 UTC 2026
+Sun Dec 20 09:38:44 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4075        5354          19        6559       11547
-Swap:          11263         223       11040
+Mem:           15988        4136        4889          22        6962       11483
+Swap:          11263         219       11044
 --- kernel ---
 --- build log tail ---
-[  9% 2863/31504] //system/libbase:libbase clang++ abi_compatibility.cpp [arm] (priority: 41)
-[  9% 2864/31504] //system/libbase:libbase clang++ chrono_utils.cpp [arm] (priority: 41)
-[  9% 2865/31504] //prebuilts/rust:librustc_demangle.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/rustc-demangle/src/lib.rs [arm] (priority: 42)
-[  9% 2866/31504] //system/libbase:libbase clang++ cmsg.cpp [arm] (priority: 41)
-[  9% 2867/31504] //system/libbase:libbase clang++ file.cpp [arm] (priority: 41)
+[ 13% 4353/31504] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [arm] (priority: 32)
+[ 13% 4354/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [arm] (priority: 32)
+[ 13% 4355/31504] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [arm] (priority: 32)
+[ 13% 4356/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [arm] (priority: 32)
+[ 13% 4357/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [arm] (priority: 32)
