@@ -1,14 +1,14 @@
-Sun Dec 20 05:53:56 UTC 2026
+Sun Dec 20 05:55:57 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   84G  43% /
+/dev/root       146G   63G   83G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4107        2259          30        9621       11503
+Mem:           15988        4207        2016          30        9764       11403
 Swap:          11263         158       11105
 --- kernel ---
 --- build log tail ---
-[ 58% 18534/31419] //external/boringssl:libcrypto clang src/crypto/x509/x_algor.c [apex31] (priority: 12)
-[ 58% 18535/31419] //external/boringssl:libcrypto clang src/crypto/x509/x_attrib.c [apex31] (priority: 12)
-[ 58% 18536/31419] //external/boringssl:libcrypto clang src/crypto/x509/x_all.c [apex31] (priority: 12)
-[ 58% 18537/31419] //external/boringssl:libcrypto clang src/crypto/x509/x_crl.c [apex31] (priority: 12)
-[ 59% 18538/31419] //external/boringssl:libcrypto clang src/crypto/x509/x_exten.c [apex31] (priority: 12)
+[ 62% 19588/31419] //system/logging/logd:liblogd clang++ LogReaderThread.cpp (priority: 12)
+[ 62% 19589/31419] //system/logging/logd:liblogd clang++ LogSize.cpp (priority: 12)
+[ 62% 19590/31419] //system/logging/logd:liblogd clang++ LogTags.cpp (priority: 12)
+[ 62% 19591/31419] //system/logging/logd:liblogd clang++ LogStatistics.cpp (priority: 12)
+[ 62% 19592/31419] //system/logging/logd:liblogd clang++ LogdLock.cpp (priority: 12)
