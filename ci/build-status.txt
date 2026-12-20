@@ -1,14 +1,14 @@
-Sun Dec 20 05:19:37 UTC 2026
+Sun Dec 20 05:21:38 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4492        4912          24        6584       11125
-Swap:          11263         179       11084
+Mem:           15988        4091        5143          24        6754       11526
+Swap:          11263         178       11085
 --- kernel ---
 --- build log tail ---
-[ 15% 4951/31419] //bionic/libc:libc_bionic clang++ bionic/utmp.cpp (priority: 29)
-[ 15% 4952/31419] //bionic/libc:libc_bionic clang++ bionic/vdso.cpp (priority: 29)
-[ 15% 4953/31419] //bionic/libc:libc_bionic clang++ bionic/wait.cpp (priority: 29)
-[ 15% 4954/31419] //bionic/libc:libc_bionic clang++ bionic/wchar.cpp (priority: 29)
-[ 15% 4955/31419] //bionic/libc:libc_bionic clang++ bionic/wchar_l.cpp (priority: 29)
+[ 19% 6251/31419] //external/boringssl:bcm_object clang src/crypto/fipsmodule/bcm.c (priority: 27)
+[ 19% 6252/31419] //external/libcxx:libc++_static clang++ src/algorithm.cpp (priority: 27)
+[ 19% 6253/31419] //external/libcxx:libc++_static clang++ src/any.cpp (priority: 27)
+[ 19% 6254/31419] //external/libcxx:libc++_static clang++ src/bind.cpp (priority: 27)
+[ 19% 6255/31419] //external/libcxx:libc++_static clang++ src/charconv.cpp (priority: 27)
