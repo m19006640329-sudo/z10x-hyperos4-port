@@ -1,14 +1,14 @@
-Sun Dec 20 07:31:48 UTC 2026
+Sun Dec 20 07:33:49 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   65G   81G  45% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4257         902          30       10829       11310
-Swap:          11263         165       11098
+Mem:           15988         587        4562          30       10838       14979
+Swap:          11263         153       11110
 --- kernel ---
 --- build log tail ---
-[ 94% 29642/31503] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp (priority: 9)
-[ 94% 29643/31503] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp (priority: 9)
-[ 94% 29644/31503] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp (priority: 9)
-[ 94% 29645/31503] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp (priority: 9)
-[ 94% 29646/31503] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp (priority: 9)
+>>>               lto.tmp:(_Z17property_overrideNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEES5_)
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+[ 94% 29700/31503] //external/gflags:libgflags clang++ src/gflags_reporting.cc (priority: 9)
+ninja: build stopped: subcommand failed.
+07:31:56 ninja failed with: exit status 1
