@@ -1,14 +1,14 @@
-Sun Dec 20 07:17:41 UTC 2026
+Sun Dec 20 07:19:42 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4239        1981          30        9768       11372
-Swap:          11263         147       11116
+Mem:           15988        4346        1688          30        9953       11264
+Swap:          11263         146       11117
 --- kernel ---
 --- build log tail ---
-[ 61% 19493/31503] //external/icu/icu4c/source/i18n:libicui18n clang++ taiwncal.cpp [linux_glibc] (priority: 12)
-[ 61% 19494/31503] //external/icu/icu4c/source/i18n:libicui18n clang++ titletrn.cpp [linux_glibc] (priority: 12)
-[ 61% 19495/31503] //external/icu/icu4c/source/i18n:libicui18n clang++ timezone.cpp [linux_glibc] (priority: 12)
-[ 61% 19496/31503] //external/icu/icu4c/source/i18n:libicui18n clang++ tmunit.cpp [linux_glibc] (priority: 12)
-[ 61% 19497/31503] //external/icu/icu4c/source/i18n:libicui18n clang++ tmutamt.cpp [linux_glibc] (priority: 12)
+[ 64% 20252/31503] //bootable/recovery/twrpinstall:libtwrpinstall static link libtwrpinstall.a [arm] (priority: 12)
+[ 64% 20253/31503] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so (priority: 12)
+[ 64% 20254/31503] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so [arm] (priority: 12)
+[ 64% 20255/31503] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so (priority: 12)
+[ 64% 20256/31503] //system/core/debuggerd/proto:libtombstone_proto clang++ proto/system/core/debuggerd/proto/tombstone.pb.cc (priority: 12)
