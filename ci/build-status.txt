@@ -1,14 +1,14 @@
-Sun Dec 20 04:26:14 UTC 2026
+Sun Dec 20 04:28:15 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   84G  43% /
+/dev/root       146G   63G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4169        1881          32        9937       11440
-Swap:          11263         152       11111
+Mem:           15988        4233        1496          32       10258       11376
+Swap:          11263         151       11112
 --- kernel ---
 --- build log tail ---
-[ 51% 15935/30697] //external/bzip2:libbz clang huffman.c (priority: 13)
-[ 51% 15936/30697] //external/libcxx:libc++ link libc++.so [apex31] (priority: 13)
-[ 51% 15937/30697] //external/libcxx:libc++fs clang++ src/filesystem/directory_iterator.cpp [arm] (priority: 13)
-[ 51% 15938/30697] //external/libcxx:libc++fs clang++ src/filesystem/operations.cpp [arm] (priority: 13)
-[ 51% 15939/30697] //external/libcxx:libc++fs clang++ src/filesystem/directory_iterator.cpp (priority: 13)
+[ 55% 17161/30697] //external/libbrillo:libbrillo clang++ brillo/errors/error.cc (priority: 12)
+[ 55% 17162/30697] //external/libbrillo:libbrillo clang++ brillo/errors/error_codes.cc (priority: 12)
+[ 55% 17163/30697] //external/libbrillo:libbrillo clang++ brillo/flag_helper.cc (priority: 12)
+[ 55% 17164/30697] //external/libbrillo:libbrillo clang++ brillo/key_value_store.cc (priority: 12)
+[ 55% 17165/30697] //external/libbrillo:libbrillo clang++ brillo/message_loops/message_loop.cc (priority: 12)
