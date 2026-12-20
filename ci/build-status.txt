@@ -1,14 +1,14 @@
-Sun Dec 20 03:04:21 UTC 2026
+Sun Dec 20 03:06:22 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1901        1516          17        4519        5703
-Swap:          11263        2283        8980
+Mem:            7937        1945        1399          17        4592        5659
+Swap:          11263        2282        8981
 --- kernel ---
 --- build log tail ---
-[ 10% 3133/30694] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c (priority: 37)
-[ 10% 3134/30694] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtbrand/android_vendor_arm64_armv8-a/crtbrand.o (priority: 37)
-[ 10% 3135/30694] //build/make/tools/fs_config:fs_config_generator python library archive [linux_glibc] (priority: 37)
-[ 10% 3136/30694] //bionic/tools:generate-version-script python library archive [linux_glibc] (priority: 37)
-[ 10% 3137/30694] //bionic/linker:ld-android link ld-android.so (priority: 37)
+[ 11% 3655/30694] //system/core/libutils:libutils link libutils.so [arm] (priority: 34)
+[ 11% 3656/30694] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 generate toc android.hardware.keymaster@3.0.so (priority: 33)
+[ 11% 3657/30694] //bionic/libc:syscalls-arm64 generate syscalls-arm64.S (priority: 34)
+[ 11% 3658/30694] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/types.cpp (priority: 33)
+[ 11% 3659/30694] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Algorithm.cpp (priority: 33)
