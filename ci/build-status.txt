@@ -1,14 +1,14 @@
-Sun Dec 20 04:08:04 UTC 2026
+Sun Dec 20 04:10:05 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   60G   86G  42% /
+/dev/root       146G   61G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4426        3770          23        7792       11191
-Swap:          11263         166       11097
+Mem:           15988        5738        2124          24        8126        9879
+Swap:          11263         164       11099
 --- kernel ---
 --- build log tail ---
-[ 26% 8275/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp (priority: 23)
-[ 26% 8276/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp (priority: 23)
-[ 26% 8277/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp (priority: 23)
-[ 26% 8278/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp (priority: 23)
-[ 26% 8279/30697] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp (priority: 23)
+[ 29% 8962/30697] Install: /mnt/fox_14.1/out/target/product/pd2445/system/lib/bootstrap/libc.so (priority: 21)
+[ 29% 8963/30697] Copy symbols with mapping: /mnt/fox_14.1/out/target/product/pd2445/symbols/recovery/root/system/lib64/libc.so (priority: 21)
+[ 29% 8964/30697] target Prebuilt: libdl.recovery (/mnt/fox_14.1/out/target/product/pd2445/obj/SHARED_LIBRARIES/libdl.recovery_intermediates/libdl.recovery.so) (priority: 21)
+[ 29% 8965/30697] Install: /mnt/fox_14.1/out/target/product/pd2445/recovery/root/system/lib64/ld-android.so (priority: 21)
+[ 29% 8966/30697] Copy symbols with mapping: /mnt/fox_14.1/out/target/product/pd2445/symbols/system/lib64/libcrecovery.so (priority: 21)
