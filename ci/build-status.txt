@@ -1,14 +1,14 @@
-Sun Dec 20 08:42:06 UTC 2026
+Sun Dec 20 08:44:07 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   84G  43% /
+/dev/root       146G   63G   83G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4076        2684          29        9226       11535
-Swap:          11263         287       10976
+Mem:           15987        4245        2208          29        9534       11366
+Swap:          11263         286       10977
 --- kernel ---
 --- build log tail ---
-[ 52% 16574/31503] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/mutex_posix.cpp (priority: 13)
-[ 52% 16575/31503] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/utilities_posix.cpp (priority: 13)
-[ 52% 16576/31503] //external/gwp_asan:gwp_asan clang++ gwp_asan/stack_trace_compressor.cpp (priority: 13)
-[ 52% 16577/31503] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/common.cpp (priority: 13)
-[ 52% 16578/31503] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/crash_handler.cpp (priority: 13)
+[ 56% 17671/31503] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk generate toc android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 12)
+[ 56% 17672/31503] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 generate toc android.hardware.gatekeeper@1.0.so [arm] (priority: 12)
+[ 56% 17673/31503] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk strip android.hardware.health-V3-ndk.so [arm] (priority: 12)
+[ 56% 17674/31503] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk strip android.hardware.health-V3-ndk.so (priority: 12)
+[ 56% 17675/31503] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk link android.hardware.health-translate-ndk.so (priority: 12)
