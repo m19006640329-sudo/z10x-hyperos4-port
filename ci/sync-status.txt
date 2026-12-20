@@ -1,186 +1,55 @@
-Sat Dec 19 21:21:42 UTC 2026
+Sun Dec 20 01:02:15 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   52G   21G  72% /
-35G	/mnt/fox_14.1
+/dev/root        73G   22G   51G  30% /
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           0           0           6           6
+Swap:              2           0           2
+--- top mem ---
+  RSS %CPU COMMAND
+390004 1.7 hosted-compute-
+143444 1.4 Runner.Worker
+115996 0.6 provjobd1719090
+99992  0.6 Runner.Listener
+70196  0.0 dockerd
+48828  0.0 php-fpm8.1
+44180  0.0 multipathd
+--- du top ---
+33M	/mnt/fox_14.1/bootable
+39M	/mnt/fox_14.1/build
+65M	/mnt/fox_14.1/bionic
+106M	/mnt/fox_14.1/art
+257M	/mnt/fox_14.1/frameworks
+286M	/mnt/fox_14.1/packages
+551M	/mnt/fox_14.1/system
+1.6G	/mnt/fox_14.1/external
+--- .repo size ---
+1.1G	/mnt/fox_14.1/.repo
+--- prebuilts detail ---
+24M	/mnt/fox_14.1/prebuilts/tools-lineage
 --- log errors ---
-10806:error: external/rust/crates/hex/: platform/external/rust/crates/hex checkout 37247afd3f489ac99218636de5da1ceb24a4b0b2
-10807:error: The following untracked working tree files would be overwritten by checkout:
-10836:error: external/rust/crates/argh/: platform/external/rust/crates/argh checkout 24a1e567d57b886f024eeda9a020a11cce143c2f
-10837:error: The following untracked working tree files would be overwritten by checkout:
-10842:error: packages/modules/SEPolicy/: platform/packages/modules/SEPolicy checkout a5bf29e5dd8b1c97a1ef8450b05a5dfafa440134
-10843:error: The following untracked working tree files would be overwritten by checkout:
-10891:error: external/rust/crates/displaydoc/: platform/external/rust/crates/displaydoc checkout b8650512ce6fefd6c65b0a23eb2e2250588b407a
-10892:error: The following untracked working tree files would be overwritten by checkout:
-10913:error: external/rust/crates/buddy_system_allocator/: platform/external/rust/crates/buddy_system_allocator checkout eb81bcb29235e823b873f4dffa2d66a778d6d55d
-10914:error: The following untracked working tree files would be overwritten by checkout:
-10974:error: external/rust/crates/annotate-snippets/: platform/external/rust/crates/annotate-snippets checkout 98040f2026ec19bbd9a7124e17de293e44d4f652
-10975:error: The following untracked working tree files would be overwritten by checkout:
-10997:error: external/rust/crates/protobuf-json-mapping/: platform/external/rust/crates/protobuf-json-mapping checkout c5933a63567abe3eb4c60378d6be7ae6992dbe60
-10998:error: The following untracked working tree files would be overwritten by checkout:
-11018:error: external/rust/crates/utf-8/: platform/external/rust/crates/utf-8 checkout 5f45a7f33d969a2319ce576569390b0920c4b400
-11019:error: The following untracked working tree files would be overwritten by checkout:
-11051:error: external/rust/crates/cexpr/: platform/external/rust/crates/cexpr checkout 0298b6d4775fba4270cecd601e62f47193845b08
-11052:error: The following untracked working tree files would be overwritten by checkout:
-11072:error: external/rust/crates/lazycell/: platform/external/rust/crates/lazycell checkout 47598716edd66decc8bc3b97d068ebd6f447cb13
-11073:error: The following untracked working tree files would be overwritten by checkout:
-11090:error: external/rust/crates/matches/: platform/external/rust/crates/matches checkout 1b63cf7319768a5abfd32d1dec44527af9b4d04c
-11091:error: The following untracked working tree files would be overwritten by checkout:
-11109:error: external/rust/crates/predicates-core/: platform/external/rust/crates/predicates-core checkout e3add1d9cc9a13d487ce63bca96cf9bc426add6d
-11110:error: The following untracked working tree files would be overwritten by checkout:
-11125:error: external/rust/crates/octets/: platform/external/rust/crates/octets checkout 2f308f5e3d425d3d151e9f4bab07eada32a7725e
-11126:error: The following untracked working tree files would be overwritten by checkout:
-11153:error: external/rust/crates/twox-hash/: platform/external/rust/crates/twox-hash checkout 4933629b65c20b10c899a33bb8fc50f2239b8f6d
-11154:error: The following untracked working tree files would be overwritten by checkout:
-11191:error: external/rust/crates/futures-test/: platform/external/rust/crates/futures-test checkout 9d0abd3dc662588276381dddec2842c65ceed063
-11192:error: The following untracked working tree files would be overwritten by checkout:
-11212:	src/error.rs
-11246:error: external/rust/crates/pkcs8/: platform/external/rust/crates/pkcs8 checkout c1d0c456074cbd8cc07d46b838af253e0dd93811
-11247:error: The following untracked working tree files would be overwritten by checkout:
-11266:error: external/rust/crates/fallible-streaming-iterator/: platform/external/rust/crates/fallible-streaming-iterator checkout 93a9201e6fe7511b9366040fabf73c848d100e14
-11267:error: The following untracked working tree files would be overwritten by checkout:
-11288:error: external/rust/crates/atomic/: platform/external/rust/crates/atomic checkout 8cbaa3f2a45bd2c32091ab547d9845667b72a639
-11289:error: The following untracked working tree files would be overwritten by checkout:
-11316:error: external/rust/crates/aarch64-paging/: platform/external/rust/crates/aarch64-paging checkout 865f062b6bb380cc789be47a651b52e8191a408d
-11317:error: The following untracked working tree files would be overwritten by checkout:
-11342:error: external/rust/crates/downcast-rs/: platform/external/rust/crates/downcast-rs checkout ac5a400ab81552328f713c1237ad0b74a4ff40fa
-11343:error: The following untracked working tree files would be overwritten by checkout:
-11361:error: external/rust/crates/clap_lex/: platform/external/rust/crates/clap_lex checkout f78c51568256c656e803166d440ef3f49cb33cde
-11362:error: The following untracked working tree files would be overwritten by checkout:
-11377:error: external/rust/crates/pdl-runtime/: platform/external/rust/crates/pdl-runtime checkout 5eb0ede93ff50b1a571e619b3545c526ed4f03cb
-11378:error: The following untracked working tree files would be overwritten by checkout:
-11394:error: external/obstack/: platform/external/obstack checkout 9a2c12f67dfc425b788c970dc70f439fbe1ab9c6
-11395:error: The following untracked working tree files would be overwritten by checkout:
-11418:error: external/rust/crates/command-fds/: platform/external/rust/crates/command-fds checkout 0445a27228ddd017f6f5b68a3caaca90234f9433
-11419:error: The following untracked working tree files would be overwritten by checkout:
-11434:error: external/rust/crates/googletest_macro/: platform/external/rust/crates/googletest_macro checkout 83e6205783b252afe435716a1e5b369313371451
-11435:error: The following untracked working tree files would be overwritten by checkout:
-11452:error: hardware/qcom-caf/bootctrl/: android_hardware_qcom_bootctrl checkout 581fb573e1e26168f7fd56f5ad84ce75d92fe623
-11453:error: The following untracked working tree files would be overwritten by checkout:
-11472:error: external/rust/crates/bindgen-cli/: platform/external/rust/crates/bindgen-cli checkout 33ac4e42c3c94e140c98bd1b4dcea78fdda61edc
-11473:error: Unable to fully sync the tree
-11474:error: Checking out local projects failed.
-11578:external/rust/crates/thiserror
-11636:Try re-running with "-j1 --fail-fast" to exit at the first error.
-11638:Repo command failed due to the following `SyncError` errors:
-11644:+155 additional errors...
---- log tail 120 ---
-external/rust/crates/pdl-runtime
-external/rust/crates/pest_derive
-external/rust/crates/pin-project-lite
-external/rust/crates/pkcs8
-external/rust/crates/predicates-core
-external/rust/crates/proc-macro2
-external/rust/crates/protobuf-json-mapping
-external/rust/crates/quickcheck
-external/rust/crates/rand_chacha
-external/rust/crates/regex-syntax
-external/rust/crates/rusqlite
-external/rust/crates/rustc-hash
-external/rust/crates/semver
-external/rust/crates/serde_cbor
-external/rust/crates/serde_spanned
-external/rust/crates/shared_library
-external/rust/crates/smccc
-external/rust/crates/static_assertions
-external/rust/crates/syn
-external/rust/crates/termcolor
-external/rust/crates/thiserror
-external/rust/crates/tinyjson
-external/rust/crates/tokio-util
-external/rust/crates/toml_edit
-external/rust/crates/tracing-core
-external/rust/crates/twox-hash
-external/rust/crates/unicode-segmentation
-external/rust/crates/unsafe-libyaml
-external/rust/crates/utf-8
-external/rust/crates/vhost-user-backend
-external/rust/crates/virtio-queue
-external/rust/crates/vmm-sys-util
-external/rust/crates/which
-external/rust/crates/xml-rs
-external/rust/crates/zerocopy-derive
-external/rust/cxx
-external/scudo
-external/sg3_utils
-external/squashfs-tools
-external/stg
-external/toybox
-external/trusty/bootloader
-external/trusty/headers
-external/zopfli
-frameworks/av
-frameworks/libs/binary_translation
-frameworks/native
-frameworks/opt/telephony
-hardware/qcom-caf/bootctrl
-libcore
-packages/modules/AppSearch
-packages/modules/Connectivity
-packages/modules/DnsResolver
-packages/modules/IPsec
-packages/modules/Media
-packages/modules/Profiling
-packages/modules/SEPolicy
-packages/modules/StatsD
-packages/modules/Uwb
-packages/modules/common
-system/apex
-system/chre
-system/extras
-system/gsid
-system/incremental_delivery
-system/libartpalette
-system/libfmq
-system/librustutils
-system/libziparchive
-system/memory/libdmabufheap
-system/memory/libmemtrack
-system/netd
-system/sepolicy
-system/tools/aidl
-system/tools/sysprop
-system/update_engine
-test/app_compat/csuite
-vendor/qcom/opensource/interfaces
-Try re-running with "-j1 --fail-fast" to exit at the first error.
-================================================================================
-Repo command failed due to the following `SyncError` errors:
-platform/frameworks/av checkout 4a1053e64dfbb720a8e8ba772f5d3dfd86cec214 
-android_external_icu checkout ac1ccb521023c03a2dcc4b8be4dd4dc15d7224b4 
-platform/libcore checkout 1427ca186dbe7baf8b75cff1d40a19491b69ecc3 
-platform/packages/modules/common checkout 3ec6c0f6c5834ccbbf8736480f6410f60f6cab26 
-platform/art checkout 842b5cbd6e02232a3c407a98271a525f5e8aaf84 
-+155 additional errors...
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
-patching file core/fs_mgr/liblp/include/liblp/builder.h
--- The twrp-14 system/ has been patched successfully
--- Patching the twrp-14 vendor/twrp ...
-patching file build/soong/Android.bp
-patching file config/BoardConfigSoong.mk
--- The twrp-14 vendor/twrp has been patched successfully
--- Cloning the fox_14.1 system/update_engine ...
-Cloning into '/mnt/fox_14.1/system/update_engine'...
--- fox_14.1 system/update_engine successfully cloned.
--- Cloning the fox_14.1 system/vold ...
-Cloning into '/mnt/fox_14.1/system/vold'...
--- fox_14.1 system/vold successfully cloned.
--- Cloning the fox_14.1 external/zstd ...
-Cloning into '/mnt/fox_14.1/external/zstd'...
--- fox_14.1 external/zstd successfully cloned.
--- Cloning se_omapi ...
-Cloning into 'external/se_omapi'...
--- se_omapi has been cloned successfully
--- Moving the TWRP recovery sources to /tmp
--- Pulling the OrangeFox recovery sources ...
-Cloning into 'recovery'...
--- The OrangeFox sources have been cloned successfully
--- Cleaning up the TWRP recovery sources from /tmp
--- Preparing for cloning the OrangeFox vendor tree ...
--- Pulling the OrangeFox vendor tree ...
-Cloning into 'recovery'...
--- The OrangeFox vendor tree has been cloned successfully
--- Stop time =Sat Dec 19 21:20:14 UTC 2026
--- Start time=Sat Dec 19 20:58:51 UTC 2026
--- Now, clone your device trees to the correct locations!
+--- tail sync.log ---
+./orangefox_sync.sh, v20261210_v2
+**************
+*** Syncing will take a *VERY* long time
+**************
+-- Starting the script ...
+-- The new build system will be located in "/mnt/fox_14.1"
+-- Initialising the twrp-14 minimal manifest repo ...
+
+repo has been initialized in /mnt/fox_14.1
+-- Done.
+-- Syncing the twrp-14 minimal manifest repo ...
+[phase_sync] project count: 503
+[phase_sync] syncing 163 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   20G   53G  28% /
+589M	.repo
+[phase_sync] syncing 163 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        73G   22G   52G  30% /
+963M	.repo
+[phase_sync] syncing 162 projects
