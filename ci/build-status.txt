@@ -1,14 +1,14 @@
-Sun Dec 20 07:21:43 UTC 2026
+Sun Dec 20 07:23:44 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   64G   83G  44% /
+/dev/root       146G   64G   82G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4395        1415          30       10177       11216
+Mem:           15988        4324        1281          30       10382       11286
 Swap:          11263         146       11117
 --- kernel ---
 --- build log tail ---
-[ 67% 21237/31503] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp [arm] (priority: 11)
-[ 67% 21238/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 11)
-[ 67% 21239/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 11)
-[ 67% 21240/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp (priority: 11)
-[ 67% 21241/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 11)
+[ 70% 22064/31503] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp (priority: 11)
+[ 70% 22065/31503] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp (priority: 11)
+[ 70% 22066/31503] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/backtrace.cpp (priority: 11)
+[ 70% 22067/31503] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/gwp_asan.cpp (priority: 11)
+[ 70% 22068/31503] //system/core/debuggerd:libdebuggerd clang++ libdebuggerd/open_files_list.cpp (priority: 11)
