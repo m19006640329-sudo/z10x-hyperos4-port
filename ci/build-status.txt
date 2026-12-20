@@ -1,14 +1,14 @@
-Sun Dec 20 04:04:02 UTC 2026
+Sun Dec 20 04:06:03 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   60G   86G  41% /
+/dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4646        4229          22        7112       10973
-Swap:          11263         170       11093
+Mem:           15988        4076        4547          23        7364       11541
+Swap:          11263         167       11096
 --- kernel ---
 --- build log tail ---
-[ 14% 4574/30697] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc] (priority: 30)
-[ 14% 4575/30697] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp (priority: 30)
-[ 14% 4576/30697] //external/rust/crates/bitflags:libbitflags rustc src/lib.rs [linux_glibc] (priority: 30)
-[ 14% 4577/30697] //bionic/libc:libc strip libc.so (priority: 30)
-[ 14% 4578/30697] //external/rust/crates/cexpr:libcexpr rustc src/lib.rs [linux_glibc] (priority: 30)
+[ 20% 6282/30697] //external/libcxxabi:libc++abi clang++ src/cxa_aux_runtime.cpp (priority: 27)
+[ 20% 6283/30697] //external/libcxx:libc++_static clang++ src/vector.cpp (priority: 27)
+[ 20% 6284/30697] //external/libcxxabi:libc++abi clang++ src/cxa_default_handlers.cpp (priority: 27)
+[ 20% 6285/30697] //external/libcxxabi:libc++abi clang++ src/cxa_exception.cpp (priority: 27)
+[ 20% 6286/30697] //external/libcxxabi:libc++abi clang++ src/cxa_exception_storage.cpp (priority: 27)
