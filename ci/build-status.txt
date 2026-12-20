@@ -1,14 +1,14 @@
-Sun Dec 20 04:34:18 UTC 2026
+Sun Dec 20 05:05:26 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  44% /
+/dev/root       146G   55G   91G  38% /
                total        used        free      shared  buff/cache   available
-Mem:           15988         590        4539          32       10859       15019
-Swap:          11263         137       11126
+Mem:           15988       13894         439          11        1654        1736
+Swap:          11263         303       10960
 --- kernel ---
 --- build log tail ---
-echo "module assemble_vintf missing dependencies: libvts_vintf_test_common" && false
-module assemble_vintf missing dependencies: libvts_vintf_test_common
-[ 67% 20600/30697] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp [arm] (priority: 11)
-ninja: build stopped: subcommand failed.
-04:34:06 ninja failed with: exit status 1
+[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
+[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
