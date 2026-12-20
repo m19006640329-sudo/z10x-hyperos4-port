@@ -1,14 +1,14 @@
-Sun Dec 20 07:09:36 UTC 2026
+Sun Dec 20 07:11:37 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   84G  43% /
+/dev/root       146G   63G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4263        2716          30        9009       11348
-Swap:          11263         150       11113
+Mem:           15988        4244        2476          30        9267       11366
+Swap:          11263         149       11114
 --- kernel ---
 --- build log tail ---
-[ 50% 15983/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/default_value_objectwriter.cc [arm] (priority: 14)
-[ 50% 15984/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/field_mask_utility.cc [arm] (priority: 14)
-[ 50% 15985/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_escaping.cc [arm] (priority: 14)
-[ 50% 15986/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_objectwriter.cc [arm] (priority: 14)
-[ 50% 15987/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_stream_parser.cc [arm] (priority: 14)
+[ 52% 16602/31503] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp (priority: 13)
+[ 52% 16603/31503] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp (priority: 13)
+[ 52% 16604/31503] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp (priority: 13)
+[ 52% 16605/31503] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp (priority: 13)
+[ 52% 16606/31503] //bootable/recovery:libaosprecovery clang++ install/install.cpp (priority: 13)
