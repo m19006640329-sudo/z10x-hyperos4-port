@@ -1,14 +1,14 @@
-Sun Dec 20 05:45:51 UTC 2026
+Sun Dec 20 05:47:53 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4122        3042          30        8823       11489
-Swap:          11263         160       11103
+Mem:           15988        4385        2634          30        8968       11225
+Swap:          11263         159       11104
 --- kernel ---
 --- build log tail ---
-[ 49% 15476/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbidata.cpp [linux_glibc] (priority: 14)
-[ 49% 15477/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbinode.cpp [linux_glibc] (priority: 14)
-[ 49% 15478/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbirb.cpp [linux_glibc] (priority: 14)
-[ 49% 15479/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbiscan.cpp [linux_glibc] (priority: 14)
-[ 49% 15480/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbisetb.cpp [linux_glibc] (priority: 14)
+[ 50% 16014/31419] //system/core/fs_mgr/libsnapshot:libsnapshot_init protoc android/snapshot/snapshot.proto (priority: 14)
+[ 50% 16015/31419] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder protoc android/snapshot/snapshot.proto (priority: 14)
+[ 50% 16016/31419] //system/core/libsparse:libsparse generate toc libsparse.so (priority: 14)
+[ 50% 16017/31419] //external/sqlite/dist:libsqlite strip libsqlite.so (priority: 14)
+[ 50% 16018/31419] //external/boringssl:libssl strip libssl.so (priority: 14)
