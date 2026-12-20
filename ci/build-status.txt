@@ -1,14 +1,14 @@
-Sun Dec 20 08:23:56 UTC 2026
+Sun Dec 20 08:25:57 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4233        4367          24        7386       11383
+Mem:           15987        3966        4434          24        7587       11650
 Swap:          11263         299       10964
 --- kernel ---
 --- build log tail ---
-[ 28% 9077/31503] //prebuilts/rust:libcompiler_builtins.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/compiler_builtins/src/lib.rs (priority: 21)
-[ 28% 9078/31503] //external/boringssl:libcrypto generate toc libcrypto.so (priority: 21)
-[ 28% 9079/31503] //system/core/libcrypto_utils:libcrypto_utils generate toc libcrypto_utils.so (priority: 21)
-[ 28% 9080/31503] //system/core/libcrypto_utils:libcrypto_utils clang++ android_pubkey.cpp [arm] (priority: 21)
-[ 28% 9081/31503] //system/core/libcrypto_utils:libcrypto_utils clang++ android_pubkey.cpp (priority: 21)
+[ 32% 10272/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaIfaceCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 19)
+[ 32% 10273/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetwork => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 19)
+[ 32% 10274/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetworkCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetworkCallback_inheritance_hierarchy.json' (priority: 19)
+[ 32% 10275/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicant => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 19)
+[ 32% 10276/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaIface => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 19)
