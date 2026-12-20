@@ -1,14 +1,14 @@
-Sun Dec 20 07:11:37 UTC 2026
+Sun Dec 20 07:13:38 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   84G  43% /
+/dev/root       146G   63G   83G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4244        2476          30        9267       11366
-Swap:          11263         149       11114
+Mem:           15988        4304        2207          30        9476       11307
+Swap:          11263         148       11115
 --- kernel ---
 --- build log tail ---
-[ 52% 16602/31503] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp (priority: 13)
-[ 52% 16603/31503] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp (priority: 13)
-[ 52% 16604/31503] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp (priority: 13)
-[ 52% 16605/31503] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp (priority: 13)
-[ 52% 16606/31503] //bootable/recovery:libaosprecovery clang++ install/install.cpp (priority: 13)
+[ 55% 17450/31503] //external/zstd:libzstd clang lib/compress/fse_compress.c (priority: 13)
+[ 55% 17451/31503] //test/vts-testcase/hal/treble/vintf/libvts_vintf_test_common:libvts_vintf_test_common clang++ common.cpp [linux_glibc] (priority: 13)
+[ 55% 17452/31503] //external/zstd:libzstd clang lib/compress/hist.c (priority: 13)
+[ 55% 17453/31503] //external/zstd:libzstd clang lib/compress/huf_compress.c (priority: 13)
+[ 55% 17454/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c (priority: 13)
