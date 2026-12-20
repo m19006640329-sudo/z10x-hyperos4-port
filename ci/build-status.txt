@@ -1,14 +1,14 @@
-Sun Dec 20 06:33:16 UTC 2026
+Sun Dec 20 06:35:17 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   59G   87G  41% /
+/dev/root       146G   60G   87G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4136        6634          14        5218       11491
-Swap:          11263         183       11080
+Mem:           15988        4349        6184          17        5454       11275
+Swap:          11263         178       11085
 --- kernel ---
 --- build log tail ---
-[  4% 1451/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 53)
-[  4% 1452/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 53)
-[  4% 1453/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 53)
-[  4% 1454/31503] //external/rust/crates/protobuf-parse:libprotobuf_parse rustc src/lib.rs [linux_glibc] (priority: 53)
-[  4% 1455/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/descriptor.cc [linux_glibc] (priority: 53)
+[  5% 1655/31503] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c [arm] (priority: 49)
+[  5% 1656/31503] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtbrand/android_arm_armv8-a/crtbrand.o (priority: 49)
+[  5% 1657/31503] cp /mnt/fox_14.1/out/host/linux-x86/bin/dep_fixer (priority: 49)
+[  5% 1658/31503] //external/fmtlib:fmtlib clang++ src/format.cc [linux_glibc] (priority: 49)
+[  5% 1659/31503] //external/rust/crates/protobuf-codegen:libprotobuf_codegen rustc src/lib.rs [linux_glibc] (priority: 52)
