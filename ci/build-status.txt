@@ -1,14 +1,14 @@
-Sun Dec 20 04:06:03 UTC 2026
+Sun Dec 20 04:08:04 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4076        4547          23        7364       11541
-Swap:          11263         167       11096
+Mem:           15988        4426        3770          23        7792       11191
+Swap:          11263         166       11097
 --- kernel ---
 --- build log tail ---
-[ 20% 6282/30697] //external/libcxxabi:libc++abi clang++ src/cxa_aux_runtime.cpp (priority: 27)
-[ 20% 6283/30697] //external/libcxx:libc++_static clang++ src/vector.cpp (priority: 27)
-[ 20% 6284/30697] //external/libcxxabi:libc++abi clang++ src/cxa_default_handlers.cpp (priority: 27)
-[ 20% 6285/30697] //external/libcxxabi:libc++abi clang++ src/cxa_exception.cpp (priority: 27)
-[ 20% 6286/30697] //external/libcxxabi:libc++abi clang++ src/cxa_exception_storage.cpp (priority: 27)
+[ 26% 8275/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp (priority: 23)
+[ 26% 8276/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp (priority: 23)
+[ 26% 8277/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp (priority: 23)
+[ 26% 8278/30697] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp (priority: 23)
+[ 26% 8279/30697] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp (priority: 23)
