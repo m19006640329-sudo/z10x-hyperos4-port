@@ -1,14 +1,14 @@
-Sun Dec 20 08:38:04 UTC 2026
+Sun Dec 20 08:40:05 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4208        2991          29        8788       11403
-Swap:          11263         288       10975
+Mem:           15987        4187        2812          29        8987       11424
+Swap:          11263         287       10976
 --- kernel ---
 --- build log tail ---
-[ 48% 15137/31503] //bionic/libc:crtbegin_so remove addrsig crtbegin_so.o [apex31] (priority: 14)
-[ 48% 15138/31503] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S (priority: 14)
-[ 48% 15139/31503] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtend_android/android_recovery_arm64_armv8-a/crtend_android.o (priority: 14)
-[ 48% 15140/31503] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtend_so/android_arm64_armv8-a_apex31/crtend_so.o (priority: 14)
-[ 48% 15141/31503] //external/e2fsprogs/misc:e2freefrag link e2freefrag (priority: 14)
+[ 50% 15946/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/strutil.cc [arm] (priority: 14)
+[ 50% 15947/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [arm] (priority: 14)
+[ 50% 15948/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format_lite.cc [arm] (priority: 14)
+[ 50% 15949/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [arm] (priority: 14)
+[ 50% 15950/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [arm] (priority: 14)
