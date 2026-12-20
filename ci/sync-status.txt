@@ -1,29 +1,29 @@
-Sun Dec 20 02:14:58 UTC 2026
+Sun Dec 20 02:16:41 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   57G   17G  78% /
+/dev/root        73G   52G   21G  72% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           2           0           4           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-4095100 66.4 git
-92320  1.3 provjobd3935022
-45032  0.1 Runner.Listener
+88996  1.4 provjobd3935022
 44052  0.0 multipathd
-37832  0.1 python3
-37176  0.4 Runner.Worker
-32440  0.0 python3
+42528  0.1 Runner.Listener
+32016  0.4 Runner.Worker
+20404  0.0 snapd
+18244  0.0 php-fpm8.1
+16864  0.1 python3
 --- du top ---
-106M	/mnt/fox_14.1/art
-110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
+160M	/mnt/fox_14.1/bootable
+340M	/mnt/fox_14.1/vendor
 355M	/mnt/fox_14.1/packages
-693M	/mnt/fox_14.1/system
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-30G	/mnt/fox_14.1/prebuilts
+23G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-5.1G	/mnt/fox_14.1/.repo
+5.8G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 195M	/mnt/fox_14.1/prebuilts/gcc
 383M	/mnt/fox_14.1/prebuilts/tools
@@ -34,36 +34,66 @@ Swap:              2           0           2
 3.4G	/mnt/fox_14.1/prebuilts/clang
 3.8G	/mnt/fox_14.1/prebuilts/jdk
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-14G	/mnt/fox_14.1/prebuilts/rust
+6.4G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+11373:error: external/rust/crates/twox-hash/: platform/external/rust/crates/twox-hash checkout 4933629b65c20b10c899a33bb8fc50f2239b8f6d
+11374:error: The following untracked working tree files would be overwritten by checkout:
+11399:error: external/rust/crates/downcast-rs/: platform/external/rust/crates/downcast-rs checkout ac5a400ab81552328f713c1237ad0b74a4ff40fa
+11400:error: The following untracked working tree files would be overwritten by checkout:
+11417:	src/error.rs
+11425:error: external/rust/crates/hex/: platform/external/rust/crates/hex checkout 37247afd3f489ac99218636de5da1ceb24a4b0b2
+11426:error: The following untracked working tree files would be overwritten by checkout:
+11444:error: external/rust/crates/predicates-core/: platform/external/rust/crates/predicates-core checkout e3add1d9cc9a13d487ce63bca96cf9bc426add6d
+11445:error: The following untracked working tree files would be overwritten by checkout:
+11488:error: external/rust/crates/static_assertions/: platform/external/rust/crates/static_assertions checkout 779c9f3c5e8565e69482981452ccb688712d1611
+11489:error: The following untracked working tree files would be overwritten by checkout:
+11504:error: external/rust/crates/data-encoding/: platform/external/rust/crates/data-encoding checkout fd8fa51405d1506e633ee80320e737c07f334887
+11505:error: The following untracked working tree files would be overwritten by checkout:
+11530:error: external/rust/crates/itoa/: platform/external/rust/crates/itoa checkout d0ecc015a4a48bf644a55629df1048f8ff73f62c
+11531:error: The following untracked working tree files would be overwritten by checkout:
+11546:error: device/qcom/common/: android_device_qcom_common checkout 2cf934339972feb6f711e5ad182b82157269c7f3
+11547:error: The following untracked working tree files would be overwritten by checkout:
+11563:error: external/obstack/: platform/external/obstack checkout 9a2c12f67dfc425b788c970dc70f439fbe1ab9c6
+11564:error: The following untracked working tree files would be overwritten by checkout:
+11581:error: hardware/qcom-caf/bootctrl/: android_hardware_qcom_bootctrl checkout 581fb573e1e26168f7fd56f5ad84ce75d92fe623
+11582:error: The following untracked working tree files would be overwritten by checkout:
+11600:error: external/rust/crates/foreign-types/: platform/external/rust/crates/foreign-types checkout 8a2499156115c043f739034522f5f38a0253a9c5
+11601:error: The following untracked working tree files would be overwritten by checkout:
+11616:error: external/rust/crates/googletest_macro/: platform/external/rust/crates/googletest_macro checkout 83e6205783b252afe435716a1e5b369313371451
+11617:error: Unable to fully sync the tree
+11618:error: Checking out local projects failed.
+11722:external/rust/crates/thiserror
+11780:Try re-running with "-j1 --fail-fast" to exit at the first error.
+11782:Repo command failed due to the following `SyncError` errors:
+11788:+155 additional errors...
 --- tail sync.log ---
-[phase_sync] syncing 163 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   22G   52G  30% /
-963M	.repo
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   48G  36% /
-2.3G	.repo
-[phase_sync] syncing 13 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   44G   30G  60% /
-7.2G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-[phase_sync] default clang: clang-r510928
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   24G  69% /
-3.4G	prebuilts/clang
-11G	.repo
-[phase_sync] dropping .repo object stores before rust phase
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   40G   34G  55% /
-[phase_sync] syncing 1 projects
+patching file core/fs_mgr/liblp/include/liblp/builder.h
+-- The twrp-14 system/ has been patched successfully
+-- Patching the twrp-14 vendor/twrp ...
+patching file build/soong/Android.bp
+patching file config/BoardConfigSoong.mk
+-- The twrp-14 vendor/twrp has been patched successfully
+-- Cloning the fox_14.1 system/update_engine ...
+Cloning into '/mnt/fox_14.1/system/update_engine'...
+-- fox_14.1 system/update_engine successfully cloned.
+-- Cloning the fox_14.1 system/vold ...
+Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
+-- fox_14.1 external/zstd successfully cloned.
+-- Cloning se_omapi ...
+Cloning into 'external/se_omapi'...
+-- se_omapi has been cloned successfully
+-- Moving the TWRP recovery sources to /tmp
+-- Pulling the OrangeFox recovery sources ...
+Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Sun Dec 20 02:16:50 UTC 2026
+-- Start time=Sun Dec 20 01:52:33 UTC 2026
+-- Now, clone your device trees to the correct locations!
