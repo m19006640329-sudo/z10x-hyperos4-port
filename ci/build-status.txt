@@ -1,14 +1,14 @@
-Sun Dec 20 04:00:00 UTC 2026
+Sun Dec 20 04:02:01 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   59G   87G  41% /
+/dev/root       146G   60G   86G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4941        4906          20        6141       10679
-Swap:          11263         174       11089
+Mem:           15988        4542        4754          21        6691       11077
+Swap:          11263         171       11092
 --- kernel ---
 --- build log tail ---
-[  7% 2218/30697] //external/boringssl:libcrypto clang src/crypto/thread.c (priority: 46)
-[  7% 2219/30697] //external/boringssl:libcrypto clang src/crypto/thread_none.c (priority: 46)
-[  7% 2220/30697] //external/boringssl:libcrypto clang src/crypto/thread_pthread.c (priority: 46)
-[  7% 2221/30697] //external/boringssl:libcrypto clang src/crypto/thread_win.c (priority: 46)
-[  7% 2222/30697] //external/boringssl:libcrypto clang src/crypto/trust_token/pmbtoken.c (priority: 46)
+[ 10% 3123/30697] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 38)
+[ 10% 3124/30697] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 38)
+[ 10% 3125/30697] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 38)
+[ 10% 3126/30697] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 38)
+[ 10% 3127/30697] //bionic/libm:libm generate stubs libm.map.txt (priority: 38)
