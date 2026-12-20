@@ -1,14 +1,14 @@
-Sun Dec 20 08:21:54 UTC 2026
+Sun Dec 20 08:23:56 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4306        4496          24        7185       11310
-Swap:          11263         300       10963
+Mem:           15987        4233        4367          24        7386       11383
+Swap:          11263         299       10964
 --- kernel ---
 --- build log tail ---
-[ 27% 8513/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 23)
-[ 27% 8514/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 23)
-[ 27% 8515/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 23)
-[ 27% 8516/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 23)
-[ 27% 8517/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 23)
+[ 28% 9077/31503] //prebuilts/rust:libcompiler_builtins.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/compiler_builtins/src/lib.rs (priority: 21)
+[ 28% 9078/31503] //external/boringssl:libcrypto generate toc libcrypto.so (priority: 21)
+[ 28% 9079/31503] //system/core/libcrypto_utils:libcrypto_utils generate toc libcrypto_utils.so (priority: 21)
+[ 28% 9080/31503] //system/core/libcrypto_utils:libcrypto_utils clang++ android_pubkey.cpp [arm] (priority: 21)
+[ 28% 9081/31503] //system/core/libcrypto_utils:libcrypto_utils clang++ android_pubkey.cpp (priority: 21)
