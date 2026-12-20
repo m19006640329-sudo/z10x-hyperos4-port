@@ -1,14 +1,14 @@
-Sun Dec 20 06:59:31 UTC 2026
+Sun Dec 20 07:01:32 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4468        3330          30        8190       11143
+Mem:           15988        4219        3371          30        8397       11392
 Swap:          11263         151       11112
 --- kernel ---
 --- build log tail ---
-[ 40% 12613/31503] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp (priority: 17)
-[ 40% 12614/31503] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp (priority: 17)
-[ 40% 12615/31503] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp (priority: 17)
-[ 40% 12616/31503] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp (priority: 17)
-[ 40% 12617/31503] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp (priority: 17)
+[ 42% 13532/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/coded_stream.cc [linux_glibc] (priority: 16)
+[ 42% 13533/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream.cc [linux_glibc] (priority: 16)
+[ 42% 13534/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl.cc [linux_glibc] (priority: 16)
+[ 42% 13535/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc [linux_glibc] (priority: 16)
+[ 42% 13536/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/map.cc [linux_glibc] (priority: 16)
