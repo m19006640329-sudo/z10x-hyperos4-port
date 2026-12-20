@@ -1,14 +1,14 @@
-Sun Dec 20 09:00:17 UTC 2026
+Sun Dec 20 09:02:18 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   65G   81G  45% /
+/dev/root       146G   66G   80G  46% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4205         834          28       10947       11406
-Swap:          11263         288       10975
+Mem:           15987         563        3769          28       11654       15049
+Swap:          11263         276       10987
 --- kernel ---
 --- build log tail ---
-[ 94% 29912/31503] //external/boringssl:libssl clang++ src/ssl/ssl_key_share.cc [linux_glibc] (priority: 9)
-[ 94% 29913/31503] //external/boringssl:libssl clang++ src/ssl/ssl_privkey.cc [linux_glibc] (priority: 9)
-[ 94% 29914/31503] //external/boringssl:libssl clang++ src/ssl/ssl_lib.cc [linux_glibc] (priority: 9)
-[ 94% 29915/31503] //external/boringssl:libssl clang++ src/ssl/ssl_stat.cc [linux_glibc] (priority: 9)
-[ 94% 29916/31503] //external/boringssl:libssl clang++ src/ssl/ssl_session.cc [linux_glibc] (priority: 9)
+	at com.android.recovery.tools.ImageGenerator.generateImage(ImageGenerator.java:601)
+	at com.android.recovery.tools.ImageGenerator.main(ImageGenerator.java:751)
+[ 99% 31500/31503] Install: /mnt/fox_14.1/out/host/linux-x86/bin/mkbootimg (priority: 3)
+ninja: build stopped: subcommand failed.
+09:01:39 ninja failed with: exit status 1
