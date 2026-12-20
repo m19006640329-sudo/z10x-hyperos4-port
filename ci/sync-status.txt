@@ -1,18 +1,18 @@
-Sun Dec 20 09:14:26 UTC 2026
+Sun Dec 20 09:15:59 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   35G  111G  24% /
+/dev/root       146G   45G  101G  31% /
                total        used        free      shared  buff/cache   available
 Mem:              15           0           0           0          14          14
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-135320 0.4 Runner.Worker
-123172 69.9 git
-120812 0.4 provjobd1444735
-107048 0.2 Runner.Listener
-82612 14.5 git
+136492 0.4 Runner.Worker
+129800 40.0 git
+119180 0.4 provjobd1444735
+106744 0.1 Runner.Listener
 72492  0.0 dockerd
-66420 42.2 git
+49748  0.0 php-fpm8.1
+44016  0.0 multipathd
 --- du top ---
 110M	/mnt/fox_14.1/libcore
 119M	/mnt/fox_14.1/hardware
@@ -21,25 +21,22 @@ Swap:              2           0           2
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.2G	/mnt/fox_14.1/external
-4.5G	/mnt/fox_14.1/prebuilts
+13G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-6.6G	/mnt/fox_14.1/.repo
+8.5G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
+383M	/mnt/fox_14.1/prebuilts/tools
 437M	/mnt/fox_14.1/prebuilts/clang-tools
 602M	/mnt/fox_14.1/prebuilts/go
 770M	/mnt/fox_14.1/prebuilts/build-tools
-2.3G	/mnt/fox_14.1/prebuilts/jdk
+2.6G	/mnt/fox_14.1/prebuilts/misc
+3.8G	/mnt/fox_14.1/prebuilts/jdk
+4.1G	/mnt/fox_14.1/prebuilts/sdk
 --- log errors ---
 --- tail sync.log ---
-**************
-*** Syncing will take a *VERY* long time
-**************
--- Starting the script ...
--- The new build system will be located in "/mnt/fox_14.1"
--- Initialising the twrp-14 minimal manifest repo ...
 
 repo has been initialized in /mnt/fox_14.1
 -- Done.
@@ -64,3 +61,9 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   27G  119G  19% /
 2.6G	.repo
 [phase_sync] syncing 13 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   44G  102G  31% /
+7.6G	.repo
+[phase_sync] syncing 1 projects
