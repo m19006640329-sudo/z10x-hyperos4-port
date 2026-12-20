@@ -1,14 +1,14 @@
-Sun Dec 20 04:28:15 UTC 2026
+Sun Dec 20 04:30:16 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   63G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4233        1496          32       10258       11376
-Swap:          11263         151       11112
+Mem:           15988        4180        1401          32       10406       11429
+Swap:          11263         149       11114
 --- kernel ---
 --- build log tail ---
-[ 55% 17161/30697] //external/libbrillo:libbrillo clang++ brillo/errors/error.cc (priority: 12)
-[ 55% 17162/30697] //external/libbrillo:libbrillo clang++ brillo/errors/error_codes.cc (priority: 12)
-[ 55% 17163/30697] //external/libbrillo:libbrillo clang++ brillo/flag_helper.cc (priority: 12)
-[ 55% 17164/30697] //external/libbrillo:libbrillo clang++ brillo/key_value_store.cc (priority: 12)
-[ 55% 17165/30697] //external/libbrillo:libbrillo clang++ brillo/message_loops/message_loop.cc (priority: 12)
+[ 60% 18618/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-bignum.cpp [linux_glibc] (priority: 12)
+[ 60% 18619/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-fast-dtoa.cpp [linux_glibc] (priority: 12)
+[ 60% 18620/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-strtod.cpp [linux_glibc] (priority: 12)
+[ 60% 18621/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-string-to-double.cpp [linux_glibc] (priority: 12)
+[ 60% 18622/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ dtitvfmt.cpp [linux_glibc] (priority: 12)
