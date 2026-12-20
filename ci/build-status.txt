@@ -1,14 +1,14 @@
-Sun Dec 20 03:12:26 UTC 2026
+Sun Dec 20 03:14:27 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1193        1997          17        4746        6410
-Swap:          11263        3033        8230
+Mem:            7937         433        2652          17        4851        7170
+Swap:          11263         227       11036
 --- kernel ---
 --- build log tail ---
-[ 19% 6100/30694] //system/security/keystore2/aidl:android.security.compat-ndk clang++ android/security/compat/IKeystoreCompatService.cpp (priority: 27)
-[ 19% 6101/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 27)
-[ 19% 6102/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 27)
-[ 19% 6103/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Domain.cpp (priority: 27)
-[ 19% 6104/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 27)
+echo "module guava-both missing dependencies: jsr305" && false
+module guava-both missing dependencies: jsr305
+[ 20% 6394/30694] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 clang++ android/hardware/keymaster/3.0/KeymasterDeviceAll.cpp [arm] (priority: 26)
+ninja: build stopped: subcommand failed.
+03:13:32 ninja failed with: exit status 1
