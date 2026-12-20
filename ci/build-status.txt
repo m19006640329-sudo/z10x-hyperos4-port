@@ -1,14 +1,14 @@
-Sun Dec 20 06:51:26 UTC 2026
+Sun Dec 20 06:53:28 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4303        4183          24        7501       11314
-Swap:          11263         160       11103
+Mem:           15988        4138        4235          24        7613       11478
+Swap:          11263         159       11104
 --- kernel ---
 --- build log tail ---
-[ 29% 9389/31503] //hardware/interfaces/radio/aidl:android.hardware.radio_interface export types for android.hardware.radio/3 (priority: 20)
-[ 29% 9390/31503] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk generate toc android.hardware.security.keymint-V3-ndk.so [arm] (priority: 20)
-[ 29% 9391/31503]  (priority: 20)
-[ 29% 9392/31503] //external/sqlite/dist:libsqlite clang sqlite3.c (priority: 21)
-[ 29% 9393/31503] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk clang++ android/hardware/security/keymint/DeviceInfo.cpp [arm] (priority: 20)
+[ 33% 10417/31503] //system/tools/hidl/metadata:hidl_metadata_parser clang++ parser.cpp [linux_glibc] (priority: 19)
+[ 33% 10418/31503] //external/icu/libandroidicu:libandroidicu link libandroidicu.so [arm] (priority: 19)
+[ 33% 10419/31503] //external/icu/libandroidicu:libandroidicu generate stubs libandroidicu.map.txt (priority: 19)
+[ 33% 10420/31503] //external/icu/libandroidicuinit:libandroidicuinit static link libandroidicuinit.a (priority: 19)
+[ 33% 10421/31503] //external/avb:libavb clang libavb/boringssl/sha.c [arm] (priority: 19)
