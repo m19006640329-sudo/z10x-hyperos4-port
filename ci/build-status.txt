@@ -1,14 +1,14 @@
-Sun Dec 20 05:33:45 UTC 2026
+Sun Dec 20 05:35:46 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4165        3976          29        7846       11446
+Mem:           15988        4212        3752          30        8023       11399
 Swap:          11263         166       11097
 --- kernel ---
 --- build log tail ---
-[ 36% 11571/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ binder.cpp (priority: 18)
-[ 36% 11572/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ file_wait.cpp (priority: 18)
-[ 36% 11573/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ blockdev.cpp (priority: 18)
-[ 36% 11574/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_format.cpp (priority: 18)
-[ 36% 11575/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_dm_linear.cpp (priority: 18)
+[ 38% 12086/31419] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so [arm] (priority: 17)
+[ 38% 12087/31419] //hardware/interfaces/health/1.0:android.hardware.health@1.0 strip android.hardware.health@1.0.so (priority: 17)
+[ 38% 12088/31419] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so (priority: 17)
+[ 38% 12089/31419] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so (priority: 17)
+[ 38% 12090/31419] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 clang++ android/hardware/gatekeeper/1.0/GatekeeperAll.cpp (priority: 17)
