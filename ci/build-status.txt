@@ -1,14 +1,14 @@
-Sun Dec 20 04:22:12 UTC 2026
+Sun Dec 20 04:24:13 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4260        2333          32        9394       11348
-Swap:          11263         153       11110
+Mem:           15988        4769        1635          32        9583       10840
+Swap:          11263         152       11111
 --- kernel ---
 --- build log tail ---
-[ 45% 13997/30697] //system/vold:libvold clang++ model/Disk.cpp (priority: 15)
-[ 45% 13998/30697] //system/vold:libvold clang++ model/ObbVolume.cpp (priority: 15)
-[ 45% 13999/30697] //system/vold:libvold clang++ model/PrivateVolume.cpp (priority: 15)
-[ 45% 14000/30697] //system/vold:libvold clang++ model/PublicVolume.cpp (priority: 15)
-[ 45% 14001/30697] //system/vold:libvold clang++ model/StubVolume.cpp (priority: 15)
+[ 48% 15012/30697] //external/libncurses:libncurses clang ncurses/base/lib_initscr.c (priority: 14)
+[ 48% 15013/30697] //external/libncurses:libncurses clang ncurses/base/lib_insch.c (priority: 14)
+[ 48% 15014/30697] //external/libncurses:libncurses clang ncurses/base/lib_insdel.c (priority: 14)
+[ 48% 15015/30697] //external/libncurses:libncurses clang ncurses/base/lib_insnstr.c (priority: 14)
+[ 48% 15016/30697] //external/libncurses:libncurses clang ncurses/base/lib_instr.c (priority: 14)
