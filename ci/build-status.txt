@@ -1,14 +1,14 @@
-Sun Dec 20 08:05:45 UTC 2026
+Sun Dec 20 08:07:47 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   58G   88G  40% /
+/dev/root       146G   59G   87G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        6615        7686          13        1685        9011
-Swap:          11263         317       10946
+Mem:           15987        5116        5748          18        5122       10505
+Swap:          11263         308       10955
 --- kernel ---
 --- build log tail ---
-build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/framework/tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/framework/loganalysis.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/framework/compatibility-host-util.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/framework/compatibility-tradefed.jar has no license metadata
-build/make/core/tasks/tools/compatibility.mk:74: warning: /mnt/fox_14.1/out/host/linux-x86/bin/test-utils-script has no license metadata
+[  4% 1446/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/time.cc [linux_glibc] (priority: 53)
+[  4% 1447/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/wire_format_lite.cc [linux_glibc] (priority: 53)
+[  4% 1448/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 53)
+[  4% 1449/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 53)
+[  4% 1450/31503] //external/protobuf:libprotoc clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 53)
