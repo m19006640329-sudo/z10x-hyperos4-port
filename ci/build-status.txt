@@ -1,14 +1,14 @@
-Sun Dec 20 04:30:16 UTC 2026
+Sun Dec 20 04:32:17 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   84G  43% /
+/dev/root       146G   63G   83G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4180        1401          32       10406       11429
+Mem:           15988        4316        1042          32       10629       11292
 Swap:          11263         149       11114
 --- kernel ---
 --- build log tail ---
-[ 60% 18618/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-bignum.cpp [linux_glibc] (priority: 12)
-[ 60% 18619/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-fast-dtoa.cpp [linux_glibc] (priority: 12)
-[ 60% 18620/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-strtod.cpp [linux_glibc] (priority: 12)
-[ 60% 18621/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-string-to-double.cpp [linux_glibc] (priority: 12)
-[ 60% 18622/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ dtitvfmt.cpp [linux_glibc] (priority: 12)
+[ 63% 19541/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfSection.cpp (priority: 12)
+[ 63% 19542/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Elf.cpp (priority: 12)
+[ 63% 19543/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterfaceArm.cpp (priority: 12)
+[ 63% 19544/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterface.cpp (priority: 12)
+[ 63% 19545/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Global.cpp (priority: 12)
