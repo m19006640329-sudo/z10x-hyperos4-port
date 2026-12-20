@@ -1,14 +1,14 @@
-Sun Dec 20 04:02:01 UTC 2026
+Sun Dec 20 04:04:02 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4542        4754          21        6691       11077
-Swap:          11263         171       11092
+Mem:           15988        4646        4229          22        7112       10973
+Swap:          11263         170       11093
 --- kernel ---
 --- build log tail ---
-[ 10% 3123/30697] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 38)
-[ 10% 3124/30697] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 38)
-[ 10% 3125/30697] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 38)
-[ 10% 3126/30697] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 38)
-[ 10% 3127/30697] //bionic/libm:libm generate stubs libm.map.txt (priority: 38)
+[ 14% 4574/30697] //external/rust/crates/bindgen:libbindgen cp out [linux_glibc] (priority: 30)
+[ 14% 4575/30697] //bionic/libc/async_safe:libasync_safe clang++ async_safe_log.cpp (priority: 30)
+[ 14% 4576/30697] //external/rust/crates/bitflags:libbitflags rustc src/lib.rs [linux_glibc] (priority: 30)
+[ 14% 4577/30697] //bionic/libc:libc strip libc.so (priority: 30)
+[ 14% 4578/30697] //external/rust/crates/cexpr:libcexpr rustc src/lib.rs [linux_glibc] (priority: 30)
