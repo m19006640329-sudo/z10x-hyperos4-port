@@ -1,14 +1,14 @@
-Sun Dec 20 05:57:59 UTC 2026
+Sun Dec 20 06:00:00 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  43% /
+/dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4257        1819          30        9912       11353
+Mem:           15988        4406        1458          30       10123       11205
 Swap:          11263         158       11105
 --- kernel ---
 --- build log tail ---
-[ 64% 20285/31419] //system/update_engine:libupdate_engine_boot_control clang++ aosp/cleanup_previous_update_action.cc (priority: 12)
-[ 64% 20286/31419] //system/update_engine:libupdate_engine_boot_control clang++ aosp/dynamic_partition_utils.cc (priority: 12)
-[ 64% 20287/31419] //external/liburing:liburing clang src/queue.c (priority: 12)
-[ 64% 20288/31419] //external/liburing:liburing clang src/register.c (priority: 12)
-[ 64% 20289/31419] //external/liburing:liburing clang src/setup.c (priority: 12)
+[ 67% 21279/31419] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so (priority: 11)
+[ 67% 21280/31419] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 11)
+[ 67% 21281/31419] //system/security/keystore2/aidl:android.security.maintenance-ndk static link android.security.maintenance-ndk.a (priority: 11)
+[ 67% 21282/31419] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 11)
+[ 67% 21283/31419] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm] (priority: 11)
