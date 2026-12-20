@@ -1,14 +1,14 @@
-Sun Dec 20 08:54:13 UTC 2026
+Sun Dec 20 08:56:14 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   64G   82G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4188        1069          29       10729       11422
-Swap:          11263         280       10983
+Mem:           15987        4454         445          29       11087       11156
+Swap:          11263         278       10985
 --- kernel ---
 --- build log tail ---
-[ 72% 22856/31503] //external/boringssl:libssl clang++ src/ssl/extensions.cc (priority: 11)
-[ 72% 22857/31503] //external/boringssl:libssl clang++ src/ssl/handoff.cc (priority: 11)
-[ 72% 22858/31503] //external/boringssl:libssl clang++ src/ssl/handshake.cc (priority: 11)
-[ 72% 22859/31503] //external/boringssl:libssl clang++ src/ssl/handshake_client.cc (priority: 11)
-[ 72% 22860/31503] //external/boringssl:libssl clang++ src/ssl/handshake_server.cc (priority: 11)
+[ 75% 23639/31503] //external/ntfs-3g:fsck.ntfs link fsck.ntfs (priority: 10)
+[ 75% 23640/31503] //system/vold:fscryptpolicyget link fscryptpolicyget (priority: 10)
+[ 75% 23641/31503] //system/hwservicemanager:hwservicemanager link hwservicemanager (priority: 10)
+[ 75% 23642/31503] cp /mnt/fox_14.1/out/soong/.intermediates/external/icu/icu4c/source/stubdata/icu-data_host_i18n_apex/linux_glibc_common/icudt72l.dat (priority: 10)
+[ 75% 23643/31503] //external/icu/icu4j:icu4j jar [linux_glibc common] (priority: 10)
