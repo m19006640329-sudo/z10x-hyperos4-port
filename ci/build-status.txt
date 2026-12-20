@@ -1,14 +1,14 @@
-Sun Dec 20 02:58:17 UTC 2026
+Sun Dec 20 03:00:19 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   59G   14G  81% /
+/dev/root        73G   59G   14G  82% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        3156        1008          11        3772        4453
-Swap:          11263        1013       10250
+Mem:            7937        2554        1328          13        4054        5054
+Swap:          11263        1716        9547
 --- kernel ---
 --- build log tail ---
-[  5% 1841/30694] //external/boringssl:bcm_object clang win-aarch64/crypto/fipsmodule/p256_beeu-armv8-asm-win.S (priority: 48)
-[  6% 1842/30694] //external/boringssl:bcm_object clang win-aarch64/crypto/fipsmodule/sha1-armv8-win.S (priority: 48)
-[  6% 1843/30694] //external/boringssl:bcm_object clang win-aarch64/crypto/fipsmodule/sha256-armv8-win.S (priority: 48)
-[  6% 1844/30694] //external/boringssl:bcm_object clang win-aarch64/crypto/fipsmodule/sha512-armv8-win.S (priority: 48)
-[  6% 1845/30694] //external/boringssl:bcm_object clang win-aarch64/crypto/fipsmodule/vpaes-armv8-win.S (priority: 48)
+[  8% 2613/30694] //system/tools/hidl:libhidl-gen clang++ TypeDef.cpp [linux_glibc] (priority: 46)
+[  8% 2614/30694] //system/tools/hidl:libhidl-gen clang++ Type.cpp [linux_glibc] (priority: 46)
+[  8% 2615/30694] //system/tools/hidl:libhidl-gen clang++ VectorType.cpp [linux_glibc] (priority: 46)
+[  8% 2616/30694] //system/tools/hidl:libhidl-gen-ast clang++ Coordinator.cpp [linux_glibc] (priority: 46)
+[  8% 2617/30694] //system/tools/hidl:libhidl-gen-ast clang++ AST.cpp [linux_glibc] (priority: 46)
