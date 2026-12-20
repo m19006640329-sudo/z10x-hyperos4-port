@@ -1,29 +1,29 @@
-Sun Dec 20 09:25:12 UTC 2026
+Sun Dec 20 09:26:44 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   51G   95G  35% /
+/dev/root       146G   53G   94G  36% /
                total        used        free      shared  buff/cache   available
-Mem:              15           0           0           0          14          14
+Mem:              15           0           3           0          11          14
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-2088816 95.1 git
-136524 0.3 Runner.Worker
-118272 0.5 provjobd1444735
-111800 0.1 Runner.Listener
+136576 0.2 Runner.Worker
+118304 0.7 provjobd1444735
+112084 0.1 Runner.Listener
 72500  0.0 dockerd
 49748  0.0 php-fpm8.1
 44016  0.0 multipathd
+43632  0.0 containerd
 --- du top ---
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 408M	/mnt/fox_14.1/development
-693M	/mnt/fox_14.1/system
+717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.2G	/mnt/fox_14.1/external
-22G	/mnt/fox_14.1/prebuilts
+23G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-5.1G	/mnt/fox_14.1/.repo
+5.9G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 195M	/mnt/fox_14.1/prebuilts/gcc
 383M	/mnt/fox_14.1/prebuilts/tools
@@ -34,36 +34,66 @@ Swap:              2           0           2
 3.4G	/mnt/fox_14.1/prebuilts/clang
 3.8G	/mnt/fox_14.1/prebuilts/jdk
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-5.7G	/mnt/fox_14.1/prebuilts/rust
+6.4G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+10934:error: The following untracked working tree files would be overwritten by checkout:
+10960:	src/utils/error.rs
+10967:error: external/rust/crates/clap_derive/: platform/external/rust/crates/clap_derive checkout 7d4f59c380213bf605dac0438a09a1d44f6eb5a3
+10968:error: The following untracked working tree files would be overwritten by checkout:
+10994:error: external/rust/crates/configparser/: platform/external/rust/crates/configparser checkout cbe8d4c5247b00ab2265b263b264b38409111fc0
+10995:error: The following untracked working tree files would be overwritten by checkout:
+11019:error: external/rust/crates/userfaultfd-sys/: platform/external/rust/crates/userfaultfd-sys checkout 844da3c9eb6ef9bf3bbbc91a364d03d5efe1a9d9
+11020:error: The following untracked working tree files would be overwritten by checkout:
+11037:error: external/rust/crates/merge_derive/: platform/external/rust/crates/merge_derive checkout 92e5b251f24c5e6b5371a16eb3f39a5f90077f8f
+11038:error: The following untracked working tree files would be overwritten by checkout:
+11060:error: external/rust/crates/fallible-iterator/: platform/external/rust/crates/fallible-iterator checkout 83f1badb1d1cf11cec39d3ff2170dd51ff785c8f
+11061:error: The following untracked working tree files would be overwritten by checkout:
+11077:error: external/obstack/: platform/external/obstack checkout 9a2c12f67dfc425b788c970dc70f439fbe1ab9c6
+11078:error: The following untracked working tree files would be overwritten by checkout:
+11098:	src/error.rs
+11114:error: external/rust/crates/spki/: platform/external/rust/crates/spki checkout ba3ce1c587f96f36ae87dbd6526727c79c60a480
+11115:error: The following untracked working tree files would be overwritten by checkout:
+11135:error: external/rust/crates/bitreader/: platform/external/rust/crates/bitreader checkout 5605d1b9da0e412f1645c9747e5fee900cb4cfd0
+11136:error: The following untracked working tree files would be overwritten by checkout:
+11158:error: external/rust/crates/downcast/: platform/external/rust/crates/downcast checkout ce5de67f06c6bd969f8f622e83079000146a2262
+11159:error: The following untracked working tree files would be overwritten by checkout:
+11174:error: external/rust/crates/threadpool/: platform/external/rust/crates/threadpool checkout 25e2ab59d464f52afa3f5f9fb27d19fe723b8ac2
+11175:error: The following untracked working tree files would be overwritten by checkout:
+11196:error: external/rust/crates/bytemuck_derive/: platform/external/rust/crates/bytemuck_derive checkout 8cfe61d8e0e72a6e92f00d995a7a660e0b1fff1e
+11197:error: Unable to fully sync the tree
+11198:error: Checking out local projects failed.
+11217:external/error_prone
+11361:Try re-running with "-j1 --fail-fast" to exit at the first error.
+11363:Repo command failed due to the following `SyncError` errors:
+11369:+156 additional errors...
 --- tail sync.log ---
-[phase_sync] syncing 165 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   25G  121G  17% /
-2.2G	.repo
-[phase_sync] syncing 164 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   27G  119G  19% /
-2.6G	.repo
-[phase_sync] syncing 13 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   44G  102G  31% /
-7.6G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-[phase_sync] default clang: clang-r510928
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   51G   95G  35% /
-3.4G	prebuilts/clang
-11G	.repo
-[phase_sync] dropping .repo object stores before rust phase
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   40G  106G  28% /
-[phase_sync] syncing 1 projects
+system/update_engine
+test/vts-testcase/hal
+tools/platform-compat
+vendor/qcom/opensource/interfaces
+Try re-running with "-j1 --fail-fast" to exit at the first error.
+================================================================================
+Repo command failed due to the following `SyncError` errors:
+platform/packages/modules/AdServices checkout 50c6b795de14812a67eca6a83cb50ac7e74a0a2e 
+android_system_extras checkout a2dd28081e2113cd7cd64dc55feeb463b04c2fd3 
+android_external_icu checkout ac1ccb521023c03a2dcc4b8be4dd4dc15d7224b4 
+platform/system/unwinding checkout 8e95104a4f5a56a023b460dc90cc702251bfa1f0 
+platform/art checkout 842b5cbd6e02232a3c407a98271a525f5e8aaf84 
++156 additional errors...
+-- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
+patching file core/fs_mgr/liblp/builder.cpp
+patching file core/fs_mgr/liblp/builder_test.cpp
+patching file core/fs_mgr/liblp/include/liblp/builder.h
+-- The twrp-14 system/ has been patched successfully
+-- Patching the twrp-14 vendor/twrp ...
+patching file build/soong/Android.bp
+patching file config/BoardConfigSoong.mk
+-- The twrp-14 vendor/twrp has been patched successfully
+-- Cloning the fox_14.1 system/update_engine ...
+Cloning into '/mnt/fox_14.1/system/update_engine'...
+-- fox_14.1 system/update_engine successfully cloned.
+-- Cloning the fox_14.1 system/vold ...
+Cloning into '/mnt/fox_14.1/system/vold'...
+-- fox_14.1 system/vold successfully cloned.
+-- Cloning the fox_14.1 external/zstd ...
+Cloning into '/mnt/fox_14.1/external/zstd'...
