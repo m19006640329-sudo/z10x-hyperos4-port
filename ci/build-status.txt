@@ -1,14 +1,14 @@
-Sun Dec 20 05:35:46 UTC 2026
+Sun Dec 20 05:37:47 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4212        3752          30        8023       11399
-Swap:          11263         166       11097
+Mem:           15988        4116        3629          30        8243       11495
+Swap:          11263         163       11100
 --- kernel ---
 --- build log tail ---
-[ 38% 12086/31419] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so [arm] (priority: 17)
-[ 38% 12087/31419] //hardware/interfaces/health/1.0:android.hardware.health@1.0 strip android.hardware.health@1.0.so (priority: 17)
-[ 38% 12088/31419] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so (priority: 17)
-[ 38% 12089/31419] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so (priority: 17)
-[ 38% 12090/31419] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 clang++ android/hardware/gatekeeper/1.0/GatekeeperAll.cpp (priority: 17)
+[ 41% 13089/31419] //external/libcxxabi:libc++abi clang++ src/private_typeinfo.cpp (priority: 16)
+[ 41% 13090/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_exception.cpp (priority: 16)
+[ 41% 13091/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_new_delete.cpp (priority: 16)
+[ 41% 13092/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_typeinfo.cpp (priority: 16)
+[ 41% 13093/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_stdexcept.cpp (priority: 16)
