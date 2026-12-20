@@ -1,14 +1,14 @@
-Sun Dec 20 08:32:00 UTC 2026
+Sun Dec 20 08:34:01 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4085        3632          28        8269       11526
-Swap:          11263         292       10971
+Mem:           15987        4107        3439          29        8440       11503
+Swap:          11263         289       10974
 --- kernel ---
 --- build log tail ---
-[ 41% 13023/31503] //external/brotli:libbrotli clang c/dec/decode.c (priority: 16)
-[ 41% 13024/31503] //external/brotli:libbrotli clang c/dec/huffman.c (priority: 16)
-[ 41% 13025/31503] //external/brotli:libbrotli clang c/dec/state.c (priority: 16)
-[ 41% 13026/31503] //bootable/recovery/bootloader_message:libbootloader_message link libbootloader_message.so (priority: 16)
-[ 41% 13027/31503] //external/brotli:libbrotli clang c/enc/backward_references_hq.c (priority: 16)
+[ 43% 13746/31503] //external/zstd:libzstd clang lib/compress/fse_compress.c (priority: 16)
+[ 43% 13747/31503] //external/zstd:libzstd clang lib/compress/huf_compress.c (priority: 16)
+[ 43% 13748/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c (priority: 16)
+[ 43% 13749/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_sequences.c (priority: 16)
+[ 43% 13750/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_superblock.c (priority: 16)
