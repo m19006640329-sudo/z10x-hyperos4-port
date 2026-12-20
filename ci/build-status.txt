@@ -1,14 +1,14 @@
-Sun Dec 20 10:04:59 UTC 2026
+Sun Dec 20 10:07:00 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   64G   83G  44% /
+/dev/root       146G   64G   82G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4306         661          28       11020       11306
-Swap:          11263         199       11064
+Mem:           15988        4240         229          28       11519       11373
+Swap:          11263         200       11063
 --- kernel ---
 --- build log tail ---
-[ 69% 21787/31504] //system/hwservicemanager:hwservicemanager clang++ service.cpp (priority: 11)
-[ 69% 21788/31504] //system/core/init:init_first_stage clang++ block_dev_initializer.cpp (priority: 11)
-[ 69% 21789/31504] //system/core/init:init_first_stage clang++ first_stage_console.cpp (priority: 11)
-[ 69% 21790/31504] //system/core/init:init_first_stage clang++ devices.cpp (priority: 11)
-[ 69% 21791/31504] //system/core/init:init_first_stage clang++ first_stage_main.cpp (priority: 11)
+[ 72% 22926/31504] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [arm] (priority: 11)
+[ 72% 22927/31504] //system/core/debuggerd:libtombstoned_client_static clang++ tombstoned/tombstoned_client.cpp (priority: 11)
+[ 72% 22928/31504] //system/core/debuggerd:libtombstoned_client_static clang++ util.cpp (priority: 11)
+[ 72% 22929/31504] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so (priority: 11)
+[ 72% 22930/31504] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so [arm] (priority: 11)
