@@ -1,14 +1,14 @@
-Sun Dec 20 06:35:17 UTC 2026
+Sun Dec 20 06:37:18 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   60G   87G  41% /
+/dev/root       146G   60G   86G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4349        6184          17        5454       11275
-Swap:          11263         178       11085
+Mem:           15988        3990        6205          18        5793       11633
+Swap:          11263         176       11087
 --- kernel ---
 --- build log tail ---
-[  5% 1655/31503] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c [arm] (priority: 49)
-[  5% 1656/31503] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtbrand/android_arm_armv8-a/crtbrand.o (priority: 49)
-[  5% 1657/31503] cp /mnt/fox_14.1/out/host/linux-x86/bin/dep_fixer (priority: 49)
-[  5% 1658/31503] //external/fmtlib:fmtlib clang++ src/format.cc [linux_glibc] (priority: 49)
-[  5% 1659/31503] //external/rust/crates/protobuf-codegen:libprotobuf_codegen rustc src/lib.rs [linux_glibc] (priority: 52)
+[  8% 2591/31503] //external/boringssl:libcrypto clang src/third_party/fiat/asm/fiat_p256_adx_sqr.S [linux_glibc] (priority: 46)
+[  8% 2592/31503] //external/boringssl:libcrypto clang win-aarch64/crypto/chacha/chacha-armv8-win.S [linux_glibc] (priority: 46)
+[  8% 2593/31503] //external/boringssl:libcrypto clang win-aarch64/crypto/cipher_extra/chacha20_poly1305_armv8-win.S [linux_glibc] (priority: 46)
+[  8% 2594/31503] //external/boringssl:libcrypto clang win-aarch64/crypto/test/trampoline-armv8-win.S [linux_glibc] (priority: 46)
+[  8% 2595/31503] //system/core/libcutils:libcutils strip libcutils.so (priority: 46)
