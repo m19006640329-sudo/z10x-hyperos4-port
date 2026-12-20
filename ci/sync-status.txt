@@ -1,34 +1,39 @@
-Sun Dec 20 09:12:53 UTC 2026
+Sun Dec 20 09:14:26 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   25G  121G  17% /
+/dev/root       146G   35G  111G  24% /
                total        used        free      shared  buff/cache   available
-Mem:              15           0           2           0          12          14
+Mem:              15           0           0           0          14          14
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-134680 0.5 Runner.Worker
-117520 0.3 provjobd1444735
-106672 0.2 Runner.Listener
-72504  0.0 dockerd
-49748  0.0 php-fpm8.1
-44200  0.0 snapd
-44016  0.0 multipathd
+135320 0.4 Runner.Worker
+123172 69.9 git
+120812 0.4 provjobd1444735
+107048 0.2 Runner.Listener
+82612 14.5 git
+72492  0.0 dockerd
+66420 42.2 git
 --- du top ---
-65M	/mnt/fox_14.1/bionic
-106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-202M	/mnt/fox_14.1/packages
+119M	/mnt/fox_14.1/hardware
+355M	/mnt/fox_14.1/packages
 408M	/mnt/fox_14.1/development
-593M	/mnt/fox_14.1/system
-1.6G	/mnt/fox_14.1/external
-1.7G	/mnt/fox_14.1/frameworks
+693M	/mnt/fox_14.1/system
+2.0G	/mnt/fox_14.1/frameworks
+2.2G	/mnt/fox_14.1/external
+4.5G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-2.2G	/mnt/fox_14.1/.repo
+6.6G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
+171M	/mnt/fox_14.1/prebuilts/bazel
+195M	/mnt/fox_14.1/prebuilts/gcc
+437M	/mnt/fox_14.1/prebuilts/clang-tools
+602M	/mnt/fox_14.1/prebuilts/go
+770M	/mnt/fox_14.1/prebuilts/build-tools
+2.3G	/mnt/fox_14.1/prebuilts/jdk
 --- log errors ---
 --- tail sync.log ---
-./orangefox_sync.sh, v20261210_v2
 **************
 *** Syncing will take a *VERY* long time
 **************
@@ -49,3 +54,13 @@ Filesystem      Size  Used Avail Use% Mounted on
 [phase_sync] syncing 165 projects
 Finalizing sync state...
 repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   25G  121G  17% /
+2.2G	.repo
+[phase_sync] syncing 164 projects
+Finalizing sync state...
+repo sync has finished successfully.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G   27G  119G  19% /
+2.6G	.repo
+[phase_sync] syncing 13 projects
