@@ -1,14 +1,14 @@
-Sun Dec 20 10:11:02 UTC 2026
+Sun Dec 20 10:13:03 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   65G   81G  45% /
+/dev/root       146G   66G   80G  46% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4299         623          26       11065       11316
-Swap:          11263         231       11032
+Mem:           15988         508        4210          26       11269       15107
+Swap:          11263         223       11040
 --- kernel ---
 --- build log tail ---
-[ 94% 29813/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/cow_reader.cpp (priority: 9)
-[ 94% 29814/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/snapshot_reader.cpp (priority: 9)
-[ 94% 29815/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/parser_v3.cpp (priority: 9)
-[ 94% 29816/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_base.cpp (priority: 9)
-[ 94% 29817/31504] //system/core/fs_mgr/libsnapshot:libsnapshot_cow clang++ libsnapshot_cow/writer_v2.cpp (priority: 9)
+
+==================================================================
+
+#### build completed successfully (44:04 (mm:ss)) ####
+
