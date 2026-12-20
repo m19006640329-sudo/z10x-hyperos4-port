@@ -121,8 +121,6 @@
   <remove-project path="test/framework" />
   <remove-project path="test/robolectric-extensions" />
   <remove-project path="test/suite_harness" />
-  <remove-project path="test/vts" />
-  <remove-project path="test/vts-testcase/hal" />
   <remove-project path="tools/content_addressed_storage/prebuilts" />
   <remove-project path="tools/deviceinfra/prebuilts" />
   <remove-project path="tools/lint_checks" />
