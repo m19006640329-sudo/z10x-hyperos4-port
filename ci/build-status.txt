@@ -1,14 +1,14 @@
-Sun Dec 20 05:23:39 UTC 2026
+Sun Dec 20 05:25:40 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4183        4809          24        6995       11433
-Swap:          11263         177       11086
+Mem:           15988        4296        4556          24        7135       11320
+Swap:          11263         176       11087
 --- kernel ---
 --- build log tail ---
-[ 24% 7753/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationResultCallback.cpp (priority: 24)
-[ 24% 7754/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/TestModeCommands.cpp (priority: 24)
-[ 24% 7755/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/UIOption.cpp (priority: 24)
-[ 24% 7756/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationUI.cpp (priority: 24)
-[ 24% 7757/31419] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationResultCallbackAll.cpp (priority: 24)
+[ 27% 8512/31419] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 23)
+[ 27% 8513/31419] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 23)
+[ 27% 8514/31419] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 23)
+[ 27% 8515/31419] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 23)
+[ 27% 8516/31419] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.pb.cc [linux_glibc] (priority: 23)
