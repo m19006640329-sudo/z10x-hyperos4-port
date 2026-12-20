@@ -1,14 +1,14 @@
-Sun Dec 20 05:29:42 UTC 2026
+Sun Dec 20 05:31:43 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        3968        4495          29        7524       11643
-Swap:          11263         167       11096
+Mem:           15988        4140        4164          29        7683       11471
+Swap:          11263         166       11097
 --- kernel ---
 --- build log tail ---
-[ 31% 9918/31419] HIDL inheritance hierarchy: android.hardware.gnss@1.0::IGnssXtraCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/gnss/1.0/android.hardware.gnss@1.0-inheritance-hierarchy/gen/IGnssXtraCallback_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9919/31419] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssCallback_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9920/31419] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssConfiguration => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssConfiguration_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9921/31419] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssMeasurement => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssMeasurement_inheritance_hierarchy.json' (priority: 19)
-[ 31% 9922/31419] HIDL inheritance hierarchy: android.hardware.gnss@1.1::IGnssMeasurementCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/gnss/1.1/android.hardware.gnss@1.1-inheritance-hierarchy/gen/IGnssMeasurementCallback_inheritance_hierarchy.json' (priority: 19)
+[ 34% 10806/31419] AIDL CHECK API: system/tools/aidl/build/aidl_api/test-piece-1/current against system/tools/aidl/build/aidl_api/test-piece-1/4 (priority: 19)
+[ 34% 10807/31419]  (priority: 19)
+[ 34% 10808/31419]  (priority: 19)
+[ 34% 10809/31419]  (priority: 19)
+[ 34% 10810/31419] //system/tools/aidl/build:test-piece-2_interface export types for test-piece-2/1 (priority: 19)
