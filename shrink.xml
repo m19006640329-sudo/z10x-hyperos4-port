@@ -34,7 +34,6 @@
   <remove-project path="external/mockito-kotlin" />
   <remove-project path="external/MPAndroidChart" />
   <remove-project path="external/nos/host/generic" />
-  <remove-project path="external/noto-fonts" />
   <remove-project path="external/openthread" />
   <remove-project path="external/openwrt-prebuilts" />
   <remove-project path="external/ot-br-posix" />
@@ -59,7 +58,6 @@
   <remove-project path="external/python/six" />
   <remove-project path="external/python/timeout-decorator" />
   <remove-project path="external/python/typing" />
-  <remove-project path="external/roboto-fonts" />
   <remove-project path="external/sandboxed-api" />
   <remove-project path="external/sdv/vsomeip" />
   <remove-project path="external/tflite-support" />
