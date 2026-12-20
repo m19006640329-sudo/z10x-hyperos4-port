@@ -1,14 +1,14 @@
-Sun Dec 20 09:54:53 UTC 2026
+Sun Dec 20 09:56:54 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   84G  43% /
+/dev/root       146G   63G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4114        2354          23        9519       11504
-Swap:          11263         208       11055
+Mem:           15988        4423        1780          27        9784       11190
+Swap:          11263         202       11061
 --- kernel ---
 --- build log tail ---
-[ 46% 14771/31504] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c (priority: 15)
-[ 46% 14772/31504] //external/zstd:libzstd clang lib/legacy/zstd_v01.c (priority: 15)
-[ 46% 14773/31504] //external/zstd:libzstd clang lib/legacy/zstd_v02.c (priority: 15)
-[ 46% 14774/31504] //external/zstd:libzstd clang lib/legacy/zstd_v03.c (priority: 15)
-[ 46% 14775/31504] //external/zstd:libzstd clang lib/legacy/zstd_v04.c (priority: 15)
+[ 50% 15949/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [arm] (priority: 14)
+[ 50% 15950/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [arm] (priority: 14)
+[ 50% 15951/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [arm] (priority: 14)
+[ 50% 15952/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [arm] (priority: 14)
+[ 50% 15953/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc [arm] (priority: 14)
