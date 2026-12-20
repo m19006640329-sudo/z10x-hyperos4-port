@@ -1,14 +1,14 @@
-Sun Dec 20 08:56:14 UTC 2026
+Sun Dec 20 08:58:15 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   64G   82G  44% /
+/dev/root       146G   65G   81G  45% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4454         445          29       11087       11156
-Swap:          11263         278       10985
+Mem:           15987        4261         909          28       10816       11350
+Swap:          11263         289       10974
 --- kernel ---
 --- build log tail ---
-[ 75% 23639/31503] //external/ntfs-3g:fsck.ntfs link fsck.ntfs (priority: 10)
-[ 75% 23640/31503] //system/vold:fscryptpolicyget link fscryptpolicyget (priority: 10)
-[ 75% 23641/31503] //system/hwservicemanager:hwservicemanager link hwservicemanager (priority: 10)
-[ 75% 23642/31503] cp /mnt/fox_14.1/out/soong/.intermediates/external/icu/icu4c/source/stubdata/icu-data_host_i18n_apex/linux_glibc_common/icudt72l.dat (priority: 10)
-[ 75% 23643/31503] //external/icu/icu4j:icu4j jar [linux_glibc common] (priority: 10)
+[ 91% 28730/31503] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp [apex31] (priority: 9)
+[ 91% 28731/31503] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp [apex31] (priority: 9)
+[ 91% 28732/31503] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp [linux_glibc] (priority: 9)
+[ 91% 28733/31503] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp [linux_glibc] (priority: 9)
+[ 91% 28734/31503] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp [linux_glibc] (priority: 9)
