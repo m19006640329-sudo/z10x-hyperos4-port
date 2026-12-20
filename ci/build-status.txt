@@ -1,14 +1,14 @@
-Sun Dec 20 09:50:51 UTC 2026
+Sun Dec 20 09:52:52 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4148        2764          23        9075       11470
-Swap:          11263         212       11051
+Mem:           15988        4335        2304          23        9349       11283
+Swap:          11263         209       11054
 --- kernel ---
 --- build log tail ---
-[ 41% 13052/31504] //external/libcxx:libc++_static clang++ src/condition_variable.cpp (priority: 16)
-[ 41% 13053/31504] //external/libcxx:libc++_static clang++ src/algorithm.cpp (priority: 16)
-[ 41% 13054/31504] //external/libcxx:libc++_static clang++ src/exception.cpp (priority: 16)
-[ 41% 13055/31504] //external/libcxx:libc++_static clang++ src/debug.cpp (priority: 16)
-[ 41% 13056/31504] //external/libcxx:libc++_static clang++ src/future.cpp (priority: 16)
+[ 44% 14029/31504] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp (priority: 15)
+[ 44% 14030/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp (priority: 15)
+[ 44% 14031/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp (priority: 15)
+[ 44% 14032/31504] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp (priority: 15)
+[ 44% 14033/31504] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so (priority: 15)
