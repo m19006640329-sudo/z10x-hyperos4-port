@@ -1,14 +1,14 @@
-Sun Dec 20 07:25:45 UTC 2026
+Sun Dec 20 07:27:46 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   64G   82G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4277         971          30       10739       11333
+Mem:           15988        4218         738          30       11031       11392
 Swap:          11263         142       11121
 --- kernel ---
 --- build log tail ---
-[ 72% 22834/31503] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_logger.cpp [arm] (priority: 11)
-[ 72% 22835/31503] //system/keymaster:libsoftkeymasterdevice clang++ km_openssl/soft_keymaster_enforcement.cpp [arm] (priority: 11)
-[ 72% 22836/31503] //system/keymaster:libsoftkeymasterdevice clang++ contexts/soft_keymaster_device.cpp [arm] (priority: 11)
-[ 72% 22837/31503] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/ec_keymaster1_key.cpp [arm] (priority: 11)
-[ 72% 22838/31503] //system/keymaster:libsoftkeymasterdevice clang++ legacy_support/keymaster1_engine.cpp [arm] (priority: 11)
+[ 74% 23617/31503] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk link android.system.keystore2-V3-ndk.so [arm] (priority: 10)
+[ 74% 23618/31503] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 link android.system.suspend@1.0.so (priority: 10)
+[ 74% 23619/31503] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk link android.system.keystore2-V3-ndk.so (priority: 10)
+[ 74% 23620/31503] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 link android.system.suspend@1.0.so [arm] (priority: 10)
+[ 74% 23621/31503] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 link android.system.wifi.keystore@1.0.so [arm] (priority: 10)
