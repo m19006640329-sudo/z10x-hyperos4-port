@@ -130,7 +130,6 @@
   <remove-project path="tools/loganalysis" />
   <remove-project path="tools/metalava" />
   <remove-project path="tools/netsim" />
-  <remove-project path="tools/platform-compat" />
   <remove-project path="tools/rr_prebuilt" />
   <remove-project path="tools/test/mobly_snippets" />
   <remove-project path="tools/tradefederation/contrib" />
