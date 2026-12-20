@@ -1,14 +1,14 @@
-Sun Dec 20 09:34:42 UTC 2026
+Sun Dec 20 09:36:43 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   60G   87G  41% /
+/dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4634        5404          17        5949       10989
-Swap:          11263         230       11033
+Mem:           15988        4075        5354          19        6559       11547
+Swap:          11263         223       11040
 --- kernel ---
 --- build log tail ---
-[  5% 1657/31504] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtbrand/android_arm_armv8-a/crtbrand.o (priority: 49)
-[  5% 1658/31504] cp /mnt/fox_14.1/out/host/linux-x86/bin/dep_fixer (priority: 49)
-[  5% 1659/31504] //external/fmtlib:fmtlib clang++ src/format.cc [linux_glibc] (priority: 49)
-[  5% 1660/31504] //system/tools/aidl:libaidl-common clang++ aidl_checkapi.cpp [linux_glibc] (priority: 49)
-[  5% 1661/31504] //system/tools/aidl:libaidl-common clang++ aidl_const_expressions.cpp [linux_glibc] (priority: 49)
+[  9% 2863/31504] //system/libbase:libbase clang++ abi_compatibility.cpp [arm] (priority: 41)
+[  9% 2864/31504] //system/libbase:libbase clang++ chrono_utils.cpp [arm] (priority: 41)
+[  9% 2865/31504] //prebuilts/rust:librustc_demangle.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/rustc-demangle/src/lib.rs [arm] (priority: 42)
+[  9% 2866/31504] //system/libbase:libbase clang++ cmsg.cpp [arm] (priority: 41)
+[  9% 2867/31504] //system/libbase:libbase clang++ file.cpp [arm] (priority: 41)
