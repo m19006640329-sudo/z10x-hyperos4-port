@@ -1,14 +1,14 @@
-Sun Dec 20 05:31:43 UTC 2026
+Sun Dec 20 05:33:45 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4140        4164          29        7683       11471
+Mem:           15988        4165        3976          29        7846       11446
 Swap:          11263         166       11097
 --- kernel ---
 --- build log tail ---
-[ 34% 10806/31419] AIDL CHECK API: system/tools/aidl/build/aidl_api/test-piece-1/current against system/tools/aidl/build/aidl_api/test-piece-1/4 (priority: 19)
-[ 34% 10807/31419]  (priority: 19)
-[ 34% 10808/31419]  (priority: 19)
-[ 34% 10809/31419]  (priority: 19)
-[ 34% 10810/31419] //system/tools/aidl/build:test-piece-2_interface export types for test-piece-2/1 (priority: 19)
+[ 36% 11571/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ binder.cpp (priority: 18)
+[ 36% 11572/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ file_wait.cpp (priority: 18)
+[ 36% 11573/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ blockdev.cpp (priority: 18)
+[ 36% 11574/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_format.cpp (priority: 18)
+[ 36% 11575/31419] //system/core/fs_mgr:libfs_mgr_binder clang++ fs_mgr_dm_linear.cpp (priority: 18)
