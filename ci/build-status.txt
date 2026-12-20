@@ -1,14 +1,14 @@
-Sun Dec 20 06:45:23 UTC 2026
+Sun Dec 20 06:47:24 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4051        5046          24        6890       11566
+Mem:           15988        4573        4276          24        7139       11044
 Swap:          11263         162       11101
 --- kernel ---
 --- build log tail ---
-[ 22% 6969/31503] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 26)
-[ 22% 6970/31503] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 26)
-[ 22% 6971/31503] //system/keymaster:libcppcose_rkp generate toc libcppcose_rkp.so [arm] (priority: 26)
-[ 22% 6972/31503] //external/rust/cxx:libcxxbridge05 static link libcxxbridge05.a [linux_glibc] (priority: 26)
-[ 22% 6973/31503] //system/core/libcutils:libcutils generate toc libcutils.so (priority: 26)
+[ 26% 8275/31503] //frameworks/native/libs/binder:libbinder clang++ Static.cpp (priority: 23)
+[ 26% 8276/31503] //frameworks/native/libs/binder:libbinder clang++ android/os/ConnectionInfo.cpp (priority: 23)
+[ 26% 8277/31503] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp (priority: 23)
+[ 26% 8278/31503] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp (priority: 23)
+[ 26% 8279/31503] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp (priority: 23)
