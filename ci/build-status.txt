@@ -1,14 +1,14 @@
-Sun Dec 20 04:32:17 UTC 2026
+Sun Dec 20 04:34:18 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  43% /
+/dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4316        1042          32       10629       11292
-Swap:          11263         149       11114
+Mem:           15988         590        4539          32       10859       15019
+Swap:          11263         137       11126
 --- kernel ---
 --- build log tail ---
-[ 63% 19541/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ DwarfSection.cpp (priority: 12)
-[ 63% 19542/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Elf.cpp (priority: 12)
-[ 63% 19543/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterfaceArm.cpp (priority: 12)
-[ 63% 19544/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ ElfInterface.cpp (priority: 12)
-[ 63% 19545/30697] //system/unwinding/libunwindstack:libunwindstack_no_dex clang++ Global.cpp (priority: 12)
+echo "module assemble_vintf missing dependencies: libvts_vintf_test_common" && false
+module assemble_vintf missing dependencies: libvts_vintf_test_common
+[ 67% 20600/30697] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 clang++ android/system/wifi/keystore/1.0/KeystoreAll.cpp [arm] (priority: 11)
+ninja: build stopped: subcommand failed.
+04:34:06 ninja failed with: exit status 1
