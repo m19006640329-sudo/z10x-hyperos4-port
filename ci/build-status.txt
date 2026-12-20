@@ -1,14 +1,14 @@
-Sun Dec 20 07:01:32 UTC 2026
+Sun Dec 20 07:03:33 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4219        3371          30        8397       11392
+Mem:           15988        4197        3200          30        8591       11414
 Swap:          11263         151       11112
 --- kernel ---
 --- build log tail ---
-[ 42% 13532/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/coded_stream.cc [linux_glibc] (priority: 16)
-[ 42% 13533/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream.cc [linux_glibc] (priority: 16)
-[ 42% 13534/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl.cc [linux_glibc] (priority: 16)
-[ 42% 13535/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc [linux_glibc] (priority: 16)
-[ 42% 13536/31503] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/map.cc [linux_glibc] (priority: 16)
+[ 44% 14137/31503] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm] (priority: 15)
+[ 44% 14138/31503] //external/libchrome:libchrome clang++ base/guid.cc [arm] (priority: 15)
+[ 44% 14139/31503] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm] (priority: 15)
+[ 44% 14140/31503] //external/libchrome:libchrome clang++ base/hash.cc [arm] (priority: 15)
+[ 44% 14141/31503] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm] (priority: 15)
