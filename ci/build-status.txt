@@ -1,14 +1,14 @@
-Sun Dec 20 05:55:57 UTC 2026
+Sun Dec 20 05:57:59 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   63G   83G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4207        2016          30        9764       11403
+Mem:           15988        4257        1819          30        9912       11353
 Swap:          11263         158       11105
 --- kernel ---
 --- build log tail ---
-[ 62% 19588/31419] //system/logging/logd:liblogd clang++ LogReaderThread.cpp (priority: 12)
-[ 62% 19589/31419] //system/logging/logd:liblogd clang++ LogSize.cpp (priority: 12)
-[ 62% 19590/31419] //system/logging/logd:liblogd clang++ LogTags.cpp (priority: 12)
-[ 62% 19591/31419] //system/logging/logd:liblogd clang++ LogStatistics.cpp (priority: 12)
-[ 62% 19592/31419] //system/logging/logd:liblogd clang++ LogdLock.cpp (priority: 12)
+[ 64% 20285/31419] //system/update_engine:libupdate_engine_boot_control clang++ aosp/cleanup_previous_update_action.cc (priority: 12)
+[ 64% 20286/31419] //system/update_engine:libupdate_engine_boot_control clang++ aosp/dynamic_partition_utils.cc (priority: 12)
+[ 64% 20287/31419] //external/liburing:liburing clang src/queue.c (priority: 12)
+[ 64% 20288/31419] //external/liburing:liburing clang src/register.c (priority: 12)
+[ 64% 20289/31419] //external/liburing:liburing clang src/setup.c (priority: 12)
