@@ -1,14 +1,14 @@
-Sun Dec 20 05:15:34 UTC 2026
+Sun Dec 20 05:17:35 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4170        5719          24        6098       11447
-Swap:          11263         181       11082
+Mem:           15988        4102        5576          24        6309       11514
+Swap:          11263         180       11083
 --- kernel ---
 --- build log tail ---
-[  9% 2951/31419] //system/libhidl:libhidlbase clang++ transport/Static.cpp (priority: 39)
-[  9% 2952/31419] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp (priority: 39)
-[  9% 2953/31419] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp (priority: 39)
-[  9% 2954/31419] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp (priority: 39)
-[  9% 2955/31419] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp (priority: 39)
+[ 11% 3602/31419] //system/libbase:libbase clang++ properties.cpp (priority: 35)
+[ 11% 3603/31419] //system/libbase:libbase clang++ stringprintf.cpp (priority: 35)
+[ 11% 3604/31419] //system/libbase:libbase clang++ strings.cpp (priority: 35)
+[ 11% 3605/31419] //system/libbase:libbase clang++ threads.cpp (priority: 35)
+[ 11% 3606/31419] //system/apex/libs/libapexsupport:libapexsupport.ffi rustc src/lib.rs [arm] (priority: 35)
