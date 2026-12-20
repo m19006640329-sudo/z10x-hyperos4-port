@@ -1,14 +1,14 @@
-Sat Dec 19 22:47:35 UTC 2026
+Sun Dec 20 01:25:16 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   62G   12G  85% /
+/dev/root        73G   55G   18G  76% /
                total        used        free      shared  buff/cache   available
-Mem:            7937         447        2302          26        5187        7148
-Swap:          11263         205       11058
+Mem:            7936        5456         226          34        2254        2130
+Swap:          11263         140       11123
 --- kernel ---
 --- build log tail ---
-echo "module icu_aconfig_flags_lib missing dependencies: unsupportedappusage-sdk-none" && false
-module icu_aconfig_flags_lib missing dependencies: unsupportedappusage-sdk-none
-[ 42% 13186/30669] //system/gsid:gsi_aidl_interface-cpp clang++ android/gsi/MappedImage.cpp [arm] (priority: 15)
-ninja: build stopped: subcommand failed.
-22:46:46 ninja failed with: exit status 1
+[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
+[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
