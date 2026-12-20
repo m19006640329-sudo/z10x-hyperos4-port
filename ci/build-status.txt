@@ -1,14 +1,14 @@
-Sun Dec 20 09:56:54 UTC 2026
+Sun Dec 20 09:58:55 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   84G  43% /
+/dev/root       146G   63G   83G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4423        1780          27        9784       11190
+Mem:           15988        4344        1514          27       10129       11270
 Swap:          11263         202       11061
 --- kernel ---
 --- build log tail ---
-[ 50% 15949/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [arm] (priority: 14)
-[ 50% 15950/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [arm] (priority: 14)
-[ 50% 15951/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [arm] (priority: 14)
-[ 50% 15952/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc [arm] (priority: 14)
-[ 50% 15953/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc [arm] (priority: 14)
+[ 54% 17242/31504] //system/core/init:libinit clang++ property_service.cpp (priority: 13)
+[ 54% 17243/31504] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 13)
+[ 54% 17244/31504] //system/core/init:libinit clang++ reboot.cpp (priority: 13)
+[ 54% 17245/31504] //system/core/init:libinit clang++ selabel.cpp (priority: 13)
+[ 54% 17246/31504] //system/core/init:libinit clang++ security.cpp (priority: 13)
