@@ -1,14 +1,14 @@
-Sun Dec 20 09:58:55 UTC 2026
+Sun Dec 20 10:00:56 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  43% /
+/dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4344        1514          27       10129       11270
+Mem:           15988        4195        1328          28       10465       11418
 Swap:          11263         202       11061
 --- kernel ---
 --- build log tail ---
-[ 54% 17242/31504] //system/core/init:libinit clang++ property_service.cpp (priority: 13)
-[ 54% 17243/31504] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 13)
-[ 54% 17244/31504] //system/core/init:libinit clang++ reboot.cpp (priority: 13)
-[ 54% 17245/31504] //system/core/init:libinit clang++ selabel.cpp (priority: 13)
-[ 54% 17246/31504] //system/core/init:libinit clang++ security.cpp (priority: 13)
+[ 58% 18374/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_fre.c [apex31] (priority: 12)
+[ 58% 18375/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_new.c [apex31] (priority: 12)
+[ 58% 18376/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_typ.c [apex31] (priority: 12)
+[ 58% 18377/31504] //external/boringssl:libcrypto clang src/crypto/asn1/tasn_utl.c [apex31] (priority: 12)
+[ 58% 18378/31504] //external/boringssl:libcrypto clang src/crypto/base64/base64.c [apex31] (priority: 12)
