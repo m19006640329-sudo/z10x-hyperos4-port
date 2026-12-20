@@ -1,14 +1,14 @@
-Sun Dec 20 03:10:25 UTC 2026
+Sun Dec 20 03:12:26 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root        73G   60G   13G  83% /
                total        used        free      shared  buff/cache   available
-Mem:            7937        1805        1217          17        4913        5798
-Swap:          11263        2496        8767
+Mem:            7937        1193        1997          17        4746        6410
+Swap:          11263        3033        8230
 --- kernel ---
 --- build log tail ---
-[ 17% 5231/30694] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [arm] (priority: 29)
-[ 17% 5232/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [arm] (priority: 29)
-[ 17% 5233/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [arm] (priority: 29)
-[ 17% 5234/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [arm] (priority: 29)
-[ 17% 5235/30694] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [arm] (priority: 29)
+[ 19% 6100/30694] //system/security/keystore2/aidl:android.security.compat-ndk clang++ android/security/compat/IKeystoreCompatService.cpp (priority: 27)
+[ 19% 6101/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 27)
+[ 19% 6102/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 27)
+[ 19% 6103/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Domain.cpp (priority: 27)
+[ 19% 6104/30694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 27)
