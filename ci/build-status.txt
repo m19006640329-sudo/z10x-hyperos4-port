@@ -1,14 +1,14 @@
-Sun Dec 20 04:10:05 UTC 2026
+Sun Dec 20 04:12:06 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   61G   86G  42% /
+/dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        5738        2124          24        8126        9879
-Swap:          11263         164       11099
+Mem:           15988        4266        3421          24        8300       11351
+Swap:          11263         163       11100
 --- kernel ---
 --- build log tail ---
-[ 29% 8962/30697] Install: /mnt/fox_14.1/out/target/product/pd2445/system/lib/bootstrap/libc.so (priority: 21)
-[ 29% 8963/30697] Copy symbols with mapping: /mnt/fox_14.1/out/target/product/pd2445/symbols/recovery/root/system/lib64/libc.so (priority: 21)
-[ 29% 8964/30697] target Prebuilt: libdl.recovery (/mnt/fox_14.1/out/target/product/pd2445/obj/SHARED_LIBRARIES/libdl.recovery_intermediates/libdl.recovery.so) (priority: 21)
-[ 29% 8965/30697] Install: /mnt/fox_14.1/out/target/product/pd2445/recovery/root/system/lib64/ld-android.so (priority: 21)
-[ 29% 8966/30697] Copy symbols with mapping: /mnt/fox_14.1/out/target/product/pd2445/symbols/system/lib64/libcrecovery.so (priority: 21)
+[ 32% 9876/30697] HIDL inheritance hierarchy: android.hardware.health@2.0::IHealth => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0-inheritance-hierarchy/gen/IHealth_inheritance_hierarchy.json' (priority: 19)
+[ 32% 9877/30697] HIDL inheritance hierarchy: android.hardware.health@2.0::IHealthInfoCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0-inheritance-hierarchy/gen/IHealthInfoCallback_inheritance_hierarchy.json' (priority: 19)
+[ 32% 9878/30697] HIDL inheritance hierarchy: android.hardware.health@2.1::IHealth => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1-inheritance-hierarchy/gen/IHealth_inheritance_hierarchy.json' (priority: 19)
+[ 32% 9879/30697] HIDL inheritance hierarchy: android.hardware.health@2.1::IHealthInfoCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1-inheritance-hierarchy/gen/IHealthInfoCallback_inheritance_hierarchy.json' (priority: 19)
+[ 32% 9880/30697] HIDL inheritance hierarchy: android.hardware.input.classifier@1.0::IInputClassifier => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/input/classifier/1.0/android.hardware.input.classifier@1.0-inheritance-hierarchy/gen/IInputClassifier_inheritance_hierarchy.json' (priority: 19)
