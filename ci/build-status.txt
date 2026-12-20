@@ -1,14 +1,14 @@
-Sun Dec 20 09:32:41 UTC 2026
+Sun Dec 20 09:34:42 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   59G   87G  41% /
+/dev/root       146G   60G   87G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4173        6225          15        5590       11453
-Swap:          11263         233       11030
+Mem:           15988        4634        5404          17        5949       10989
+Swap:          11263         230       11033
 --- kernel ---
 --- build log tail ---
-[  4% 1380/31504] //prebuilts/rust:libcompiler_builtins.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/compiler_builtins/src/lib.rs (priority: 55)
-[  4% 1381/31504] //external/rust/crates/either:libeither rustc src/lib.rs [linux_glibc] (priority: 55)
-[  4% 1382/31504] //external/rust/crates/fastrand:libfastrand rustc src/lib.rs [linux_glibc] (priority: 55)
-[  4% 1383/31504] //external/rust/crates/hashbrown:libhashbrown rustc src/lib.rs [linux_glibc] (priority: 55)
-[  4% 1384/31504] //external/rust/crates/serde_derive:libserde_derive rustc src/lib.rs [linux_glibc] (priority: 57)
+[  5% 1657/31504] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtbrand/android_arm_armv8-a/crtbrand.o (priority: 49)
+[  5% 1658/31504] cp /mnt/fox_14.1/out/host/linux-x86/bin/dep_fixer (priority: 49)
+[  5% 1659/31504] //external/fmtlib:fmtlib clang++ src/format.cc [linux_glibc] (priority: 49)
+[  5% 1660/31504] //system/tools/aidl:libaidl-common clang++ aidl_checkapi.cpp [linux_glibc] (priority: 49)
+[  5% 1661/31504] //system/tools/aidl:libaidl-common clang++ aidl_const_expressions.cpp [linux_glibc] (priority: 49)
