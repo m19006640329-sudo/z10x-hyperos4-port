@@ -1,14 +1,14 @@
-Sun Dec 20 08:48:09 UTC 2026
+Sun Dec 20 08:50:11 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4242        1891          29        9853       11369
-Swap:          11263         284       10979
+Mem:           15987        4195        1764          29       10028       11416
+Swap:          11263         281       10982
 --- kernel ---
 --- build log tail ---
-[ 63% 19990/31503] //system/update_engine:libpayload_consumer clang++ payload_consumer/delta_performer.cc (priority: 12)
-[ 63% 19991/31503] //system/update_engine:libpayload_consumer clang++ payload_consumer/extent_writer.cc (priority: 12)
-[ 63% 19992/31503] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_descriptor.cc (priority: 12)
-[ 63% 19993/31503] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_writer.cc (priority: 12)
-[ 63% 19994/31503] //system/update_engine:libpayload_consumer clang++ payload_consumer/file_descriptor_utils.cc (priority: 12)
+[ 65% 20631/31503] //external/toybox:toybox clang lib/llist.c (priority: 12)
+[ 65% 20632/31503] //external/toybox:toybox clang lib/net.c (priority: 12)
+[ 65% 20633/31503] //external/toybox:toybox clang lib/portability.c (priority: 12)
+[ 65% 20634/31503] //external/toybox:toybox clang lib/tty.c (priority: 12)
+[ 65% 20635/31503] //external/toybox:toybox clang lib/utf8.c (priority: 12)
