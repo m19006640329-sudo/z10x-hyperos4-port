@@ -1,14 +1,14 @@
-Sun Dec 20 03:57:58 UTC 2026
+Sun Dec 20 04:00:00 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   59G   87G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4090        6188          17        5709       11533
-Swap:          11263         177       11086
+Mem:           15988        4941        4906          20        6141       10679
+Swap:          11263         174       11089
 --- kernel ---
 --- build log tail ---
-[  5% 1551/30697] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder_lite.cc [linux_glibc] (priority: 53)
-[  5% 1552/30697] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field.cc [linux_glibc] (priority: 53)
-[  5% 1553/30697] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field_lite.cc [linux_glibc] (priority: 53)
-[  5% 1554/30697] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_lite.cc [linux_glibc] (priority: 53)
-[  5% 1555/30697] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/name_resolver.cc [linux_glibc] (priority: 53)
+[  7% 2218/30697] //external/boringssl:libcrypto clang src/crypto/thread.c (priority: 46)
+[  7% 2219/30697] //external/boringssl:libcrypto clang src/crypto/thread_none.c (priority: 46)
+[  7% 2220/30697] //external/boringssl:libcrypto clang src/crypto/thread_pthread.c (priority: 46)
+[  7% 2221/30697] //external/boringssl:libcrypto clang src/crypto/thread_win.c (priority: 46)
+[  7% 2222/30697] //external/boringssl:libcrypto clang src/crypto/trust_token/pmbtoken.c (priority: 46)
