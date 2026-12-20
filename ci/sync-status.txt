@@ -1,22 +1,22 @@
-Sun Dec 20 09:26:44 UTC 2026
+Sun Dec 20 09:28:16 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   53G   94G  36% /
+/dev/root       146G   53G   93G  37% /
                total        used        free      shared  buff/cache   available
-Mem:              15           0           3           0          11          14
+Mem:              15           0           2           0          12          14
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
 136576 0.2 Runner.Worker
-118304 0.7 provjobd1444735
-112084 0.1 Runner.Listener
+119000 0.6 provjobd1444735
+112164 0.1 Runner.Listener
 72500  0.0 dockerd
 49748  0.0 php-fpm8.1
 44016  0.0 multipathd
 43632  0.0 containerd
 --- du top ---
-110M	/mnt/fox_14.1/libcore
-124M	/mnt/fox_14.1/hardware
+177M	/mnt/fox_14.1/bootable
 355M	/mnt/fox_14.1/packages
+389M	/mnt/fox_14.1/vendor
 408M	/mnt/fox_14.1/development
 717M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
@@ -67,22 +67,6 @@ Swap:              2           0           2
 11363:Repo command failed due to the following `SyncError` errors:
 11369:+156 additional errors...
 --- tail sync.log ---
-system/update_engine
-test/vts-testcase/hal
-tools/platform-compat
-vendor/qcom/opensource/interfaces
-Try re-running with "-j1 --fail-fast" to exit at the first error.
-================================================================================
-Repo command failed due to the following `SyncError` errors:
-platform/packages/modules/AdServices checkout 50c6b795de14812a67eca6a83cb50ac7e74a0a2e 
-android_system_extras checkout a2dd28081e2113cd7cd64dc55feeb463b04c2fd3 
-android_external_icu checkout ac1ccb521023c03a2dcc4b8be4dd4dc15d7224b4 
-platform/system/unwinding checkout 8e95104a4f5a56a023b460dc90cc702251bfa1f0 
-platform/art checkout 842b5cbd6e02232a3c407a98271a525f5e8aaf84 
-+156 additional errors...
--- Patching the twrp-14 system/ for building OrangeFox for native android-14 devices ...
-patching file core/fs_mgr/liblp/builder.cpp
-patching file core/fs_mgr/liblp/builder_test.cpp
 patching file core/fs_mgr/liblp/include/liblp/builder.h
 -- The twrp-14 system/ has been patched successfully
 -- Patching the twrp-14 vendor/twrp ...
@@ -97,3 +81,19 @@ Cloning into '/mnt/fox_14.1/system/vold'...
 -- fox_14.1 system/vold successfully cloned.
 -- Cloning the fox_14.1 external/zstd ...
 Cloning into '/mnt/fox_14.1/external/zstd'...
+-- fox_14.1 external/zstd successfully cloned.
+-- Cloning se_omapi ...
+Cloning into 'external/se_omapi'...
+-- se_omapi has been cloned successfully
+-- Moving the TWRP recovery sources to /tmp
+-- Pulling the OrangeFox recovery sources ...
+Cloning into 'recovery'...
+-- The OrangeFox sources have been cloned successfully
+-- Cleaning up the TWRP recovery sources from /tmp
+-- Preparing for cloning the OrangeFox vendor tree ...
+-- Pulling the OrangeFox vendor tree ...
+Cloning into 'recovery'...
+-- The OrangeFox vendor tree has been cloned successfully
+-- Stop time =Sun Dec 20 09:26:55 UTC 2026
+-- Start time=Sun Dec 20 09:11:23 UTC 2026
+-- Now, clone your device trees to the correct locations!
