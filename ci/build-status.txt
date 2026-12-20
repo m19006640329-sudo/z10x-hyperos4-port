@@ -1,14 +1,14 @@
-Sun Dec 20 07:07:35 UTC 2026
+Sun Dec 20 07:09:36 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4167        2948          30        8871       11443
-Swap:          11263         151       11112
+Mem:           15988        4263        2716          30        9009       11348
+Swap:          11263         150       11113
 --- kernel ---
 --- build log tail ---
-[ 48% 15359/31503] //system/core/fs_mgr:libfs_mgr_binder clang++ utility.cpp [arm] (priority: 14)
-[ 48% 15360/31503] //system/extras/libfscrypt:libfscrypt generate toc libfscrypt.so (priority: 14)
-[ 48% 15361/31503] //system/extras/libfscrypt:libfscrypt link libfscrypt.so [arm] (priority: 14)
-[ 48% 15362/31503] //system/core/fs_mgr:libfs_mgr_binder clang++ split_fiemap_writer.cpp [arm] (priority: 14)
-[ 48% 15363/31503] //external/freetype:libft2 strip libft2.so (priority: 14)
+[ 50% 15983/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/default_value_objectwriter.cc [arm] (priority: 14)
+[ 50% 15984/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/field_mask_utility.cc [arm] (priority: 14)
+[ 50% 15985/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_escaping.cc [arm] (priority: 14)
+[ 50% 15986/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_objectwriter.cc [arm] (priority: 14)
+[ 50% 15987/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_stream_parser.cc [arm] (priority: 14)
