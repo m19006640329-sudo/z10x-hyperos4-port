@@ -1,14 +1,14 @@
-Sun Dec 20 06:00:00 UTC 2026
+Sun Dec 20 06:02:01 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   63G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4406        1458          30       10123       11205
-Swap:          11263         158       11105
+Mem:           15988         593        5201          30       10193       15017
+Swap:          11263         147       11116
 --- kernel ---
 --- build log tail ---
-[ 67% 21279/31419] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so (priority: 11)
-[ 67% 21280/31419] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 11)
-[ 67% 21281/31419] //system/security/keystore2/aidl:android.security.maintenance-ndk static link android.security.maintenance-ndk.a (priority: 11)
-[ 67% 21282/31419] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 11)
-[ 67% 21283/31419] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm] (priority: 11)
+echo "module libadbd_core missing dependencies: platform_tools_version" && false
+module libadbd_core missing dependencies: platform_tools_version
+[ 69% 21793/31419] //system/core/init:init_second_stage link init (priority: 11)
+ninja: build stopped: subcommand failed.
+06:01:10 ninja failed with: exit status 1
