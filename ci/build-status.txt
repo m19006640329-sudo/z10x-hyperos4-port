@@ -1,14 +1,14 @@
-Sun Dec 20 07:19:42 UTC 2026
+Sun Dec 20 07:21:43 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  44% /
+/dev/root       146G   64G   83G  44% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4346        1688          30        9953       11264
+Mem:           15988        4395        1415          30       10177       11216
 Swap:          11263         146       11117
 --- kernel ---
 --- build log tail ---
-[ 64% 20252/31503] //bootable/recovery/twrpinstall:libtwrpinstall static link libtwrpinstall.a [arm] (priority: 12)
-[ 64% 20253/31503] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so (priority: 12)
-[ 64% 20254/31503] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so [arm] (priority: 12)
-[ 64% 20255/31503] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so (priority: 12)
-[ 64% 20256/31503] //system/core/debuggerd/proto:libtombstone_proto clang++ proto/system/core/debuggerd/proto/tombstone.pb.cc (priority: 12)
+[ 67% 21237/31503] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp [arm] (priority: 11)
+[ 67% 21238/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 11)
+[ 67% 21239/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 11)
+[ 67% 21240/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp (priority: 11)
+[ 67% 21241/31503] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 11)
