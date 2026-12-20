@@ -1,14 +1,14 @@
-Sun Dec 20 07:05:34 UTC 2026
+Sun Dec 20 07:07:35 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4247        3039          30        8701       11364
+Mem:           15988        4167        2948          30        8871       11443
 Swap:          11263         151       11112
 --- kernel ---
 --- build log tail ---
-[ 46% 14656/31503] //prebuilts/rust:libunwind.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/unwind/src/lib.rs (priority: 15)
-[ 46% 14657/31503] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp (priority: 15)
-[ 46% 14658/31503] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp (priority: 15)
-[ 46% 14659/31503] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp (priority: 15)
-[ 46% 14660/31503] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp (priority: 15)
+[ 48% 15359/31503] //system/core/fs_mgr:libfs_mgr_binder clang++ utility.cpp [arm] (priority: 14)
+[ 48% 15360/31503] //system/extras/libfscrypt:libfscrypt generate toc libfscrypt.so (priority: 14)
+[ 48% 15361/31503] //system/extras/libfscrypt:libfscrypt link libfscrypt.so [arm] (priority: 14)
+[ 48% 15362/31503] //system/core/fs_mgr:libfs_mgr_binder clang++ split_fiemap_writer.cpp [arm] (priority: 14)
+[ 48% 15363/31503] //external/freetype:libft2 strip libft2.so (priority: 14)
