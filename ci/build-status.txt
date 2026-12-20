@@ -1,14 +1,14 @@
-Sun Dec 20 08:34:01 UTC 2026
+Sun Dec 20 08:36:03 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4107        3439          29        8440       11503
-Swap:          11263         289       10974
+Mem:           15987        4190        3196          29        8600       11421
+Swap:          11263         288       10975
 --- kernel ---
 --- build log tail ---
-[ 43% 13746/31503] //external/zstd:libzstd clang lib/compress/fse_compress.c (priority: 16)
-[ 43% 13747/31503] //external/zstd:libzstd clang lib/compress/huf_compress.c (priority: 16)
-[ 43% 13748/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_literals.c (priority: 16)
-[ 43% 13749/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_sequences.c (priority: 16)
-[ 43% 13750/31503] //external/zstd:libzstd clang lib/compress/zstd_compress_superblock.c (priority: 16)
+[ 45% 14424/31503] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_control.cpp (priority: 15)
+[ 45% 14425/31503] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_mount.cpp (priority: 15)
+[ 45% 14426/31503] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp (priority: 15)
+[ 45% 14427/31503] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp (priority: 15)
+[ 45% 14428/31503] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp (priority: 15)
