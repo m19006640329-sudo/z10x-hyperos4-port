@@ -1,14 +1,14 @@
-Sun Dec 20 08:11:49 UTC 2026
+Sun Dec 20 08:13:50 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   60G   86G  41% /
+/dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4290        5861          24        5835       11326
+Mem:           15987        4599        5148          24        6239       11017
 Swap:          11263         301       10962
 --- kernel ---
 --- build log tail ---
-[  8% 2607/31503] //system/tools/hidl:libhidl-gen clang++ MemoryType.cpp [linux_glibc] (priority: 46)
-[  8% 2608/31503] //system/tools/hidl:libhidl-gen clang++ Method.cpp [linux_glibc] (priority: 46)
-[  8% 2609/31503] //system/tools/hidl:libhidl-gen clang++ NamedType.cpp [linux_glibc] (priority: 46)
-[  8% 2610/31503] //system/tools/hidl:libhidl-gen clang++ PointerType.cpp [linux_glibc] (priority: 46)
-[  8% 2611/31503] //system/tools/hidl:libhidl-gen clang++ ScalarType.cpp [linux_glibc] (priority: 46)
+[  9% 3125/31503] //system/logging/liblog:liblog clang++ pmsg_reader.cpp (priority: 38)
+[  9% 3126/31503] //system/logging/liblog:liblog clang++ pmsg_writer.cpp (priority: 38)
+[  9% 3127/31503] //system/logging/liblog:liblog clang++ logd_reader.cpp (priority: 38)
+[  9% 3128/31503] //system/logging/liblog:liblog clang++ logd_writer.cpp (priority: 38)
+[  9% 3129/31503] //bionic/libm:libm generate stubs libm.map.txt (priority: 38)
