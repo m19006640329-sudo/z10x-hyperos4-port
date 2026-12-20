@@ -1,14 +1,14 @@
-Sun Dec 20 06:02:01 UTC 2026
+Sun Dec 20 06:29:13 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   63G   83G  44% /
+/dev/root       146G   56G   90G  39% /
                total        used        free      shared  buff/cache   available
-Mem:           15988         593        5201          30       10193       15017
-Swap:          11263         147       11116
+Mem:           15988       14868         302           7         817         655
+Swap:          11263         407       10856
 --- kernel ---
 --- build log tail ---
-echo "module libadbd_core missing dependencies: platform_tools_version" && false
-module libadbd_core missing dependencies: platform_tools_version
-[ 69% 21793/31419] //system/core/init:init_second_stage link init (priority: 11)
-ninja: build stopped: subcommand failed.
-06:01:10 ninja failed with: exit status 1
+[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
+[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
