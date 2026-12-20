@@ -1,29 +1,29 @@
-Sun Dec 20 01:19:21 UTC 2026
+Sun Dec 20 01:20:56 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   52G   21G  72% /
+/dev/root        73G   52G   22G  71% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           0           2           0           4           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-2680064 62.3 git
-92652  0.9 provjobd1719090
-47248  0.1 Runner.Listener
+88984  1.1 provjobd1719090
 44180  0.0 multipathd
-38668  0.4 Runner.Worker
-37628  0.1 python3
-32316  0.0 python3
+39888  0.1 Runner.Listener
+38248  2.9 python3
+34452  0.4 Runner.Worker
+33728  0.5 python3
+33704  0.4 python3
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
-119M	/mnt/fox_14.1/hardware
+124M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 693M	/mnt/fox_14.1/system
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
-24G	/mnt/fox_14.1/prebuilts
+23G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-5.1G	/mnt/fox_14.1/.repo
+5.7G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 195M	/mnt/fox_14.1/prebuilts/gcc
 383M	/mnt/fox_14.1/prebuilts/tools
@@ -34,36 +34,66 @@ Swap:              2           0           2
 3.4G	/mnt/fox_14.1/prebuilts/clang
 3.8G	/mnt/fox_14.1/prebuilts/jdk
 4.1G	/mnt/fox_14.1/prebuilts/sdk
-7.7G	/mnt/fox_14.1/prebuilts/rust
+6.4G	/mnt/fox_14.1/prebuilts/rust
 --- log errors ---
+4099:error: The following untracked working tree files would be overwritten by checkout:
+4131:error: external/rust/crates/quickcheck/: platform/external/rust/crates/quickcheck checkout 04fd990946723d93f90e6c060397dae0f4d2d228
+4132:error: The following untracked working tree files would be overwritten by checkout:
+4214:error: external/python3/: android_external_python3 checkout f354c1f20ec9e8a44353acdf0f2d9151dfdeb860
+4215:error: The following untracked working tree files would be overwritten by checkout:
+4382:error: external/musl/: platform/external/musl checkout 9d73cb9f88f385f3845c4d93e32f2cd2e2b9957d
+4383:error: The following untracked working tree files would be overwritten by checkout:
+4424:	zip_error.cpp
+4425:	zip_error.h
+4432:error: system/libziparchive/: platform/system/libziparchive checkout cca3d3ecc2a314f2827c7ed65a3a9fb5be08a945
+4433:error: The following untracked working tree files would be overwritten by checkout:
+4516:error: external/gson/: platform/external/gson checkout aedc70d3d9bd54f6d7511d3be9dd8de5a6ccf77e
+4517:error: The following untracked working tree files would be overwritten by checkout:
+4581:	squashfs-tools/error.h
+4630:error: external/squashfs-tools/: platform/external/squashfs-tools checkout e300f35cb9ff9fc5dbb838f551ebfc28fc00567a
+4631:error: The following untracked working tree files would be overwritten by checkout:
+4830:error: external/sg3_utils/: platform/external/sg3_utils checkout 44704f698541f6367e81f991ef8bb54ccbf3fc18
+4831:error: The following untracked working tree files would be overwritten by checkout:
+4853:error: external/rust/crates/rand_chacha/: platform/external/rust/crates/rand_chacha checkout 0896959e7e210b022979f28f023e9788dcd47ca7
+4854:error: The following untracked working tree files would be overwritten by checkout:
+4945:error: external/apache-http/: platform/external/apache-http checkout 52f0e8cddb235402f7981dce40c3382151b6f9c0
+4946:error: The following untracked working tree files would be overwritten by checkout:
+5046:error: external/libultrahdr/: platform/external/libultrahdr checkout 7dea2d92601cc109ddc99989f77fd16b3e00b23b
+5047:error: The following untracked working tree files would be overwritten by checkout:
+5074:error: external/rust/crates/aarch64-paging/: platform/external/rust/crates/aarch64-paging checkout 865f062b6bb380cc789be47a651b52e8191a408d
+5075:error: The following untracked working tree files would be overwritten by checkout:
+5095:	src/error.rs
+5126:error: external/rust/crates/regex-syntax/: platform/external/rust/crates/regex-syntax checkout d224ff8c84b8faac490a67948e4f08c9dcf77bd7
+5127:error: The following untracked working tree files would be overwritten by checkout:
+5277:error: system/netd/: platform/system/netd checkout f9f6e76ad60e389a2b861ffb03f805d005c5595a
 --- tail sync.log ---
-[phase_sync] syncing 163 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   22G   52G  30% /
-963M	.repo
-[phase_sync] syncing 162 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   26G   48G  36% /
-2.3G	.repo
-[phase_sync] syncing 13 projects
-Finalizing sync state...
-repo sync has finished successfully.
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   44G   30G  60% /
-7.2G	.repo
-[phase_sync] syncing 1 projects
-Finalizing sync state...
-repo sync has finished successfully.
-[phase_sync] default clang: clang-r510928
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   50G   24G  69% /
-3.4G	prebuilts/clang
-11G	.repo
-[phase_sync] dropping .repo object stores before rust phase
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   40G   34G  55% /
-[phase_sync] syncing 1 projects
+	server/aidl-fuzzers/NetdNativeServiceFuzzer.cpp
+	server/android.system.net.netd-service.xml
+	server/binder/com/android/internal/net/IOemNetd.aidl
+	server/binder/com/android/internal/net/IOemNetdUnsolicitedEventListener.aidl
+	server/main.cpp
+	server/ndc.cpp
+	server/netd.rc
+	server/netd_unit_test.cpp
+	server/oem_iptables_hook.cpp
+	server/oem_iptables_hook.h
+	tests/Android.bp
+	tests/TestUnsolService.cpp
+	tests/TestUnsolService.h
+	tests/benchmarks/Android.bp
+	tests/benchmarks/README.md
+	tests/benchmarks/bpf_benchmark.cpp
+	tests/benchmarks/connect_benchmark.cpp
+	tests/benchmarks/dns_benchmark.cpp
+	tests/benchmarks/main.cpp
+	tests/binder_test.cpp
+	tests/kernel_test.cpp
+	tests/netd_client_test.cpp
+	tests/netd_test.cpp
+	tests/sock_diag_test.cpp
+	tests/test_utils.cpp
+	tests/test_utils.h
+	tests/tun_i
+Aborting
+system/netd/: leaving master; does not track upstream
+error: system/netd/: platform/system/netd checkout f9f6e76ad60e389a2b861ffb03f805d005c5595a
