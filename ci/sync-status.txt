@@ -1,16 +1,16 @@
-Sun Dec 20 01:03:47 UTC 2026
+Sun Dec 20 01:05:22 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   28G   46G  38% /
+/dev/root        73G   38G   36G  52% /
                total        used        free      shared  buff/cache   available
-Mem:               7           0           0           0           6           6
+Mem:               7           1           0           0           6           6
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
-159184 66.7 git
-143908 1.1 Runner.Worker
-131612 34.2 git
-116780 0.6 provjobd1719090
-100020 0.5 Runner.Listener
+810192 33.4 git
+226684 48.4 git
+145148 0.9 Runner.Worker
+117596 0.7 provjobd1719090
+101676 0.4 Runner.Listener
 70200  0.0 dockerd
 48828  0.0 php-fpm8.1
 --- du top ---
@@ -19,17 +19,21 @@ Swap:              2           0           2
 119M	/mnt/fox_14.1/hardware
 355M	/mnt/fox_14.1/packages
 693M	/mnt/fox_14.1/system
-1018M	/mnt/fox_14.1/prebuilts
 2.0G	/mnt/fox_14.1/frameworks
 2.1G	/mnt/fox_14.1/external
+6.9G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-3.3G	/mnt/fox_14.1/.repo
+7.2G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 24M	/mnt/fox_14.1/prebuilts/tools-lineage
+26M	/mnt/fox_14.1/prebuilts/tools
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
-242M	/mnt/fox_14.1/prebuilts/build-tools
 437M	/mnt/fox_14.1/prebuilts/clang-tools
+602M	/mnt/fox_14.1/prebuilts/go
+770M	/mnt/fox_14.1/prebuilts/build-tools
+987M	/mnt/fox_14.1/prebuilts/misc
+3.8G	/mnt/fox_14.1/prebuilts/jdk
 --- log errors ---
 --- tail sync.log ---
 **************
