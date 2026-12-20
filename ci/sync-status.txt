@@ -1,18 +1,18 @@
-Sun Dec 20 03:43:32 UTC 2026
+Sun Dec 20 03:45:06 UTC 2026
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   40G  106G  28% /
+/dev/root       146G   42G  105G  29% /
                total        used        free      shared  buff/cache   available
-Mem:              15           0           7           0           7          14
+Mem:              15           0           5           0           8          14
 Swap:              2           0           2
 --- top mem ---
   RSS %CPU COMMAND
 136660 0.5 Runner.Worker
-124028 0.7 provjobd1388399
-105788 0.1 Runner.Listener
+123396 0.7 provjobd1388399
+106928 0.1 Runner.Listener
 71196  0.0 dockerd
+57940 31.1 git
 49904  0.0 php-fpm8.1
 44016  0.0 multipathd
-43352  0.0 snapd
 --- du top ---
 106M	/mnt/fox_14.1/art
 110M	/mnt/fox_14.1/libcore
@@ -23,7 +23,7 @@ Swap:              2           0           2
 2.1G	/mnt/fox_14.1/external
 17G	/mnt/fox_14.1/prebuilts
 --- .repo size ---
-469M	/mnt/fox_14.1/.repo
+1.8G	/mnt/fox_14.1/.repo
 --- prebuilts detail ---
 171M	/mnt/fox_14.1/prebuilts/bazel
 195M	/mnt/fox_14.1/prebuilts/gcc
