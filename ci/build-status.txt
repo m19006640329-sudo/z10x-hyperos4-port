@@ -1,14 +1,14 @@
-Sun Dec 20 10:07:00 UTC 2026
+Sun Dec 20 10:09:01 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   64G   82G  44% /
+/dev/root       146G   65G   81G  45% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4240         229          28       11519       11373
-Swap:          11263         200       11063
+Mem:           15988        4508         946          26       10534       11107
+Swap:          11263         232       11031
 --- kernel ---
 --- build log tail ---
-[ 72% 22926/31504] //external/boringssl:libssl clang++ src/ssl/tls_record.cc [arm] (priority: 11)
-[ 72% 22927/31504] //system/core/debuggerd:libtombstoned_client_static clang++ tombstoned/tombstoned_client.cpp (priority: 11)
-[ 72% 22928/31504] //system/core/debuggerd:libtombstoned_client_static clang++ util.cpp (priority: 11)
-[ 72% 22929/31504] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so (priority: 11)
-[ 72% 22930/31504] //system/unwinding/libunwindstack:libunwindstack generate toc libunwindstack.so [arm] (priority: 11)
+[ 82% 25922/31504] //external/zopfli:libzopfli clang src/zopfli/squeeze.c [linux_glibc] (priority: 10)
+[ 82% 25923/31504] //external/zopfli:libzopfli clang src/zopfli/tree.c [linux_glibc] (priority: 10)
+[ 82% 25924/31504] //external/zopfli:libzopfli clang src/zopfli/util.c [linux_glibc] (priority: 10)
+[ 82% 25925/31504] //external/zopfli:libzopfli clang src/zopfli/zlib_container.c [linux_glibc] (priority: 10)
+[ 82% 25926/31504] //external/zopfli:libzopfli clang src/zopfli/zopfli_lib.c [linux_glibc] (priority: 10)
