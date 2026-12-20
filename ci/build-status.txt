@@ -1,14 +1,14 @@
-Sun Dec 20 09:52:52 UTC 2026
+Sun Dec 20 09:54:53 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4335        2304          23        9349       11283
-Swap:          11263         209       11054
+Mem:           15988        4114        2354          23        9519       11504
+Swap:          11263         208       11055
 --- kernel ---
 --- build log tail ---
-[ 44% 14029/31504] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp (priority: 15)
-[ 44% 14030/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp (priority: 15)
-[ 44% 14031/31504] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp (priority: 15)
-[ 44% 14032/31504] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp (priority: 15)
-[ 44% 14033/31504] //hardware/interfaces/boot/aidl/client:libboot_control_client generate toc libboot_control_client.so (priority: 15)
+[ 46% 14771/31504] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c (priority: 15)
+[ 46% 14772/31504] //external/zstd:libzstd clang lib/legacy/zstd_v01.c (priority: 15)
+[ 46% 14773/31504] //external/zstd:libzstd clang lib/legacy/zstd_v02.c (priority: 15)
+[ 46% 14774/31504] //external/zstd:libzstd clang lib/legacy/zstd_v03.c (priority: 15)
+[ 46% 14775/31504] //external/zstd:libzstd clang lib/legacy/zstd_v04.c (priority: 15)
