@@ -1,14 +1,14 @@
-Sun Dec 20 08:25:57 UTC 2026
+Sun Dec 20 08:27:58 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        3966        4434          24        7587       11650
-Swap:          11263         299       10964
+Mem:           15987        4114        4070          28        7802       11497
+Swap:          11263         293       10970
 --- kernel ---
 --- build log tail ---
-[ 32% 10272/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaIfaceCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 19)
-[ 32% 10273/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetwork => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 19)
-[ 32% 10274/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetworkCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetworkCallback_inheritance_hierarchy.json' (priority: 19)
-[ 32% 10275/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicant => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 19)
-[ 32% 10276/31503] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaIface => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 19)
+[ 36% 11405/31503] //external/libchrome:libchrome clang++ base/synchronization/condition_variable_posix.cc (priority: 18)
+[ 36% 11406/31503] //external/libchrome:libchrome clang++ base/synchronization/lock.cc (priority: 18)
+[ 36% 11407/31503] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc (priority: 18)
+[ 36% 11408/31503] //external/libchrome:libchrome clang++ base/sys_info.cc (priority: 18)
+[ 36% 11409/31503] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc (priority: 18)
