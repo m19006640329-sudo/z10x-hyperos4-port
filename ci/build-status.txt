@@ -1,14 +1,14 @@
-Sun Dec 20 07:03:33 UTC 2026
+Sun Dec 20 07:05:34 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4197        3200          30        8591       11414
+Mem:           15988        4247        3039          30        8701       11364
 Swap:          11263         151       11112
 --- kernel ---
 --- build log tail ---
-[ 44% 14137/31503] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm] (priority: 15)
-[ 44% 14138/31503] //external/libchrome:libchrome clang++ base/guid.cc [arm] (priority: 15)
-[ 44% 14139/31503] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm] (priority: 15)
-[ 44% 14140/31503] //external/libchrome:libchrome clang++ base/hash.cc [arm] (priority: 15)
-[ 44% 14141/31503] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm] (priority: 15)
+[ 46% 14656/31503] //prebuilts/rust:libunwind.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/unwind/src/lib.rs (priority: 15)
+[ 46% 14657/31503] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp (priority: 15)
+[ 46% 14658/31503] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp (priority: 15)
+[ 46% 14659/31503] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp (priority: 15)
+[ 46% 14660/31503] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp (priority: 15)
