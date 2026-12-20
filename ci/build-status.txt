@@ -1,14 +1,14 @@
-Sun Dec 20 05:07:27 UTC 2026
+Sun Dec 20 05:09:31 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   59G   88G  41% /
+/dev/root       146G   59G   87G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        2046       10271          15        3670       13580
-Swap:          11263         197       11066
+Mem:           15988        4414        6376          19        5197       11207
+Swap:          11263         189       11074
 --- kernel ---
 --- build log tail ---
-/mnt/fox_14.1/out/build-fox_pd2445-package.ninja is missing, regenerating...
-[ 99% 1212/1214] initializing packaging system ...
-[ 99% 1213/1214] including distdir.mk ...
-[100% 1214/1214] writing packaging rules ...
-Starting ninja...
+[  4% 1447/31419] //external/protobuf:libprotoc clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 53)
+[  4% 1448/31419] //external/protobuf:libprotoc clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 53)
+[  4% 1449/31419] //external/protobuf:libprotoc clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 53)
+[  4% 1450/31419] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 53)
+[  4% 1451/31419] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 53)
