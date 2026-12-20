@@ -1,14 +1,14 @@
-Sun Dec 20 05:43:50 UTC 2026
+Sun Dec 20 05:45:51 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4321        3010          30        8657       11290
-Swap:          11263         161       11102
+Mem:           15988        4122        3042          30        8823       11489
+Swap:          11263         160       11103
 --- kernel ---
 --- build log tail ---
-[ 46% 14707/31419] //system/vold:libvold clang++ Loop.cpp (priority: 15)
-[ 46% 14708/31419] //system/vold:libvold clang++ MoveStorage.cpp (priority: 15)
-[ 46% 14709/31419] //system/vold:libvold clang++ MetadataCrypt.cpp (priority: 15)
-[ 46% 14710/31419] //system/vold:libvold clang++ NetlinkManager.cpp (priority: 15)
-[ 46% 14711/31419] //system/vold:libvold clang++ NetlinkHandler.cpp (priority: 15)
+[ 49% 15476/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbidata.cpp [linux_glibc] (priority: 14)
+[ 49% 15477/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbinode.cpp [linux_glibc] (priority: 14)
+[ 49% 15478/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbirb.cpp [linux_glibc] (priority: 14)
+[ 49% 15479/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbiscan.cpp [linux_glibc] (priority: 14)
+[ 49% 15480/31419] //external/icu/icu4c/source/common:libicuuc clang++ rbbisetb.cpp [linux_glibc] (priority: 14)
