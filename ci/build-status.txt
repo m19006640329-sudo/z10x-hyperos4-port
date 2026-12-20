@@ -1,14 +1,14 @@
-Sun Dec 20 05:21:38 UTC 2026
+Sun Dec 20 05:23:39 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   60G   86G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4091        5143          24        6754       11526
-Swap:          11263         178       11085
+Mem:           15988        4183        4809          24        6995       11433
+Swap:          11263         177       11086
 --- kernel ---
 --- build log tail ---
-[ 19% 6251/31419] //external/boringssl:bcm_object clang src/crypto/fipsmodule/bcm.c (priority: 27)
-[ 19% 6252/31419] //external/libcxx:libc++_static clang++ src/algorithm.cpp (priority: 27)
-[ 19% 6253/31419] //external/libcxx:libc++_static clang++ src/any.cpp (priority: 27)
-[ 19% 6254/31419] //external/libcxx:libc++_static clang++ src/bind.cpp (priority: 27)
-[ 19% 6255/31419] //external/libcxx:libc++_static clang++ src/charconv.cpp (priority: 27)
+[ 24% 7753/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationResultCallback.cpp (priority: 24)
+[ 24% 7754/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/TestModeCommands.cpp (priority: 24)
+[ 24% 7755/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/UIOption.cpp (priority: 24)
+[ 24% 7756/31419] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationUI.cpp (priority: 24)
+[ 24% 7757/31419] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationResultCallbackAll.cpp (priority: 24)
