@@ -1,14 +1,14 @@
-Sun Dec 20 09:48:50 UTC 2026
+Sun Dec 20 09:50:51 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   85G  43% /
+/dev/root       146G   62G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4231        2994          23        8763       11387
-Swap:          11263         213       11050
+Mem:           15988        4148        2764          23        9075       11470
+Swap:          11263         212       11051
 --- kernel ---
 --- build log tail ---
-[ 37% 11746/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc (priority: 18)
-[ 37% 11747/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.pb.cc (priority: 18)
-[ 37% 11748/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor_database.cc (priority: 18)
-[ 37% 11749/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/duration.pb.cc (priority: 18)
-[ 37% 11750/31504] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.cc (priority: 18)
+[ 41% 13052/31504] //external/libcxx:libc++_static clang++ src/condition_variable.cpp (priority: 16)
+[ 41% 13053/31504] //external/libcxx:libc++_static clang++ src/algorithm.cpp (priority: 16)
+[ 41% 13054/31504] //external/libcxx:libc++_static clang++ src/exception.cpp (priority: 16)
+[ 41% 13055/31504] //external/libcxx:libc++_static clang++ src/debug.cpp (priority: 16)
+[ 41% 13056/31504] //external/libcxx:libc++_static clang++ src/future.cpp (priority: 16)
