@@ -1,14 +1,14 @@
-Sun Dec 20 04:12:06 UTC 2026
+Sun Dec 20 04:14:07 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G   61G   85G  42% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4266        3421          24        8300       11351
+Mem:           15988        4085        3410          24        8492       11531
 Swap:          11263         163       11100
 --- kernel ---
 --- build log tail ---
-[ 32% 9876/30697] HIDL inheritance hierarchy: android.hardware.health@2.0::IHealth => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0-inheritance-hierarchy/gen/IHealth_inheritance_hierarchy.json' (priority: 19)
-[ 32% 9877/30697] HIDL inheritance hierarchy: android.hardware.health@2.0::IHealthInfoCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.0/android.hardware.health@2.0-inheritance-hierarchy/gen/IHealthInfoCallback_inheritance_hierarchy.json' (priority: 19)
-[ 32% 9878/30697] HIDL inheritance hierarchy: android.hardware.health@2.1::IHealth => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1-inheritance-hierarchy/gen/IHealth_inheritance_hierarchy.json' (priority: 19)
-[ 32% 9879/30697] HIDL inheritance hierarchy: android.hardware.health@2.1::IHealthInfoCallback => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/health/2.1/android.hardware.health@2.1-inheritance-hierarchy/gen/IHealthInfoCallback_inheritance_hierarchy.json' (priority: 19)
-[ 32% 9880/30697] HIDL inheritance hierarchy: android.hardware.input.classifier@1.0::IInputClassifier => '/mnt/fox_14.1/out/soong/.intermediates/hardware/interfaces/input/classifier/1.0/android.hardware.input.classifier@1.0-inheritance-hierarchy/gen/IInputClassifier_inheritance_hierarchy.json' (priority: 19)
+[ 35% 10983/30697] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc (priority: 18)
+[ 35% 10984/30697] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc (priority: 18)
+[ 35% 10985/30697] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc (priority: 18)
+[ 35% 10986/30697] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc (priority: 18)
+[ 35% 10987/30697] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc (priority: 18)
