@@ -14,7 +14,6 @@
   <remove-project path="external/icing" />
   <remove-project path="external/jacoco" />
   <remove-project path="external/jazzer-api" />
-  <remove-project path="external/jsr305" />
   <remove-project path="external/jsr330" />
   <remove-project path="external/kotlinc" />
   <remove-project path="external/kotlinpoet" />
