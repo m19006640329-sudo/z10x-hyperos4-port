@@ -1,14 +1,14 @@
-Sun Dec 20 08:27:58 UTC 2026
+Sun Dec 20 08:29:59 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   61G   85G  42% /
+/dev/root       146G   62G   85G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4114        4070          28        7802       11497
-Swap:          11263         293       10970
+Mem:           15987        4678        3307          28        8001       10933
+Swap:          11263         292       10971
 --- kernel ---
 --- build log tail ---
-[ 36% 11405/31503] //external/libchrome:libchrome clang++ base/synchronization/condition_variable_posix.cc (priority: 18)
-[ 36% 11406/31503] //external/libchrome:libchrome clang++ base/synchronization/lock.cc (priority: 18)
-[ 36% 11407/31503] //external/libchrome:libchrome clang++ base/synchronization/lock_impl_posix.cc (priority: 18)
-[ 36% 11408/31503] //external/libchrome:libchrome clang++ base/sys_info.cc (priority: 18)
-[ 36% 11409/31503] //external/libchrome:libchrome clang++ base/synchronization/waitable_event_posix.cc (priority: 18)
+[ 37% 11926/31503] //system/extras/squashfs_utils:libsquashfs_utils generate toc libsquashfs_utils.so [arm] (priority: 18)
+[ 37% 11927/31503] //system/extras/squashfs_utils:libsquashfs_utils generate toc libsquashfs_utils.so (priority: 18)
+[ 37% 11928/31503] //prebuilts/rust:libstd_detect.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/stdarch/crates/std_detect/src/lib.rs (priority: 18)
+[ 37% 11929/31503] //bionic/libc:libstdc++ link libstdc++.so [arm] (priority: 18)
+[ 37% 11930/31503] //system/librustutils:libsystem_properties_bindgen_sys rustc bindings.rs (priority: 18)
