@@ -1,11 +1,11 @@
-free / = 56558 MB, /mnt = 56558 MB
+free / = 130988 MB, /mnt = 130988 MB
 WORKDIR=/mnt/fox_14.1
 
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root        73G   18G   56G  24% /
-tmpfs           3.9G  172K  3.9G   1% /dev/shm
-tmpfs           1.6G 1000K  1.6G   1% /run
-tmpfs           5.0M     0  5.0M   0% /run/lock
-efivarfs        128M   34K  128M   1% /sys/firmware/efi/efivars
-/dev/sda15      105M  6.1M   99M   6% /boot/efi
-tmpfs           794M   12K  794M   1% /run/user/1001
+Filesystem       Size  Used Avail Use% Mounted on
+/dev/root        146G   18G  128G  12% /
+tmpfs            7.9G  172K  7.9G   1% /dev/shm
+tmpfs            3.2G 1012K  3.2G   1% /run
+tmpfs            5.0M     0  5.0M   0% /run/lock
+efivarfs         128M   34K  128M   1% /sys/firmware/efi/efivars
+/dev/nvme0n1p15  105M  6.1M   99M   6% /boot/efi
+tmpfs            1.6G   12K  1.6G   1% /run/user/1001
