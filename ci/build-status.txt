@@ -1,14 +1,14 @@
-Sun Dec 20 05:49:54 UTC 2026
+Sun Dec 20 05:51:55 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   84G  43% /
+/dev/root       146G   63G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4093        2671          30        9223       11517
+Mem:           15988        4255        2232          30        9501       11356
 Swap:          11263         158       11105
 --- kernel ---
 --- build log tail ---
-[ 54% 16978/31419] //bionic/libc:libc_freebsd clang upstream-freebsd/lib/libc/string/wmemcpy.c (priority: 13)
-[ 54% 16979/31419] //bionic/libc:libc_freebsd clang upstream-freebsd/lib/libc/string/wmemmove.c (priority: 13)
-[ 54% 16980/31419] //bionic/libc:libc_freebsd clang upstream-freebsd/lib/libc/string/wmemset.c (priority: 13)
-[ 54% 16981/31419] //bionic/libc:libc_freebsd_ldexp clang upstream-freebsd/lib/msun/src/s_scalbn.c (priority: 13)
-[ 54% 16982/31419] //bionic/libc:libc_gdtoa clang++ upstream-openbsd/android/gdtoa_support.cpp (priority: 13)
+[ 56% 17700/31419] //bionic/libc:crtbegin_static link crtbegin_static.o (priority: 12)
+[ 56% 17701/31419] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 12)
+[ 56% 17702/31419] cp /mnt/fox_14.1/out/soong/.intermediates/bionic/libc/crtend_android/android_vendor_arm64_armv8-a/crtend_android.o (priority: 12)
+[ 56% 17703/31419] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid (priority: 12)
+[ 56% 17704/31419] //system/libvintf:assemble_vintf clang++ assemble_vintf_main.cpp [linux_glibc] (priority: 12)
