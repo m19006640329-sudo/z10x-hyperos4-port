@@ -1,14 +1,14 @@
-Sun Dec 20 08:40:05 UTC 2026
+Sun Dec 20 08:42:06 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   62G   84G  43% /
+/dev/root       146G   63G   84G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15987        4187        2812          29        8987       11424
+Mem:           15987        4076        2684          29        9226       11535
 Swap:          11263         287       10976
 --- kernel ---
 --- build log tail ---
-[ 50% 15946/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/strutil.cc [arm] (priority: 14)
-[ 50% 15947/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc [arm] (priority: 14)
-[ 50% 15948/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format_lite.cc [arm] (priority: 14)
-[ 50% 15949/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc [arm] (priority: 14)
-[ 50% 15950/31503] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc [arm] (priority: 14)
+[ 52% 16574/31503] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/mutex_posix.cpp (priority: 13)
+[ 52% 16575/31503] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/utilities_posix.cpp (priority: 13)
+[ 52% 16576/31503] //external/gwp_asan:gwp_asan clang++ gwp_asan/stack_trace_compressor.cpp (priority: 13)
+[ 52% 16577/31503] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/common.cpp (priority: 13)
+[ 52% 16578/31503] //external/gwp_asan:gwp_asan_crash_handler clang++ gwp_asan/crash_handler.cpp (priority: 13)
