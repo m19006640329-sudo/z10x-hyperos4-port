@@ -1,14 +1,14 @@
-Sun Dec 20 05:37:47 UTC 2026
+Sun Dec 20 05:39:48 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   61G   85G  42% /
+/dev/root       146G   62G   85G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4116        3629          30        8243       11495
-Swap:          11263         163       11100
+Mem:           15988        4486        3126          30        8375       11125
+Swap:          11263         162       11101
 --- kernel ---
 --- build log tail ---
-[ 41% 13089/31419] //external/libcxxabi:libc++abi clang++ src/private_typeinfo.cpp (priority: 16)
-[ 41% 13090/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_exception.cpp (priority: 16)
-[ 41% 13091/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_new_delete.cpp (priority: 16)
-[ 41% 13092/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_typeinfo.cpp (priority: 16)
-[ 41% 13093/31419] //external/libcxxabi:libc++abi clang++ src/stdlib_stdexcept.cpp (priority: 16)
+[ 43% 13665/31419] //system/core/libutils:libutils header-abi-dumper Printer.cpp (priority: 16)
+[ 43% 13666/31419] //system/core/libutils:libutils header-abi-dumper StopWatch.cpp (priority: 16)
+[ 43% 13667/31419] //system/core/libutils:libutils header-abi-dumper SystemClock.cpp (priority: 16)
+[ 43% 13668/31419] //system/core/libutils:libutils header-abi-dumper Threads.cpp (priority: 16)
+[ 43% 13669/31419] //system/core/libutils:libutils header-abi-dumper Timers.cpp (priority: 16)
