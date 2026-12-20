@@ -1,14 +1,14 @@
-Sun Dec 20 06:29:13 UTC 2026
+Sun Dec 20 06:31:15 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   56G   90G  39% /
+/dev/root       146G   59G   87G  41% /
                total        used        free      shared  buff/cache   available
-Mem:           15988       14868         302           7         817         655
-Swap:          11263         407       10856
+Mem:           15988        2681        8951          14        4355       12946
+Swap:          11263         186       11077
 --- kernel ---
 --- build log tail ---
-[ 99% 1155/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
-[ 99% 1156/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
-[ 99% 1157/1160] compile /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
-[ 99% 1158/1160] link /mnt/fox_14.1/out/host/linux-x86/bin/go/soong_build/obj/a.out
-[ 99% 1159/1160] cp /mnt/fox_14.1/out/host/linux-x86/bin/soong_build
+/mnt/fox_14.1/out/build-fox_pd2445-package.ninja is missing, regenerating...
+[ 99% 1214/1216] initializing packaging system ...
+[ 99% 1215/1216] including distdir.mk ...
+[100% 1216/1216] writing packaging rules ...
+Starting ninja...
