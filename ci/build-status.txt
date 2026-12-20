@@ -1,14 +1,14 @@
-Sun Dec 20 04:18:10 UTC 2026
+Sun Dec 20 04:20:11 UTC 2026
 attempt: 1
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G   61G   85G  42% /
+/dev/root       146G   62G   85G  43% /
                total        used        free      shared  buff/cache   available
-Mem:           15988        4073        2905          24        9009       11543
-Swap:          11263         162       11101
+Mem:           15988        4151        2581          32        9255       11458
+Swap:          11263         153       11110
 --- kernel ---
 --- build log tail ---
-[ 40% 12560/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-bignum.cpp (priority: 16)
-[ 40% 12561/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-double-to-string.cpp (priority: 16)
-[ 40% 12562/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-fast-dtoa.cpp (priority: 16)
-[ 40% 12563/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-strtod.cpp (priority: 16)
-[ 40% 12564/30697] //external/icu/icu4c/source/i18n:libicui18n clang++ double-conversion-string-to-double.cpp (priority: 16)
+[ 43% 13335/30697] //external/libchrome:libchrome clang++ base/base_paths_posix.cc [arm] (priority: 15)
+[ 43% 13336/30697] //external/libchrome:libchrome clang++ base/big_endian.cc [arm] (priority: 15)
+[ 43% 13337/30697] //external/libchrome:libchrome clang++ base/build_time.cc [arm] (priority: 15)
+[ 43% 13338/30697] //external/libchrome:libchrome clang++ base/callback_helpers.cc [arm] (priority: 15)
+[ 43% 13339/30697] //external/libchrome:libchrome clang++ base/callback_internal.cc [arm] (priority: 15)
